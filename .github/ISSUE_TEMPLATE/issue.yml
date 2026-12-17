@@ -1,0 +1,56 @@
+name: General issue
+description: Report a bug, suggest an improvement, or ask a question.
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Issue type
+      options:
+        - Bug report
+        - Feature request
+        - Question
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: A short description of the issue or request.
+      placeholder: What would you like to report?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the problem, request, or question.
+      placeholder: Include relevant context and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: For bugs, list the steps that reproduce the problem.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Firefox version, operating system, and any relevant setup.
+      placeholder: Firefox ..., Windows/macOS/Linux ...
+    validations:
+      required: false
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add screenshots or other information that may help.
+    validations:
+      required: false
