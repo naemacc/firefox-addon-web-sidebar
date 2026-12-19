@@ -1,0 +1,25 @@
+name: Question or other
+description: Ask a question or raise something that is not a bug or feature request.
+title: "[Question]: "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like help with?
+      description: Describe your question or topic and include relevant context.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add screenshots or other information that may help.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for a similar question or topic.
+          required: true
