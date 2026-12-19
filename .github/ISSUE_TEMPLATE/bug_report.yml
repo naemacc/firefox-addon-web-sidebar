@@ -2,6 +2,15 @@ name: Bug report
 description: Report something that is not working as expected.
 title: "[Bug]: "
 body:
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues to check that this bug has not already been reported.
+          required: true
+        - label: I am using the latest available version of Web Sidebar.
+          required: true
   - type: textarea
     id: summary
     attributes:
@@ -21,14 +30,14 @@ body:
         3. ...
     validations:
       required: true
-  - type: textarea
+  - type: input
     id: expected
     attributes:
       label: Expected behavior
       description: What should have happened?
     validations:
       required: true
-  - type: textarea
+  - type: input
     id: actual
     attributes:
       label: Actual behavior
@@ -50,12 +59,3 @@ body:
       description: Add screenshots or other information that may help.
     validations:
       required: false
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: Before submitting
-      options:
-        - label: I searched existing issues to check that this bug has not already been reported.
-          required: true
-        - label: I am using the latest available version of Web Sidebar.
-          required: true

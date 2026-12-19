@@ -2,6 +2,13 @@ name: Question or other
 description: Ask a question or raise something that is not a bug or feature request.
 title: "[Question]: "
 body:
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for a similar question or topic.
+          required: true
   - type: textarea
     id: details
     attributes:
@@ -16,10 +23,3 @@ body:
       description: Add screenshots or other information that may help.
     validations:
       required: false
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: Before submitting
-      options:
-        - label: I searched existing issues for a similar question or topic.
-          required: true
