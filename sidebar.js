@@ -154,15 +154,22 @@ const labelOf = (t) => t.name.trim() || autoLabel(t.url);
 
 async function findIcon(pageUrl) {
   if (iconCache.has(pageUrl)) return iconCache.get(pageUrl);
-  let icon = new URL(pageUrl).origin + "/favicon.ico";
-  try {
-    const res = await fetch(pageUrl, { signal: AbortSignal.timeout(4000) });
-    const doc = new DOMParser().parseFromString(await res.text(), "text/html");
-    const href = doc.querySelector('link[rel~="icon"]')?.getAttribute("href");
-    if (href) icon = new URL(href, res.url).href;
-  } catch {}
-  iconCache.set(pageUrl, icon);
-  return icon;
+  const pending = (async () => {
+    let icon = "";
+    try {
+      const u = new URL(pageUrl);
+      icon = u.origin + "/favicon.ico";
+      const res = await fetch(pageUrl, { signal: AbortSignal.timeout(4000) });
+      const doc = new DOMParser().parseFromString(await res.text(), "text/html");
+      const href = doc.querySelector('link[rel~="icon"]')?.getAttribute("href");
+      if (href) icon = new URL(href, res.url).href;
+    } catch (err) {
+      console.debug("Could not load favicon", pageUrl, err);
+    }
+    return icon;
+  })();
+  iconCache.set(pageUrl, pending);
+  return pending;
 }
 
 let toastTimer;
@@ -457,7 +464,9 @@ function startFrame(f, url, mobile) {
   // Tell the background script which frame is about to load, then load it. If the message
   // cannot be delivered the page still loads, just without the mobile identity.
   Promise.resolve(browser.runtime.sendMessage({ ssb: "expect", url, mobile }))
-    .catch(() => {})
+    .catch((err) => {
+      console.debug("Could not register frame navigation", url, err);
+    })
     .then(() => {
       if (f.isConnected && f.dataset.url === url) f.src = url;
     });
@@ -498,7 +507,9 @@ function show(tab) {
         i.settleUntil = Math.max(i.settleUntil, now + 800); // redirect chains
       try {
         f.contentWindow.postMessage({ ssb: "hello", id: tab.id }, "*");
-      } catch {}
+      } catch (err) {
+        console.debug("Could not send frame handshake", tab.id, err);
+      }
     });
     frames.appendChild(f);
     made.set(tab.id, f);
@@ -654,7 +665,10 @@ async function clearSiteData(id) {
   // permissions.request must be the first thing awaited, to count as a response to the click
   const ok = await browser.permissions
     .request({ permissions: ["browsingData"] })
-    .catch(() => false);
+    .catch((err) => {
+      console.debug("Could not request browsing data permission", err);
+      return false;
+    });
   if (!ok) return toast("Clearing site data needs the browsing data permission.");
   // Pages in a frame keep their cache and storage separate from normal tabs ("partitioned"), so
   // each step is tried on its own and the result is reported instead of hidden.
@@ -810,26 +824,31 @@ function dominantColor(d) {
 
 async function iconColor(src) {
   if (colorCache.has(src)) return colorCache.get(src);
-  let color = null;
-  try {
-    // the extension's host permission lets this read the icon without tainting the canvas
-    const res = await fetch(src, { signal: AbortSignal.timeout(4000) });
-    const url = URL.createObjectURL(await res.blob());
+  const pending = (async () => {
+    let color = null;
     try {
-      const img = new Image();
-      img.src = url;
-      await img.decode();
-      const canvas = document.createElement("canvas");
-      canvas.width = canvas.height = 24;
-      const ctx = canvas.getContext("2d", { willReadFrequently: true });
-      ctx.drawImage(img, 0, 0, 24, 24);
-      color = dominantColor(ctx.getImageData(0, 0, 24, 24).data);
-    } finally {
-      URL.revokeObjectURL(url);
+      // the extension's host permission lets this read the icon without tainting the canvas
+      const res = await fetch(src, { signal: AbortSignal.timeout(4000) });
+      const url = URL.createObjectURL(await res.blob());
+      try {
+        const img = new Image();
+        img.src = url;
+        await img.decode();
+        const canvas = document.createElement("canvas");
+        canvas.width = canvas.height = 24;
+        const ctx = canvas.getContext("2d", { willReadFrequently: true });
+        ctx.drawImage(img, 0, 0, 24, 24);
+        color = dominantColor(ctx.getImageData(0, 0, 24, 24).data);
+      } finally {
+        URL.revokeObjectURL(url);
+      }
+    } catch (err) {
+      console.debug("Could not read favicon color", src, err);
     }
-  } catch {}
-  colorCache.set(src, color);
-  return color;
+    return color;
+  })();
+  colorCache.set(src, pending);
+  return pending;
 }
 
 function xIcon() {
@@ -997,8 +1016,8 @@ function makeTab(t) {
   img.draggable = false;
   img.onload = () => el.classList.add("hasimg");
   findIcon(t.url).then((src) => {
-    img.src = src;
-    if (t.kind === "essential")
+    if (src) img.src = src;
+    if (src && t.kind === "essential")
       iconColor(src).then((c) => {
         if (c) el.style.setProperty("--tab-color", c);
       });
@@ -1318,6 +1337,7 @@ async function navigateTo(raw) {
   }
   if (!f) return goDirect(u.href); // full-page tab
   const granted = await hasHostAccess(u);
+  if (model.activeId !== active.id || made.get(active.id) !== f) return;
   goFrame(f, u.href, false);
   if (!granted)
     toast(
@@ -1332,10 +1352,13 @@ async function hasHostAccess(u) {
   const origins = [`${u.protocol}//${u.hostname}/*`];
   try {
     if (await browser.permissions.contains({ origins })) return true;
-  } catch {}
+  } catch (err) {
+    console.debug("Could not check host permission", u.origin, err);
+  }
   try {
     return await browser.permissions.request({ origins });
-  } catch {
+  } catch (err) {
+    console.debug("Could not request host permission", u.origin, err);
     return false;
   }
 }
@@ -1406,7 +1429,9 @@ async function loadHistory() {
   try {
     const { history } = await browser.storage.local.get("history");
     if (history && typeof history === "object") hist = history;
-  } catch {}
+  } catch (err) {
+    console.debug("Could not load page history from storage", err);
+  }
 }
 
 function pruneHistory(tabs) {
@@ -1823,6 +1848,8 @@ document.addEventListener("keydown", (e) => {
 
 // Start from a clean slate in the background script, then draw.
 Promise.resolve(browser.runtime.sendMessage({ ssb: "reset" }))
-  .catch(() => {})
+  .catch((err) => {
+    console.debug("Could not reset background frame state", err);
+  })
   .then(loadHistory)
   .finally(render);
