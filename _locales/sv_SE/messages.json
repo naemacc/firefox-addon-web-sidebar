@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "En liten webbläsare i sidofältet. Öppna vilken webbplats som helst som en namngiven flik, med adressfält, sökning, bakåt/framåt och historik. Ingen datainsamling."
+  },
+  "command_toggle_sidebar": {
+    "message": "Visa/dölj Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Sidofältsinställningar"
+  },
+  "sidebar_settings_title": {
+    "message": "Inställningar för Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Kopiera länk"
+  },
+  "address_placeholder": {
+    "message": "Sök eller ange adress"
+  },
+  "history_title": {
+    "message": "Besökta sidor i den här fliken"
+  },
+  "tabs_aria": {
+    "message": "Flikar"
+  },
+  "essential_tabs": {
+    "message": "Essentials"
+  },
+  "pinned_tabs": {
+    "message": "Fästa"
+  },
+  "add_tab": {
+    "message": "Lägg till flik"
+  },
+  "new_tab": {
+    "message": "Ny flik"
+  },
+  "new_folder": {
+    "message": "Ny mapp"
+  },
+  "collapse_sidebar": {
+    "message": "Komprimera sidofältet"
+  },
+  "back": {
+    "message": "Tillbaka"
+  },
+  "forward": {
+    "message": "Framåt"
+  },
+  "reload": {
+    "message": "Ladda om"
+  },
+  "reload_tooltip": {
+    "message": "Läs om / försök igen (Skift+klick eller högerklick: hård omladdning)"
+  },
+  "empty_tabs": {
+    "message": "Inga flikar ännu. Tryck på ”Ny flik” och ange en webbplats eller sökning."
+  },
+  "direct_prompt": {
+    "message": "Den här fliken öppnas som en hel sida, inte i en ram."
+  },
+  "open_full_page": {
+    "message": "Öppna helsida"
+  },
+  "name_optional": {
+    "message": "Namn (valfritt)"
+  },
+  "website_or_search": {
+    "message": "Webbplats eller sökning (t.ex. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Fliktyp"
+  },
+  "regular": {
+    "message": "Vanlig"
+  },
+  "pinned": {
+    "message": "Fast"
+  },
+  "essential": {
+    "message": "Essential"
+  },
+  "mobile_site": {
+    "message": "Mobilwebbplats"
+  },
+  "mobile_site_hint": {
+    "message": "Identifierar sig som Firefox på Android. Laddar om fliken när inställningen ändras."
+  },
+  "full_page": {
+    "message": "Helsida"
+  },
+  "full_page_hint": {
+    "message": "Läser in webbplatsen som hela sidofältet i stället för i en ram. Döljer flikraden medan den är öppen."
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "save": {
+    "message": "Spara"
+  },
+  "folder_name": {
+    "message": "Mappnamn"
+  },
+  "folder_icon": {
+    "message": "Mappikon"
+  },
+  "letters": {
+    "message": "Bokstäver"
+  },
+  "icon": {
+    "message": "Ikon"
+  },
+  "folder_auto_name": {
+    "message": "Automatiskt från namnet"
+  },
+  "create": {
+    "message": "Skapa"
+  },
+  "options_browsing": {
+    "message": "Webbläsning"
+  },
+  "search_engine": {
+    "message": "Sökmotor"
+  },
+  "search_engine_hint": {
+    "message": "Används när text i adressfältet inte är en webbadress. Vissa sökmotorer kan visa en samtyckessida i sidofältet."
+  },
+  "options_layout": {
+    "message": "Layout"
+  },
+  "tab_layout": {
+    "message": "Fliklayout"
+  },
+  "vertical_tabs": {
+    "message": "Vertikala flikar"
+  },
+  "horizontal_tabs": {
+    "message": "Horisontella flikar (klassisk rad)"
+  },
+  "tab_bar_side": {
+    "message": "Flikfältets sida (vertikalt)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Anger vilken sida av sidofältet flikraden ska ligga på. Firefox styr sidan av fönstret; använd Firefox egna sidofältsinställningar."
+  },
+  "left": {
+    "message": "Vänster"
+  },
+  "right": {
+    "message": "Höger"
+  },
+  "address_bar": {
+    "message": "Adressfält"
+  },
+  "show_address_bar": {
+    "message": "Visa adressfält"
+  },
+  "address_bar_hint": {
+    "message": "Innehåller bakåt, framåt, ladda om, kopiera länk, adressfält och sidor besökta i aktuell flik."
+  },
+  "tab_bar_behavior": {
+    "message": "Flikfältets beteende"
+  },
+  "compact_mode": {
+    "message": "Kompakt läge"
+  },
+  "compact_mode_hint": {
+    "message": "Förminskar flikraden till ett tunt ikonfält. Endast för vertikala flikar."
+  },
+  "expand_on_hover": {
+    "message": "Expandera vid hovring"
+  },
+  "expand_on_hover_hint": {
+    "message": "I kompakt läge visas fullständiga fliknamn vid hovring."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Dölj tills pekaren hålls över"
+  },
+  "auto_hide_hint": {
+    "message": "Dolda rader visas igen när markören hålls över kanten. Fungerar med kompakt läge."
+  },
+  "off": {
+    "message": "Av"
+  },
+  "address_bar_only": {
+    "message": "Endast adressfält"
+  },
+  "tab_bar_only": {
+    "message": "Endast flikfält"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Adressfält och flikfält"
+  },
+  "auto_hide_both": {
+    "message": "Dölj flikfältet och adressfältet automatiskt"
+  },
+  "auto_hide_both_hint": {
+    "message": "Med horisontella flikar ligger båda överst och visas eller döljs tillsammans."
+  },
+  "hover_style": {
+    "message": "Stil vid hovring"
+  },
+  "hover_style_hint": {
+    "message": "Anger hur raden visas när den expanderar eller avslöjas."
+  },
+  "float_over_page": {
+    "message": "Sväva över sidan"
+  },
+  "push_page_aside": {
+    "message": "Flytta sidan åt sidan"
+  },
+  "toolbar_buttons": {
+    "message": "Verktygsfältsknappar"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Dessa knappar finns längst ned i flikraden. Inställningar och Läs om visas alltid."
+  },
+  "collapse_expand_button": {
+    "message": "Komprimera/expandera-knapp"
+  },
+  "back_button": {
+    "message": "Tillbaka-knapp"
+  },
+  "forward_button": {
+    "message": "Framåt-knapp"
+  },
+  "back_forward_hint": {
+    "message": "Bakåt och Framåt visas endast när det finns en sida att gå till. De ligger i adressfältet eller annars i verktygsfältet."
+  },
+  "tab_appearance": {
+    "message": "Flikutseende"
+  },
+  "tab_display": {
+    "message": "Flikvisning"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + namn"
+  },
+  "favicon_only": {
+    "message": "Endast favicon"
+  },
+  "name_only": {
+    "message": "Endast namn"
+  },
+  "tab_size": {
+    "message": "Flikstorlek"
+  },
+  "tab_size_hint": {
+    "message": "Skalar favicons, knappar, flikhöjd och text i båda layouterna. Mellan motsvarar Zen eget sidofält."
+  },
+  "small": {
+    "message": "Liten"
+  },
+  "medium": {
+    "message": "Mellan"
+  },
+  "large": {
+    "message": "Stor"
+  },
+  "essentials_background_box": {
+    "message": "Bakgrundsram för Essentials"
+  },
+  "essentials_all": {
+    "message": "På alla Essentials"
+  },
+  "essentials_active": {
+    "message": "Endast på vald Essential"
+  },
+  "essentials_off": {
+    "message": "Av (endast ram på vald)"
+  },
+  "always_show_tab_bar": {
+    "message": "Visa alltid flikfält"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Dölj flikfältet automatiskt"
+  },
+  "expand_tab_bar": {
+    "message": "Expandera flikfältet"
+  },
+  "collapse_compact_strip": {
+    "message": "Komprimera till kompakt fält"
+  },
+  "hard_reload_clearing": {
+    "message": "Hård omladdning: rensar webbplatsens cache…"
+  },
+  "browsing_permission_needed": {
+    "message": "Rensning av webbplatsdata kräver behörighet för bläddringsdata."
+  },
+  "site_data_cleared": {
+    "message": "Webbplatsdata för $HOST$: $REPORT$. Laddar om…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Mapp"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nKlicka för att $STATE$, högerklicka för mer",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDubbelklicka för att redigera, högerklicka för mer",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "expandera"
+  },
+  "collapse": {
+    "message": "komprimera"
+  },
+  "tab": {
+    "message": "flik"
+  },
+  "tabs": {
+    "message": "flikar"
+  },
+  "close_tab": {
+    "message": "Stäng flik"
+  },
+  "invalid_address": {
+    "message": "Det ser inte ut som en giltig webbadress."
+  },
+  "host_access_denied": {
+    "message": "Åtkomst till $HOST$ beviljades inte, så sidan kan vägra att läsa in om den blockerar inbäddning.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Åtkomst till $HOST$ beviljades inte, så sidan kan vägra att läsa in om den blockerar inbäddning. Redigera fliken och försök igen.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Länken kunde inte kopieras."
+  },
+  "history_empty": {
+    "message": "Inga besökta sidor i den här fliken ännu."
+  },
+  "clear_history": {
+    "message": "Rensa historiken för den här fliken"
+  },
+  "edit": {
+    "message": "Redigera…"
+  },
+  "hard_reload_menu": {
+    "message": "Hård omladdning (rensa cache)"
+  },
+  "clear_site_data": {
+    "message": "Rensa webbplatsdata och ladda om…"
+  },
+  "unload_tab": {
+    "message": "Frigör flik"
+  },
+  "use_desktop_site": {
+    "message": "Använd skrivbordssida"
+  },
+  "use_mobile_site": {
+    "message": "Använd mobilwebbplats"
+  },
+  "show_in_frame": {
+    "message": "Visa i ram"
+  },
+  "pin_tab": {
+    "message": "Fäst flik"
+  },
+  "add_to_essentials": {
+    "message": "Lägg till i Essentials"
+  },
+  "make_regular": {
+    "message": "Gör till vanlig"
+  },
+  "remove_from_folder": {
+    "message": "Ta bort från mapp"
+  },
+  "move_to_folder": {
+    "message": "Flytta till $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Ny mapp med den här fliken…"
+  },
+  "expand_folder": {
+    "message": "Expandera mapp"
+  },
+  "collapse_folder": {
+    "message": "Komprimera mapp"
+  },
+  "new_tab_in_folder": {
+    "message": "Ny flik i mappen…"
+  },
+  "edit_folder": {
+    "message": "Redigera mapp…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Frigör flikar i mappen"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Avgruppera (behåll flikar)"
+  },
+  "delete_folder": {
+    "message": "Ta bort mapp"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Ta bort mapp och stäng flikar"
+  },
+  "edit_tab": {
+    "message": "Redigera flik"
+  },
+  "add": {
+    "message": "Lägg till"
+  },
+  "back_to_sidebar": {
+    "message": "Tillbaka till Web Sidebar-flikar"
+  }
+}

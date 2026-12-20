@@ -1,9 +1,10 @@
 {
   "manifest_version": 2,
   "author": "Naem",
-  "name": "Web Sidebar",
-  "version": "1.8.5",
-  "description": "A mini browser in your sidebar. Open any website as a named tab, with an address bar, search, back/forward and history. No data collection.",
+  "default_locale": "en",
+  "name": "__MSG_extension_name__",
+  "version": "1.8.5.991",
+  "description": "__MSG_extension_description__",
   "browser_specific_settings": {
     "gecko": {
       "id": "{5d1f0c52-8a3e-4b7a-9e61-2c4a7b0d93f8}",
@@ -21,7 +22,7 @@
     "128": "icons/icon-128.png"
   },
   "sidebar_action": {
-    "default_title": "Web Sidebar",
+    "default_title": "__MSG_extension_name__",
     "default_panel": "sidebar.html",
     "default_icon": {
       "16": "icons/icon-16.png",
@@ -38,7 +39,7 @@
       "suggested_key": {
         "default": "Alt+Shift+W"
       },
-      "description": "Toggle the Web Sidebar"
+      "description": "__MSG_command_toggle_sidebar__"
     }
   },
   "background": {

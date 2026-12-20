@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Browser mini di bilah samping Firefox. Buka situs apa pun sebagai tab bernama, dengan bilah alamat, pencarian, tombol kembali/maju, dan riwayat. Tidak ada pengumpulan data."
+  },
+  "command_toggle_sidebar": {
+    "message": "Buka atau tutup Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Pengaturan bilah samping"
+  },
+  "sidebar_settings_title": {
+    "message": "Pengaturan Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Salin tautan"
+  },
+  "address_placeholder": {
+    "message": "Cari atau masukkan alamat"
+  },
+  "history_title": {
+    "message": "Halaman yang dikunjungi di tab ini"
+  },
+  "tabs_aria": {
+    "message": "Tab"
+  },
+  "essential_tabs": {
+    "message": "Essential"
+  },
+  "pinned_tabs": {
+    "message": "Disematkan"
+  },
+  "add_tab": {
+    "message": "Tambah tab"
+  },
+  "new_tab": {
+    "message": "Tab baru"
+  },
+  "new_folder": {
+    "message": "Folder baru"
+  },
+  "collapse_sidebar": {
+    "message": "Ciutkan bilah samping"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "forward": {
+    "message": "Maju"
+  },
+  "reload": {
+    "message": "Muat ulang"
+  },
+  "reload_tooltip": {
+    "message": "Muat ulang / coba lagi (Shift+klik atau klik kanan: muat ulang paksa)"
+  },
+  "empty_tabs": {
+    "message": "Belum ada tab. Tekan “Tab baru” lalu ketik situs atau pencarian."
+  },
+  "direct_prompt": {
+    "message": "Tab ini dibuka sebagai halaman penuh, bukan di dalam bingkai."
+  },
+  "open_full_page": {
+    "message": "Buka halaman penuh"
+  },
+  "name_optional": {
+    "message": "Nama (opsional)"
+  },
+  "website_or_search": {
+    "message": "Situs atau pencarian (mis. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Jenis tab"
+  },
+  "regular": {
+    "message": "Biasa"
+  },
+  "pinned": {
+    "message": "Disematkan"
+  },
+  "essential": {
+    "message": "Esensial"
+  },
+  "mobile_site": {
+    "message": "Situs seluler"
+  },
+  "mobile_site_hint": {
+    "message": "Mengidentifikasi sebagai Firefox di Android. Memuat ulang tab saat diubah."
+  },
+  "full_page": {
+    "message": "Halaman penuh"
+  },
+  "full_page_hint": {
+    "message": "Memuat situs sebagai bilah sisi penuh, bukan dalam bingkai."
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "folder_name": {
+    "message": "Nama folder"
+  },
+  "folder_icon": {
+    "message": "Ikon folder"
+  },
+  "letters": {
+    "message": "Huruf"
+  },
+  "icon": {
+    "message": "Ikon"
+  },
+  "folder_auto_name": {
+    "message": "Otomatis dari nama"
+  },
+  "create": {
+    "message": "Buat"
+  },
+  "options_browsing": {
+    "message": "Penjelajahan"
+  },
+  "search_engine": {
+    "message": "Mesin pencari"
+  },
+  "search_engine_hint": {
+    "message": "Digunakan saat teks di bilah alamat bukan alamat web."
+  },
+  "options_layout": {
+    "message": "Tata letak"
+  },
+  "tab_layout": {
+    "message": "Tata letak tab"
+  },
+  "vertical_tabs": {
+    "message": "Tab vertikal"
+  },
+  "horizontal_tabs": {
+    "message": "Tab horizontal (strip klasik)"
+  },
+  "tab_bar_side": {
+    "message": "Sisi bilah tab (tab vertikal)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Menentukan sisi bilah sisi tempat bilah tab berada."
+  },
+  "left": {
+    "message": "Kiri"
+  },
+  "right": {
+    "message": "Kanan"
+  },
+  "address_bar": {
+    "message": "Bilah alamat"
+  },
+  "show_address_bar": {
+    "message": "Tampilkan bilah alamat"
+  },
+  "address_bar_hint": {
+    "message": "Berisi kembali, maju, muat ulang, salin tautan, alamat, dan halaman yang dikunjungi."
+  },
+  "tab_bar_behavior": {
+    "message": "Perilaku bilah tab"
+  },
+  "compact_mode": {
+    "message": "Mode ringkas"
+  },
+  "compact_mode_hint": {
+    "message": "Mengecilkan bilah tab menjadi pita ikon tipis."
+  },
+  "expand_on_hover": {
+    "message": "Luaskan saat diarahkan"
+  },
+  "expand_on_hover_hint": {
+    "message": "Saat ringkas, tampilkan nama tab saat pointer melintas."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Sembunyikan otomatis hingga diarahkan"
+  },
+  "auto_hide_hint": {
+    "message": "Bilah tersembunyi muncul kembali saat pointer berada di tepinya."
+  },
+  "off": {
+    "message": "Nonaktif"
+  },
+  "address_bar_only": {
+    "message": "Hanya bilah alamat"
+  },
+  "tab_bar_only": {
+    "message": "Hanya bilah tab"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Bilah alamat dan bilah tab"
+  },
+  "auto_hide_both": {
+    "message": "Sembunyikan bilah tab dan alamat otomatis"
+  },
+  "auto_hide_both_hint": {
+    "message": "Pada tab horizontal keduanya di atas dan muncul bersama."
+  },
+  "hover_style": {
+    "message": "Gaya arahkan"
+  },
+  "hover_style_hint": {
+    "message": "Mengatur tampilan bilah saat melebar atau muncul."
+  },
+  "float_over_page": {
+    "message": "Mengambang di atas halaman"
+  },
+  "push_page_aside": {
+    "message": "Menggeser halaman"
+  },
+  "toolbar_buttons": {
+    "message": "Tombol bilah alat"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Tombol berada di bawah bilah tab. Pengaturan dan Muat ulang selalu ditampilkan."
+  },
+  "collapse_expand_button": {
+    "message": "Tombol ciutkan / luaskan"
+  },
+  "back_button": {
+    "message": "Tombol kembali"
+  },
+  "forward_button": {
+    "message": "Tombol maju"
+  },
+  "back_forward_hint": {
+    "message": "Kembali dan Maju hanya muncul bila ada halaman tersedia."
+  },
+  "tab_appearance": {
+    "message": "Tampilan tab"
+  },
+  "tab_display": {
+    "message": "Tampilan tab"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + nama"
+  },
+  "favicon_only": {
+    "message": "Hanya favicon"
+  },
+  "name_only": {
+    "message": "Hanya nama"
+  },
+  "tab_size": {
+    "message": "Ukuran tab"
+  },
+  "tab_size_hint": {
+    "message": "Mengubah ikon, tombol, tinggi tab, dan teks pada kedua tata letak."
+  },
+  "small": {
+    "message": "Kecil"
+  },
+  "medium": {
+    "message": "Sedang"
+  },
+  "large": {
+    "message": "Besar"
+  },
+  "essentials_background_box": {
+    "message": "Kotak latar Esensial"
+  },
+  "essentials_all": {
+    "message": "Pada semua Esensial"
+  },
+  "essentials_active": {
+    "message": "Hanya pada Esensial aktif"
+  },
+  "essentials_off": {
+    "message": "Matikan (hanya garis pada aktif)"
+  },
+  "always_show_tab_bar": {
+    "message": "Selalu tampilkan bilah tab"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Sembunyikan bilah tab otomatis"
+  },
+  "expand_tab_bar": {
+    "message": "Luaskan bilah tab"
+  },
+  "collapse_compact_strip": {
+    "message": "Menciutkan menjadi pita ringkas"
+  },
+  "hard_reload_clearing": {
+    "message": "Muat ulang paksa: menghapus cache situs…"
+  },
+  "browsing_permission_needed": {
+    "message": "Menghapus data situs memerlukan izin data penjelajahan."
+  },
+  "site_data_cleared": {
+    "message": "Data situs untuk $HOST$: $REPORT$. Memuat ulang…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Folder"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nKlik untuk $STATE$, klik kanan untuk lainnya",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nKlik dua kali untuk edit, klik kanan untuk lainnya",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "luaskan"
+  },
+  "collapse": {
+    "message": "ciutkan"
+  },
+  "tab": {
+    "message": "tab"
+  },
+  "tabs": {
+    "message": "tab"
+  },
+  "close_tab": {
+    "message": "Tutup tab"
+  },
+  "invalid_address": {
+    "message": "Alamat tersebut tidak tampak seperti alamat web yang valid."
+  },
+  "host_access_denied": {
+    "message": "Akses ke $HOST$ tidak diberikan; halaman mungkin menolak dimuat.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Akses ke $HOST$ tidak diberikan. Edit tab lalu coba lagi.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Tidak dapat menyalin tautan."
+  },
+  "history_empty": {
+    "message": "Belum ada halaman yang dikunjungi di tab ini."
+  },
+  "clear_history": {
+    "message": "Hapus riwayat tab ini"
+  },
+  "edit": {
+    "message": "Sunting…"
+  },
+  "hard_reload_menu": {
+    "message": "Muat ulang paksa (hapus cache)"
+  },
+  "clear_site_data": {
+    "message": "Hapus data situs dan muat ulang…"
+  },
+  "unload_tab": {
+    "message": "Turunkan tab"
+  },
+  "use_desktop_site": {
+    "message": "Gunakan situs desktop"
+  },
+  "use_mobile_site": {
+    "message": "Gunakan situs seluler"
+  },
+  "show_in_frame": {
+    "message": "Tampilkan dalam bingkai"
+  },
+  "pin_tab": {
+    "message": "Sematkan tab"
+  },
+  "add_to_essentials": {
+    "message": "Tambahkan ke Essential"
+  },
+  "make_regular": {
+    "message": "Jadikan biasa"
+  },
+  "remove_from_folder": {
+    "message": "Keluarkan dari folder"
+  },
+  "move_to_folder": {
+    "message": "Pindahkan ke $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Folder baru dengan tab ini…"
+  },
+  "expand_folder": {
+    "message": "Luaskan folder"
+  },
+  "collapse_folder": {
+    "message": "Ciutkan folder"
+  },
+  "new_tab_in_folder": {
+    "message": "Tab baru di folder…"
+  },
+  "edit_folder": {
+    "message": "Sunting folder…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Turunkan tab di folder"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Pisahkan (pertahankan tab)"
+  },
+  "delete_folder": {
+    "message": "Hapus folder"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Hapus folder dan tutup tab"
+  },
+  "edit_tab": {
+    "message": "Sunting tab"
+  },
+  "add": {
+    "message": "Tambah"
+  },
+  "back_to_sidebar": {
+    "message": "Kembali ke tab Web Sidebar"
+  }
+}

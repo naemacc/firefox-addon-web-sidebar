@@ -123,6 +123,35 @@ Settings that have no effect for your current combination are greyed out.
 
 > Firefox decides which side of the window the sidebar is on. "Tab bar side" moves the tabs inside the panel. To move the whole sidebar, use Firefox's own sidebar settings.
 
+## Translations
+
+The extension includes 19 non-English locales. All locale files have the same keys and placeholders as English, and untranslated matches are limited to brand names and language-neutral or universal terms.
+
+| Locale | Completion |
+| --- | --- |
+| German (`de`) | ![95.6%](https://img.shields.io/badge/95.6%25-complete-4c1?style=flat-square) |
+| Spanish (`es`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Spanish, Latin America (`es_419`) | ![97.8%](https://img.shields.io/badge/97.8%25-complete-4c1?style=flat-square) |
+| French (`fr`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Hindi (`hi`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Indonesian (`id`) | ![97.8%](https://img.shields.io/badge/97.8%25-complete-4c1?style=flat-square) |
+| Italian (`it`) | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
+| Japanese (`ja`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Korean (`ko`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Dutch (`nl`) | ![97.1%](https://img.shields.io/badge/97.1%25-complete-4c1?style=flat-square) |
+| Polish (`pl`) | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
+| Brazilian Portuguese (`pt_BR`) | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
+| Russian (`ru`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Swedish (`sv_SE`) | ![97.1%](https://img.shields.io/badge/97.1%25-complete-4c1?style=flat-square) |
+| Turkish (`tr`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Ukrainian (`uk`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Vietnamese (`vi`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Simplified Chinese (`zh_CN`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Traditional Chinese (`zh_TW`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+
+> [!NOTE]
+> Completion is based on exact matches against the English source. The remaining matches are intentional brand names or universal terms such as `Web Sidebar`, `Tab`, `Folder`, `Layout`, and `Essentials`.
+
 ## Permissions
 
 | Permission                         | Why                                                                                                                                                                                                                                                                                                                                                                                                                         |
@@ -153,7 +182,8 @@ The extension collects no data and sends nothing to the developer or any third p
 
 There is no build step.
 
-> **Note:** These instructions use `bunx` for speed, but you can still use `npx` perfectly fine if you prefer (just replace `bunx` with `npx` in the commands below).
+> [!NOTE]
+> These instructions use `bunx` for speed, but you can still use `npx` perfectly fine if you prefer (just replace `bunx` with `npx` in the commands below).
 
 1. Check the extension
 

@@ -14,6 +14,11 @@ const DEFAULTS = {
   showForward: true,
   search: "duckduckgo",
 };
+const i18n = (key) => browser.i18n.getMessage(key) || key;
+document.documentElement.lang = browser.i18n.getUILanguage().replace("-", "_");
+for (const el of document.querySelectorAll("[data-i18n]")) {
+  el.textContent = i18n(el.dataset.i18n);
+}
 const form = document.getElementById("f");
 const $ = (id) => document.getElementById(id);
 const radios = (name) => [...form.querySelectorAll(`input[name="${name}"]`)];

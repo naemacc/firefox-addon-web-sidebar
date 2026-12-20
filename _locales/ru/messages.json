@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Мини-браузер в боковой панели. Открывайте сайты как именованные вкладки с адресной строкой, поиском, кнопками назад/вперёд и историей. Без сбора данных."
+  },
+  "command_toggle_sidebar": {
+    "message": "Показать или скрыть боковую панель"
+  },
+  "sidebar_settings": {
+    "message": "Настройки боковой панели"
+  },
+  "sidebar_settings_title": {
+    "message": "Настройки Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Копировать ссылку"
+  },
+  "address_placeholder": {
+    "message": "Найти или ввести адрес"
+  },
+  "history_title": {
+    "message": "Посещённые в этой вкладке страницы"
+  },
+  "tabs_aria": {
+    "message": "Вкладки"
+  },
+  "essential_tabs": {
+    "message": "Основные"
+  },
+  "pinned_tabs": {
+    "message": "Закреплённые"
+  },
+  "add_tab": {
+    "message": "Добавить вкладку"
+  },
+  "new_tab": {
+    "message": "Новая вкладка"
+  },
+  "new_folder": {
+    "message": "Новая папка"
+  },
+  "collapse_sidebar": {
+    "message": "Свернуть боковую панель"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "forward": {
+    "message": "Вперёд"
+  },
+  "reload": {
+    "message": "Обновить"
+  },
+  "reload_tooltip": {
+    "message": "Обновить / повторить (Shift+щёлчок или правая кнопка: принудительное обновление)"
+  },
+  "empty_tabs": {
+    "message": "Вкладок пока нет. Нажмите «Новая вкладка» и введите сайт или поисковый запрос."
+  },
+  "direct_prompt": {
+    "message": "Эта вкладка открывается как полноценная страница, а не во фрейме."
+  },
+  "open_full_page": {
+    "message": "Открыть на всю страницу"
+  },
+  "name_optional": {
+    "message": "Название (необязательно)"
+  },
+  "website_or_search": {
+    "message": "Сайт или поиск (например, wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Тип вкладки"
+  },
+  "regular": {
+    "message": "Обычная"
+  },
+  "pinned": {
+    "message": "Закрепленная"
+  },
+  "essential": {
+    "message": "Основная"
+  },
+  "mobile_site": {
+    "message": "Мобильный сайт"
+  },
+  "mobile_site_hint": {
+    "message": "Выдаёт себя за Firefox на Android. При изменении вкладка перезагружается."
+  },
+  "full_page": {
+    "message": "Полная страница"
+  },
+  "full_page_hint": {
+    "message": "Загружает сайт на всю боковую панель вместо фрейма — для сайтов, которые ломаются во фрейме. Пока открыто, панель вкладок скрыта; вернуться можно через вкладку у края или повторно открыв боковую панель."
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "folder_name": {
+    "message": "Название папки"
+  },
+  "folder_icon": {
+    "message": "Значок папки"
+  },
+  "letters": {
+    "message": "Буквы"
+  },
+  "icon": {
+    "message": "Значок"
+  },
+  "folder_auto_name": {
+    "message": "Автоматически из названия"
+  },
+  "create": {
+    "message": "Создать"
+  },
+  "options_browsing": {
+    "message": "Просмотр"
+  },
+  "search_engine": {
+    "message": "Поисковая система"
+  },
+  "search_engine_hint": {
+    "message": "Используется, если введённый в адресную строку текст не является адресом сайта. Некоторые системы могут показывать страницу согласия внутри боковой панели."
+  },
+  "options_layout": {
+    "message": "Макет"
+  },
+  "tab_layout": {
+    "message": "Макет вкладок"
+  },
+  "vertical_tabs": {
+    "message": "Вертикальные вкладки"
+  },
+  "horizontal_tabs": {
+    "message": "Горизонтальные вкладки (обычная панель)"
+  },
+  "tab_bar_side": {
+    "message": "Расположение панели вкладок (вертикальные вкладки)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Определяет, с какой стороны панели находится панель вкладок. Firefox решает, с какой стороны окна расположена вся боковая панель; использовать настройки Firefox невозможно изменить из расширения."
+  },
+  "left": {
+    "message": "Слева"
+  },
+  "right": {
+    "message": "Справа"
+  },
+  "address_bar": {
+    "message": "Адресная строка"
+  },
+  "show_address_bar": {
+    "message": "Показывать адресную строку"
+  },
+  "address_bar_hint": {
+    "message": "Содержит кнопки назад, вперёд и обновления, копирования ссылки, поле адреса и список страниц, посещённых в текущей вкладке. При вертикальных вкладках она находится сверху, при горизонтальных — под полосой вкладок. Если выключено, кнопки перехода и обновления находятся на нижней панели."
+  },
+  "tab_bar_behavior": {
+    "message": "Поведение панели вкладок"
+  },
+  "compact_mode": {
+    "message": "Компактный режим"
+  },
+  "compact_mode_hint": {
+    "message": "Сворачивает панель вкладок в тонкую полоску значков. Только для вертикальных вкладок."
+  },
+  "expand_on_hover": {
+    "message": "Раскрывать при наведении"
+  },
+  "expand_on_hover_hint": {
+    "message": "В компактном режиме при наведении на полоску показываются полные названия вкладок."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Скрывать до наведения"
+  },
+  "auto_hide_hint": {
+    "message": "Скрытые панели появляются при наведении на край (для адресной строки — верхний край). Работает вместе с компактным режимом."
+  },
+  "off": {
+    "message": "Выключено"
+  },
+  "address_bar_only": {
+    "message": "Только адресная строка"
+  },
+  "tab_bar_only": {
+    "message": "Только панель вкладок"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Адресная строка и панель вкладок"
+  },
+  "auto_hide_both": {
+    "message": "Автоматически скрывать панель вкладок и адресную строку"
+  },
+  "auto_hide_both_hint": {
+    "message": "При горизонтальных вкладках обе панели находятся сверху, поэтому скрываются и появляются вместе при наведении на верхний край."
+  },
+  "hover_style": {
+    "message": "Стиль раскрытия"
+  },
+  "hover_style_hint": {
+    "message": "Определяет вид панели при разворачивании или появлении."
+  },
+  "float_over_page": {
+    "message": "Наложение поверх страницы"
+  },
+  "push_page_aside": {
+    "message": "Сдвигать страницу"
+  },
+  "toolbar_buttons": {
+    "message": "Кнопки панели"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Кнопки находятся в нижней части панели вкладок (снизу вверх в компактном режиме, слева направо в развёрнутом). Настройки и обновление всегда показаны."
+  },
+  "collapse_expand_button": {
+    "message": "Кнопка сворачивания / разворачивания"
+  },
+  "back_button": {
+    "message": "Кнопка «Назад»"
+  },
+  "forward_button": {
+    "message": "Кнопка «Вперёд»"
+  },
+  "back_forward_hint": {
+    "message": "Кнопки «Назад» и «Вперёд» появляются только при наличии соответствующей страницы. Они находятся в адресной строке, если она показана, иначе — на этой панели."
+  },
+  "tab_appearance": {
+    "message": "Внешний вид вкладок"
+  },
+  "tab_display": {
+    "message": "Отображение вкладки"
+  },
+  "favicon_and_name": {
+    "message": "Значок и название"
+  },
+  "favicon_only": {
+    "message": "Только значок"
+  },
+  "name_only": {
+    "message": "Только название"
+  },
+  "tab_size": {
+    "message": "Размер вкладки"
+  },
+  "tab_size_hint": {
+    "message": "Изменяет значки, кнопки, высоту вкладок и текст в обоих макетах. Средний размер соответствует боковой панели Zen."
+  },
+  "small": {
+    "message": "Маленький"
+  },
+  "medium": {
+    "message": "Средний"
+  },
+  "large": {
+    "message": "Большой"
+  },
+  "essentials_background_box": {
+    "message": "Фон основных вкладок"
+  },
+  "essentials_all": {
+    "message": "На всех основных вкладках"
+  },
+  "essentials_active": {
+    "message": "Только на выбранной основной"
+  },
+  "essentials_off": {
+    "message": "Выключено (только рамка)"
+  },
+  "always_show_tab_bar": {
+    "message": "Всегда показывать панель вкладок"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Автоматически скрывать панель вкладок"
+  },
+  "expand_tab_bar": {
+    "message": "Развернуть панель вкладок"
+  },
+  "collapse_compact_strip": {
+    "message": "Свернуть в компактную полоску"
+  },
+  "hard_reload_clearing": {
+    "message": "Принудительное обновление: очистка кеша сайта…"
+  },
+  "browsing_permission_needed": {
+    "message": "Для очистки данных сайта требуется разрешение на данные браузера."
+  },
+  "site_data_cleared": {
+    "message": "Данные сайта для $HOST$: $REPORT$. Перезагрузка…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Папка"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nЩёлкните для $STATE$, правая кнопка — ещё",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nДвойной щелчок — изменить, правая кнопка — ещё",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "развернуть"
+  },
+  "collapse": {
+    "message": "свернуть"
+  },
+  "tab": {
+    "message": "вкладка"
+  },
+  "tabs": {
+    "message": "вкладки"
+  },
+  "close_tab": {
+    "message": "Закрыть вкладку"
+  },
+  "invalid_address": {
+    "message": "Похоже, это некорректный адрес сайта."
+  },
+  "host_access_denied": {
+    "message": "Доступ к $HOST$ не был разрешён, поэтому при запрете встраивания загрузка страницы может быть отклонена.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Доступ к $HOST$ не был разрешён, поэтому при запрете встраивания загрузка страницы может быть отклонена. Измените вкладку и попробуйте ещё раз.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Не удалось скопировать ссылку."
+  },
+  "history_empty": {
+    "message": "В этой вкладке ещё нет посещённых страниц."
+  },
+  "clear_history": {
+    "message": "Очистить историю этой вкладки"
+  },
+  "edit": {
+    "message": "Изменить…"
+  },
+  "hard_reload_menu": {
+    "message": "Принудительное обновление (очистить кеш)"
+  },
+  "clear_site_data": {
+    "message": "Очистить данные сайта и обновить…"
+  },
+  "unload_tab": {
+    "message": "Выгрузить вкладку"
+  },
+  "use_desktop_site": {
+    "message": "Полная версия сайта"
+  },
+  "use_mobile_site": {
+    "message": "Мобильная версия сайта"
+  },
+  "show_in_frame": {
+    "message": "Показать во фрейме"
+  },
+  "pin_tab": {
+    "message": "Закрепить вкладку"
+  },
+  "add_to_essentials": {
+    "message": "Добавить в основные"
+  },
+  "make_regular": {
+    "message": "Сделать обычной"
+  },
+  "remove_from_folder": {
+    "message": "Удалить из папки"
+  },
+  "move_to_folder": {
+    "message": "Переместить в $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Новая папка с этой вкладкой…"
+  },
+  "expand_folder": {
+    "message": "Развернуть папку"
+  },
+  "collapse_folder": {
+    "message": "Свернуть папку"
+  },
+  "new_tab_in_folder": {
+    "message": "Новая вкладка в папке…"
+  },
+  "edit_folder": {
+    "message": "Изменить папку…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Выгрузить вкладки папки"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Разгруппировать (оставить вкладки)"
+  },
+  "delete_folder": {
+    "message": "Удалить папку"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Удалить папку и закрыть вкладки"
+  },
+  "edit_tab": {
+    "message": "Изменить вкладку"
+  },
+  "add": {
+    "message": "Добавить"
+  },
+  "back_to_sidebar": {
+    "message": "Назад к вкладкам боковой панели"
+  }
+}

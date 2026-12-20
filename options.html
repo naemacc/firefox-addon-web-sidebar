@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light dark" />
-    <title>Web Sidebar settings</title>
+    <title data-i18n="sidebar_settings_title">Web Sidebar settings</title>
     <style>
       :root {
         color-scheme: light dark;
@@ -65,13 +65,13 @@
     </style>
   </head>
   <body>
-    <h1>Sidebar settings</h1>
+    <h1 data-i18n="sidebar_settings">Sidebar settings</h1>
 
     <form id="f">
-      <h2>Browsing</h2>
+      <h2 data-i18n="options_browsing">Browsing</h2>
       <fieldset>
-        <legend>Search engine</legend>
-        <p class="hint">
+        <legend data-i18n="search_engine">Search engine</legend>
+        <p class="hint" data-i18n="search_engine_hint">
           Used when you type something in the address bar that isn't a web
           address. Some engines may show a consent page inside the sidebar.
         </p>
@@ -96,153 +96,201 @@
         >
       </fieldset>
 
-      <h2>Layout</h2>
+      <h2 data-i18n="options_layout">Layout</h2>
       <fieldset>
-        <legend>Tab layout</legend>
+        <legend data-i18n="tab_layout">Tab layout</legend>
         <label
-          ><input type="radio" name="layout" value="vertical" /> Vertical
-          tabs</label
+          ><input type="radio" name="layout" value="vertical" />
+          <span data-i18n="vertical_tabs">Vertical tabs</span></label
         >
         <label
-          ><input type="radio" name="layout" value="horizontal" /> Horizontal
-          tabs (classic strip)</label
+          ><input type="radio" name="layout" value="horizontal" />
+          <span data-i18n="horizontal_tabs"
+            >Horizontal tabs (classic strip)</span
+          ></label
         >
       </fieldset>
 
       <fieldset id="fsPlacement">
-        <legend>Tab bar side (vertical tabs)</legend>
-        <p class="hint">
+        <legend data-i18n="tab_bar_side">Tab bar side (vertical tabs)</legend>
+        <p class="hint" data-i18n="tab_bar_side_hint">
           Which side of the sidebar panel the tab bar sits on. Firefox decides
           which side of the window the whole sidebar is on; extensions cannot
           change that, so use Firefox's own sidebar settings for it.
         </p>
-        <label><input type="radio" name="placement" value="left" /> Left</label>
         <label
-          ><input type="radio" name="placement" value="right" /> Right</label
+          ><input type="radio" name="placement" value="left" />
+          <span data-i18n="left">Left</span></label
+        >
+        <label
+          ><input type="radio" name="placement" value="right" />
+          <span data-i18n="right">Right</span></label
         >
       </fieldset>
 
-      <h2>Address bar</h2>
-      <label><input type="checkbox" name="urlbar" /> Show address bar</label>
-      <p class="hint">
+      <h2 data-i18n="address_bar">Address bar</h2>
+      <label
+        ><input type="checkbox" name="urlbar" />
+        <span data-i18n="show_address_bar">Show address bar</span></label
+      >
+      <p class="hint" data-i18n="address_bar_hint">
         Holds back, forward and reload, a copy-link button, an address field and
         a list of pages visited in the current tab. With vertical tabs it is a
         bar across the top; with horizontal tabs it sits below the tab strip. If
         off, back, forward and reload move to the bottom toolbar.
       </p>
 
-      <h2>Tab bar behavior</h2>
-      <label><input type="checkbox" name="compact" /> Compact mode</label>
-      <p class="hint">
+      <h2 data-i18n="tab_bar_behavior">Tab bar behavior</h2>
+      <label
+        ><input type="checkbox" name="compact" />
+        <span data-i18n="compact_mode">Compact mode</span></label
+      >
+      <p class="hint" data-i18n="compact_mode_hint">
         Shrink the tab bar to a thin strip of icons. Vertical tabs only.
       </p>
 
-      <label><input type="checkbox" name="expand" /> Expand on hover</label>
-      <p class="hint">
+      <label
+        ><input type="checkbox" name="expand" />
+        <span data-i18n="expand_on_hover">Expand on hover</span></label
+      >
+      <p class="hint" data-i18n="expand_on_hover_hint">
         While compact, show full tab names when you hover the strip.
       </p>
 
       <fieldset id="fsAutoV">
-        <legend>Auto-hide until hovered</legend>
-        <p class="hint">
+        <legend data-i18n="auto_hide_until_hovered">
+          Auto-hide until hovered
+        </legend>
+        <p class="hint" data-i18n="auto_hide_hint">
           Hidden bars reappear when you hover their edge (the top edge for the
           address bar). Works together with compact mode.
         </p>
-        <label><input type="radio" name="autohide" value="none" /> Off</label>
         <label
-          ><input type="radio" name="autohide" value="urlbar" /> Address bar
-          only</label
+          ><input type="radio" name="autohide" value="none" />
+          <span data-i18n="off">Off</span></label
         >
         <label
-          ><input type="radio" name="autohide" value="tabs" /> Tab bar
-          only</label
+          ><input type="radio" name="autohide" value="urlbar" />
+          <span data-i18n="address_bar_only">Address bar only</span></label
         >
         <label
-          ><input type="radio" name="autohide" value="both" /> Address bar and
-          tab bar</label
+          ><input type="radio" name="autohide" value="tabs" />
+          <span data-i18n="tab_bar_only">Tab bar only</span></label
+        >
+        <label
+          ><input type="radio" name="autohide" value="both" />
+          <span data-i18n="address_bar_and_tab_bar"
+            >Address bar and tab bar</span
+          ></label
         >
       </fieldset>
       <label id="lblAutoH"
-        ><input type="checkbox" id="autoH" /> Auto-hide the tab strip and
-        address bar</label
+        ><input type="checkbox" id="autoH" />
+        <span data-i18n="auto_hide_both"
+          >Auto-hide the tab strip and address bar</span
+        ></label
       >
-      <p class="hint" id="hintAutoH">
+      <p class="hint" id="hintAutoH" data-i18n="auto_hide_both_hint">
         With horizontal tabs both sit at the top, so they hide and reappear
         together when you hover the top edge.
       </p>
 
       <fieldset id="fsHover">
-        <legend>Hover style</legend>
-        <p class="hint">
+        <legend data-i18n="hover_style">Hover style</legend>
+        <p class="hint" data-i18n="hover_style_hint">
           How the bar appears when it expands or reveals itself.
         </p>
         <label
-          ><input type="radio" name="hover" value="overlay" /> Float over the
-          page</label
+          ><input type="radio" name="hover" value="overlay" />
+          <span data-i18n="float_over_page">Float over the page</span></label
         >
         <label
-          ><input type="radio" name="hover" value="push" /> Push the page
-          aside</label
+          ><input type="radio" name="hover" value="push" />
+          <span data-i18n="push_page_aside">Push the page aside</span></label
         >
       </fieldset>
 
-      <h2>Toolbar buttons</h2>
-      <p class="hint" style="margin-left: 0">
+      <h2 data-i18n="toolbar_buttons">Toolbar buttons</h2>
+      <p class="hint" style="margin-left: 0" data-i18n="toolbar_buttons_hint">
         These sit at the bottom of the tab bar (bottom to top when compact, left
         to right when expanded). Settings is always shown, and so is Reload.
       </p>
       <label
-        ><input type="checkbox" name="showToggle" /> Collapse / expand
-        button</label
+        ><input type="checkbox" name="showToggle" />
+        <span data-i18n="collapse_expand_button"
+          >Collapse / expand button</span
+        ></label
       >
-      <label><input type="checkbox" name="showBack" /> Back button</label>
-      <label><input type="checkbox" name="showForward" /> Forward button</label>
-      <p class="hint">
+      <label
+        ><input type="checkbox" name="showBack" />
+        <span data-i18n="back_button">Back button</span></label
+      >
+      <label
+        ><input type="checkbox" name="showForward" />
+        <span data-i18n="forward_button">Forward button</span></label
+      >
+      <p class="hint" data-i18n="back_forward_hint">
         Back and Forward only appear when there is a page to go back or forward
         to. They sit in the address bar when it is shown, otherwise in this
         toolbar.
       </p>
 
-      <h2>Tab appearance</h2>
+      <h2 data-i18n="tab_appearance">Tab appearance</h2>
       <fieldset>
-        <legend>Tab display</legend>
+        <legend data-i18n="tab_display">Tab display</legend>
         <label
-          ><input type="radio" name="display" value="both" /> Favicon +
-          name</label
+          ><input type="radio" name="display" value="both" />
+          <span data-i18n="favicon_and_name">Favicon + name</span></label
         >
         <label
-          ><input type="radio" name="display" value="icon" /> Favicon
-          only</label
+          ><input type="radio" name="display" value="icon" />
+          <span data-i18n="favicon_only">Favicon only</span></label
         >
         <label
-          ><input type="radio" name="display" value="name" /> Name only</label
+          ><input type="radio" name="display" value="name" />
+          <span data-i18n="name_only">Name only</span></label
         >
       </fieldset>
 
       <fieldset>
-        <legend>Tab size</legend>
-        <p class="hint">
+        <legend data-i18n="tab_size">Tab size</legend>
+        <p class="hint" data-i18n="tab_size_hint">
           Scales favicons, buttons, tab height and text, in both layouts. Medium
           matches Zen's own sidebar.
         </p>
-        <label><input type="radio" name="size" value="small" /> Small</label>
-        <label><input type="radio" name="size" value="medium" /> Medium</label>
-        <label><input type="radio" name="size" value="large" /> Large</label>
+        <label
+          ><input type="radio" name="size" value="small" />
+          <span data-i18n="small">Small</span></label
+        >
+        <label
+          ><input type="radio" name="size" value="medium" />
+          <span data-i18n="medium">Medium</span></label
+        >
+        <label
+          ><input type="radio" name="size" value="large" />
+          <span data-i18n="large">Large</span></label
+        >
       </fieldset>
 
       <fieldset>
-        <legend>Essentials background box</legend>
+        <legend data-i18n="essentials_background_box">
+          Essentials background box
+        </legend>
         <label
-          ><input type="radio" name="essBox" value="all" /> On every
-          Essential</label
+          ><input type="radio" name="essBox" value="all" />
+          <span data-i18n="essentials_all">On every Essential</span></label
         >
         <label
-          ><input type="radio" name="essBox" value="active" /> Only on the
-          selected Essential</label
+          ><input type="radio" name="essBox" value="active" />
+          <span data-i18n="essentials_active"
+            >Only on the selected Essential</span
+          ></label
         >
         <label
-          ><input type="radio" name="essBox" value="off" /> Off (just an outline
-          on the selected one)</label
+          ><input type="radio" name="essBox" value="off" />
+          <span data-i18n="essentials_off"
+            >Off (just an outline on the selected one)</span
+          ></label
         >
       </fieldset>
     </form>

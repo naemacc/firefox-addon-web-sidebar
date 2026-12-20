@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="color-scheme" content="dark" />
-    <title>Web Sidebar</title>
+    <title data-i18n="extension_name">Web Sidebar</title>
     <style>
       :root {
         --bg: #1c1b22;
@@ -1305,7 +1305,12 @@
         <div id="urlbar">
           <div id="navgrp"></div>
           <div id="field">
-            <button class="fbtn" id="copy" title="Copy link">
+            <button
+              class="fbtn"
+              id="copy"
+              title="Copy link"
+              data-i18n-title="copy_link"
+            >
               <svg class="link-icon" viewBox="0 0 16 16">
                 <path
                   d="M6.6 9.4a2.6 2.6 0 0 0 3.7 0l2-2a2.6 2.6 0 0 0-3.7-3.7l-.6.6"
@@ -1322,12 +1327,18 @@
               id="addr"
               type="text"
               placeholder="Search or enter address"
+              data-i18n-placeholder="address_placeholder"
               spellcheck="false"
               autocomplete="off"
             />
           </div>
           <div id="rgrp">
-            <button class="btn" id="hist" title="Pages visited in this tab">
+            <button
+              class="btn"
+              id="hist"
+              title="Pages visited in this tab"
+              data-i18n-title="history_title"
+            >
               <svg viewBox="0 0 16 16">
                 <path d="M2 8a6 6 0 1 0 6-6 6.5 6.5 0 0 0-4.5 1.8L2 5.3" />
                 <path d="M2 2v3.3h3.3" />
@@ -1340,26 +1351,43 @@
       <div id="hotUrl" hidden></div>
       <div id="app">
         <aside id="slot">
-          <nav id="rail" aria-label="Tabs">
+          <nav id="rail" aria-label="Tabs" data-i18n-aria-label="tabs_aria">
             <div
               id="essentials"
               role="group"
               aria-label="Essentials"
+              data-i18n-aria-label="essential_tabs"
               hidden
             ></div>
             <div class="sep" id="sepA" hidden></div>
-            <div id="pinned" role="group" aria-label="Pinned" hidden></div>
+            <div
+              id="pinned"
+              role="group"
+              aria-label="Pinned"
+              data-i18n-aria-label="pinned_tabs"
+              hidden
+            ></div>
             <div class="sep" id="sep" hidden></div>
             <div id="regular" role="tablist"></div>
 
             <div id="addrow">
-              <button class="tab newtab" id="add" title="Add tab">
+              <button
+                class="tab newtab"
+                id="add"
+                title="Add tab"
+                data-i18n-title="add_tab"
+              >
                 <span class="plus">
                   <svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" /></svg>
                 </span>
-                <span class="label">New tab</span>
+                <span class="label" data-i18n="new_tab">New tab</span>
               </button>
-              <button class="btn" id="addfolder" title="New folder">
+              <button
+                class="btn"
+                id="addfolder"
+                title="New folder"
+                data-i18n-title="new_folder"
+              >
                 <svg viewBox="0 0 16 16">
                   <path
                     d="M2 4.5A1.2 1.2 0 0 1 3.2 3.3h2.6l1.3 1.5h5.7A1.2 1.2 0 0 1 14 6v5.8a1.2 1.2 0 0 1-1.2 1.2H3.2A1.2 1.2 0 0 1 2 11.8z"
@@ -1372,26 +1400,53 @@
             <!-- non-tab controls; DOM order is settings, toggle, back, forward, reload
                (left to right when expanded, bottom to top when compact) -->
             <div id="foot">
-              <button class="btn" id="settings" title="Sidebar settings">
+              <button
+                class="btn"
+                id="settings"
+                title="Sidebar settings"
+                data-i18n-title="sidebar_settings"
+              >
                 <svg viewBox="0 0 16 16">
                   <path d="M2.5 5h11M2.5 11h11" />
                   <circle cx="6" cy="5" r="1.7" fill="var(--bg)" />
                   <circle cx="10.5" cy="11" r="1.7" fill="var(--bg)" />
                 </svg>
               </button>
-              <button class="btn" id="toggle" title="Collapse sidebar">
+              <button
+                class="btn"
+                id="toggle"
+                title="Collapse sidebar"
+                data-i18n-title="collapse_sidebar"
+              >
                 <svg viewBox="0 0 16 16">
                   <rect x="2" y="3" width="12" height="10" rx="2" />
                   <path d="M6 3v10" />
                 </svg>
               </button>
-              <button class="btn" id="back" title="Back" hidden>
+              <button
+                class="btn"
+                id="back"
+                title="Back"
+                data-i18n-title="back"
+                hidden
+              >
                 <svg viewBox="0 0 16 16"><path d="M13 8H3M7 4 3 8l4 4" /></svg>
               </button>
-              <button class="btn" id="forward" title="Forward" hidden>
+              <button
+                class="btn"
+                id="forward"
+                title="Forward"
+                data-i18n-title="forward"
+                hidden
+              >
                 <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
               </button>
-              <button class="btn" id="reload" title="Reload / retry (Shift+click or right-click: hard reload)">
+              <button
+                class="btn"
+                id="reload"
+                title="Reload / retry (Shift+click or right-click: hard reload)"
+                data-i18n-title="reload_tooltip"
+              >
                 <svg viewBox="0 0 16 16">
                   <path d="M14 8a6 6 0 1 1-6-6c1.7 0 3.3.7 4.5 1.8L14 5.3" />
                   <path d="M14 2v3.3h-3.3" />
@@ -1404,11 +1459,18 @@
         <main id="main">
           <div id="frames">
             <div id="empty" hidden>
-              No tabs yet. Press “New tab” and type a website or a search.
+              <span data-i18n="empty_tabs"
+                >No tabs yet. Press “New tab” and type a website or a
+                search.</span
+              >
             </div>
             <div id="directPrompt" hidden>
-              <div>This tab opens as a full page, not inside a frame.</div>
-              <button type="button" id="directGo">Open full page</button>
+              <div data-i18n="direct_prompt">
+                This tab opens as a full page, not inside a frame.
+              </div>
+              <button type="button" id="directGo" data-i18n="open_full_page">
+                Open full page
+              </button>
             </div>
           </div>
 
@@ -1416,34 +1478,43 @@
 
           <form id="form" hidden autocomplete="off">
             <div id="formTitle"></div>
-            <input id="nameIn" placeholder="Name (optional)" maxlength="30" />
+            <input
+              id="nameIn"
+              placeholder="Name (optional)"
+              maxlength="30"
+              data-i18n-placeholder="name_optional"
+            />
             <input
               id="urlIn"
               placeholder="Website or search (e.g. wikipedia.org)"
+              data-i18n-placeholder="website_or_search"
               spellcheck="false"
             />
-            <div class="seg" role="radiogroup" aria-label="Tab type">
+            <div
+              class="seg"
+              role="radiogroup"
+              aria-label="Tab type"
+              data-i18n-aria-label="tab_type"
+            >
               <label class="seg-opt"
-                ><input type="radio" name="kind" value="regular" checked /><span
-                  >Regular</span
-                ></label
+                ><input type="radio" name="kind" value="regular" checked />
+                <span data-i18n="regular">Regular</span></label
               >
               <label class="seg-opt"
-                ><input type="radio" name="kind" value="pinned" /><span
-                  >Pinned</span
-                ></label
+                ><input type="radio" name="kind" value="pinned" />
+                <span data-i18n="pinned">Pinned</span></label
               >
               <label class="seg-opt"
-                ><input type="radio" name="kind" value="essential" /><span
-                  >Essential</span
-                ></label
+                ><input type="radio" name="kind" value="essential" />
+                <span data-i18n="essential">Essential</span></label
               >
             </div>
             <label class="switch">
               <input type="checkbox" id="mobileIn" />
               <span class="track"></span>
               <span class="stext"
-                >Mobile site<small
+                ><span data-i18n="mobile_site">Mobile site</span
+                ><small data-i18n="mobile_site_hint"
                   >Identify as Firefox on Android. Reloads the tab when
                   changed.</small
                 ></span
@@ -1453,7 +1524,8 @@
               <input type="checkbox" id="directIn" />
               <span class="track"></span>
               <span class="stext"
-                >Full page<small
+                ><span data-i18n="full_page">Full page</span
+                ><small data-i18n="full_page_hint"
                   >Load the site as the whole sidebar instead of in a frame, for
                   sites that break when framed. Hides the tab bar while open;
                   use the edge tab or reopen the sidebar to return.</small
@@ -1461,8 +1533,10 @@
               >
             </label>
             <div class="row">
-              <button type="button" id="cancel">Cancel</button>
-              <button type="submit" id="save">Save</button>
+              <button type="button" id="cancel" data-i18n="cancel">
+                Cancel
+              </button>
+              <button type="submit" id="save" data-i18n="save">Save</button>
             </div>
           </form>
 
@@ -1470,23 +1544,32 @@
             <div id="folderTitle"></div>
             <div class="frow">
               <span id="fPreview" aria-hidden="true"></span>
-              <input id="fName" placeholder="Folder name" maxlength="30" />
+              <input
+                id="fName"
+                placeholder="Folder name"
+                maxlength="30"
+                data-i18n-placeholder="folder_name"
+              />
             </div>
-            <div class="seg" role="radiogroup" aria-label="Folder icon">
+            <div
+              class="seg"
+              role="radiogroup"
+              aria-label="Folder icon"
+              data-i18n-aria-label="folder_icon"
+            >
               <label class="seg-opt"
-                ><input type="radio" name="ficon" value="text" checked /><span
-                  >Letters</span
-                ></label
+                ><input type="radio" name="ficon" value="text" checked />
+                <span data-i18n="letters">Letters</span></label
               >
               <label class="seg-opt"
-                ><input type="radio" name="ficon" value="glyph" /><span
-                  >Icon</span
-                ></label
+                ><input type="radio" name="ficon" value="glyph" />
+                <span data-i18n="icon">Icon</span></label
               >
             </div>
             <input
               id="fText"
               placeholder="Auto from the name"
+              data-i18n-placeholder="folder_auto_name"
               spellcheck="false"
             />
             <div
@@ -1494,11 +1577,16 @@
               class="glyphs"
               role="radiogroup"
               aria-label="Icon"
+              data-i18n-aria-label="icon"
               hidden
             ></div>
             <div class="row">
-              <button type="button" id="fCancel">Cancel</button>
-              <button type="submit" id="fSave">Create</button>
+              <button type="button" id="fCancel" data-i18n="cancel">
+                Cancel
+              </button>
+              <button type="submit" id="fSave" data-i18n="create">
+                Create
+              </button>
             </div>
           </form>
 

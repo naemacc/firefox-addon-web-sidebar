@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Um navegador compacto na barra lateral. Abra qualquer site como uma aba nomeada, com barra de endereço, pesquisa, voltar/avançar e histórico. Sem coleta de dados."
+  },
+  "command_toggle_sidebar": {
+    "message": "Alternar a Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Configurações da barra lateral"
+  },
+  "sidebar_settings_title": {
+    "message": "Configurações do Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Copiar link"
+  },
+  "address_placeholder": {
+    "message": "Pesquisar ou inserir endereço"
+  },
+  "history_title": {
+    "message": "Páginas visitadas nesta aba"
+  },
+  "tabs_aria": {
+    "message": "Abas"
+  },
+  "essential_tabs": {
+    "message": "Essenciais"
+  },
+  "pinned_tabs": {
+    "message": "Fixadas"
+  },
+  "add_tab": {
+    "message": "Adicionar aba"
+  },
+  "new_tab": {
+    "message": "Nova aba"
+  },
+  "new_folder": {
+    "message": "Nova pasta"
+  },
+  "collapse_sidebar": {
+    "message": "Recolher barra lateral"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "forward": {
+    "message": "Avançar"
+  },
+  "reload": {
+    "message": "Recarregar"
+  },
+  "reload_tooltip": {
+    "message": "Recarregar / tentar novamente (Shift+clique ou clique com o botão direito: recarga completa)"
+  },
+  "empty_tabs": {
+    "message": "Ainda não há abas. Clique em “Nova aba” e digite um site ou uma pesquisa."
+  },
+  "direct_prompt": {
+    "message": "Esta aba abre como página completa, não dentro de um quadro."
+  },
+  "open_full_page": {
+    "message": "Abrir página completa"
+  },
+  "name_optional": {
+    "message": "Nome (opcional)"
+  },
+  "website_or_search": {
+    "message": "Site ou pesquisa (ex.: wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Tipo da aba"
+  },
+  "regular": {
+    "message": "Normal"
+  },
+  "pinned": {
+    "message": "Fixada"
+  },
+  "essential": {
+    "message": "Essencial"
+  },
+  "mobile_site": {
+    "message": "Site móvel"
+  },
+  "mobile_site_hint": {
+    "message": "Identifica como Firefox no Android. Recarrega a aba ao alterar."
+  },
+  "full_page": {
+    "message": "Página completa"
+  },
+  "full_page_hint": {
+    "message": "Carrega o site como a barra lateral inteira, em vez de dentro de um quadro. Indicado para sites que apresentam problemas quando incorporados. Oculta a barra de abas enquanto estiver aberta."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "folder_name": {
+    "message": "Nome da pasta"
+  },
+  "folder_icon": {
+    "message": "Ícone da pasta"
+  },
+  "letters": {
+    "message": "Letras"
+  },
+  "icon": {
+    "message": "Ícone"
+  },
+  "folder_auto_name": {
+    "message": "Automático pelo nome"
+  },
+  "create": {
+    "message": "Criar"
+  },
+  "options_browsing": {
+    "message": "Navegação"
+  },
+  "search_engine": {
+    "message": "Mecanismo de pesquisa"
+  },
+  "search_engine_hint": {
+    "message": "Usado quando você digita algo na barra de endereço que não é um endereço web. Alguns mecanismos podem mostrar uma página de consentimento dentro da barra lateral."
+  },
+  "options_layout": {
+    "message": "Layout"
+  },
+  "tab_layout": {
+    "message": "Layout das abas"
+  },
+  "vertical_tabs": {
+    "message": "Abas verticais"
+  },
+  "horizontal_tabs": {
+    "message": "Abas horizontais (faixa clássica)"
+  },
+  "tab_bar_side": {
+    "message": "Lado da barra de abas (abas verticais)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Define de que lado da barra lateral a barra de abas fica. O Firefox decide em que lado da janela fica toda a barra lateral; use as próprias configurações do Firefox para isso."
+  },
+  "left": {
+    "message": "Esquerda"
+  },
+  "right": {
+    "message": "Direita"
+  },
+  "address_bar": {
+    "message": "Barra de endereço"
+  },
+  "show_address_bar": {
+    "message": "Mostrar barra de endereço"
+  },
+  "address_bar_hint": {
+    "message": "Contém voltar, avançar e recarregar, um botão para copiar o link, um campo de endereço e uma lista das páginas visitadas na aba atual. Com abas verticais, fica acima; com abas horizontais, fica abaixo da faixa de abas. Quando desativada, voltar, avançar e recarregar vão para a barra de ferramentas inferior."
+  },
+  "tab_bar_behavior": {
+    "message": "Comportamento da barra de abas"
+  },
+  "compact_mode": {
+    "message": "Modo compacto"
+  },
+  "compact_mode_hint": {
+    "message": "Reduz a barra de abas a uma faixa fina de ícones. Apenas para abas verticais."
+  },
+  "expand_on_hover": {
+    "message": "Expandir ao passar o mouse"
+  },
+  "expand_on_hover_hint": {
+    "message": "No modo compacto, mostra os nomes completos das abas quando o cursor passa pela faixa."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Ocultar até passar o mouse"
+  },
+  "auto_hide_hint": {
+    "message": "As barras ocultas reaparecem quando o cursor passa pela borda (a borda superior para a barra de endereço). Funciona junto com o modo compacto."
+  },
+  "off": {
+    "message": "Desativado"
+  },
+  "address_bar_only": {
+    "message": "Somente barra de endereço"
+  },
+  "tab_bar_only": {
+    "message": "Somente barra de abas"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Barra de endereço e barra de abas"
+  },
+  "auto_hide_both": {
+    "message": "Ocultar automaticamente a faixa de abas e a barra de endereço"
+  },
+  "auto_hide_both_hint": {
+    "message": "Com abas horizontais, ambas ficam no topo e se ocultam ou reaparecem juntas ao passar o cursor pela borda superior."
+  },
+  "hover_style": {
+    "message": "Estilo ao passar o mouse"
+  },
+  "hover_style_hint": {
+    "message": "Define como a barra aparece ao expandir ou revelar-se."
+  },
+  "float_over_page": {
+    "message": "Flutuar sobre a página"
+  },
+  "push_page_aside": {
+    "message": "Empurrar a página"
+  },
+  "toolbar_buttons": {
+    "message": "Botões da barra"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Estas ficam na parte inferior da barra de abas (de baixo para cima no modo compacto e da esquerda para a direita quando expandida). Configurações e Recarregar sempre são exibidos."
+  },
+  "collapse_expand_button": {
+    "message": "Botão Recolher / expandir"
+  },
+  "back_button": {
+    "message": "Botão Voltar"
+  },
+  "forward_button": {
+    "message": "Botão Avançar"
+  },
+  "back_forward_hint": {
+    "message": "Voltar e Avançar só aparecem quando há uma página para navegar. Ficam na barra de endereço quando ela estiver visível; caso contrário, ficam nesta barra de ferramentas."
+  },
+  "tab_appearance": {
+    "message": "Aparência das abas"
+  },
+  "tab_display": {
+    "message": "Exibição das abas"
+  },
+  "favicon_and_name": {
+    "message": "Ícone + nome"
+  },
+  "favicon_only": {
+    "message": "Somente ícone"
+  },
+  "name_only": {
+    "message": "Somente nome"
+  },
+  "tab_size": {
+    "message": "Tamanho das abas"
+  },
+  "tab_size_hint": {
+    "message": "Altera favicons, botões, altura das abas e texto nos dois layouts. Médio corresponde à barra lateral do Zen."
+  },
+  "small": {
+    "message": "Pequeno"
+  },
+  "medium": {
+    "message": "Médio"
+  },
+  "large": {
+    "message": "Grande"
+  },
+  "essentials_background_box": {
+    "message": "Caixa de fundo dos essenciais"
+  },
+  "essentials_all": {
+    "message": "Em todos os Essenciais"
+  },
+  "essentials_active": {
+    "message": "Somente no Essencial selecionado"
+  },
+  "essentials_off": {
+    "message": "Desativado (apenas contorno)"
+  },
+  "always_show_tab_bar": {
+    "message": "Mostrar sempre a barra de abas"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Ocultar automaticamente a barra de abas"
+  },
+  "expand_tab_bar": {
+    "message": "Expandir barra de abas"
+  },
+  "collapse_compact_strip": {
+    "message": "Recolher para faixa compacta"
+  },
+  "hard_reload_clearing": {
+    "message": "Recarregamento completo: limpando os caches deste site…"
+  },
+  "browsing_permission_needed": {
+    "message": "Limpar dados do site requer a permissão de dados de navegação."
+  },
+  "site_data_cleared": {
+    "message": "Dados do site para $HOST$: $REPORT$. Recarregando…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Pasta"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nClique para $STATE$; clique com o botão direito para mais opções",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nClique duas vezes para editar; clique com o botão direito para mais opções",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "expandir"
+  },
+  "collapse": {
+    "message": "recolher"
+  },
+  "tab": {
+    "message": "aba"
+  },
+  "tabs": {
+    "message": "abas"
+  },
+  "close_tab": {
+    "message": "Fechar aba"
+  },
+  "invalid_address": {
+    "message": "Isso não parece ser um endereço web válido."
+  },
+  "host_access_denied": {
+    "message": "O acesso a $HOST$ não foi concedido, portanto o site pode recusar o carregamento se bloquear incorporação.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "O acesso a $HOST$ não foi concedido, portanto o site pode recusar o carregamento se bloquear incorporação. Edite a aba e tente novamente.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Não foi possível copiar o link."
+  },
+  "history_empty": {
+    "message": "Nenhuma página visitada nesta aba ainda."
+  },
+  "clear_history": {
+    "message": "Limpar o histórico desta aba"
+  },
+  "edit": {
+    "message": "Editar…"
+  },
+  "hard_reload_menu": {
+    "message": "Recarregamento completo (limpar caches)"
+  },
+  "clear_site_data": {
+    "message": "Limpar dados do site e recarregar…"
+  },
+  "unload_tab": {
+    "message": "Descarregar aba"
+  },
+  "use_desktop_site": {
+    "message": "Usar versão para computador"
+  },
+  "use_mobile_site": {
+    "message": "Usar versão móvel"
+  },
+  "show_in_frame": {
+    "message": "Mostrar em um quadro"
+  },
+  "pin_tab": {
+    "message": "Fixar aba"
+  },
+  "add_to_essentials": {
+    "message": "Adicionar aos Essenciais"
+  },
+  "make_regular": {
+    "message": "Transformar em normal"
+  },
+  "remove_from_folder": {
+    "message": "Remover da pasta"
+  },
+  "move_to_folder": {
+    "message": "Mover para $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Nova pasta com esta aba…"
+  },
+  "expand_folder": {
+    "message": "Expandir pasta"
+  },
+  "collapse_folder": {
+    "message": "Recolher pasta"
+  },
+  "new_tab_in_folder": {
+    "message": "Nova aba na pasta…"
+  },
+  "edit_folder": {
+    "message": "Editar pasta…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Descarregar abas da pasta"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Desagrupar (manter abas)"
+  },
+  "delete_folder": {
+    "message": "Excluir pasta"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Excluir pasta e fechar abas"
+  },
+  "edit_tab": {
+    "message": "Editar aba"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "back_to_sidebar": {
+    "message": "Voltar às abas da Web Sidebar"
+  }
+}

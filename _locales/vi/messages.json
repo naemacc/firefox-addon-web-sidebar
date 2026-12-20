@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Trình duyệt nhỏ trong thanh bên. Mở bất kỳ trang web nào dưới dạng thẻ có tên, cùng thanh địa chỉ, tìm kiếm, lùi/tới và lịch sử. Không thu thập dữ liệu."
+  },
+  "command_toggle_sidebar": {
+    "message": "Bật/tắt Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Cài đặt thanh bên"
+  },
+  "sidebar_settings_title": {
+    "message": "Cài đặt Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Sao chép liên kết"
+  },
+  "address_placeholder": {
+    "message": "Tìm kiếm hoặc nhập địa chỉ"
+  },
+  "history_title": {
+    "message": "Trang đã truy cập trong thẻ này"
+  },
+  "tabs_aria": {
+    "message": "Thẻ"
+  },
+  "essential_tabs": {
+    "message": "Mục thiết yếu"
+  },
+  "pinned_tabs": {
+    "message": "Đã ghim"
+  },
+  "add_tab": {
+    "message": "Thêm thẻ"
+  },
+  "new_tab": {
+    "message": "Thẻ mới"
+  },
+  "new_folder": {
+    "message": "Thư mục mới"
+  },
+  "collapse_sidebar": {
+    "message": "Thu gọn thanh bên"
+  },
+  "back": {
+    "message": "Quay lại"
+  },
+  "forward": {
+    "message": "Tiến tới"
+  },
+  "reload": {
+    "message": "Tải lại"
+  },
+  "reload_tooltip": {
+    "message": "Tải lại / thử lại (Shift+nhấp hoặc nhấp chuột phải: tải lại cứng)"
+  },
+  "empty_tabs": {
+    "message": "Chưa có thẻ nào. Nhấn “Thẻ mới” rồi nhập trang web hoặc nội dung tìm kiếm."
+  },
+  "direct_prompt": {
+    "message": "Thẻ này mở dưới dạng trang đầy đủ, không nằm trong khung."
+  },
+  "open_full_page": {
+    "message": "Mở trang đầy đủ"
+  },
+  "name_optional": {
+    "message": "Tên (không bắt buộc)"
+  },
+  "website_or_search": {
+    "message": "Trang web hoặc tìm kiếm (ví dụ wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Loại thẻ"
+  },
+  "regular": {
+    "message": "Thường"
+  },
+  "pinned": {
+    "message": "Đã ghim"
+  },
+  "essential": {
+    "message": "Thiết yếu"
+  },
+  "mobile_site": {
+    "message": "Trang di động"
+  },
+  "mobile_site_hint": {
+    "message": "Nhận dạng như Firefox trên Android. Tải lại thẻ khi thay đổi."
+  },
+  "full_page": {
+    "message": "Trang đầy đủ"
+  },
+  "full_page_hint": {
+    "message": "Tải trang web dưới dạng toàn bộ thanh bên thay vì trong khung. Ẩn thanh thẻ khi mở; dùng thẻ mép hoặc mở lại thanh bên để quay lại."
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "folder_name": {
+    "message": "Tên thư mục"
+  },
+  "folder_icon": {
+    "message": "Biểu tượng thư mục"
+  },
+  "letters": {
+    "message": "Chữ"
+  },
+  "icon": {
+    "message": "Biểu tượng"
+  },
+  "folder_auto_name": {
+    "message": "Tự động từ tên"
+  },
+  "create": {
+    "message": "Tạo"
+  },
+  "options_browsing": {
+    "message": "Duyệt web"
+  },
+  "search_engine": {
+    "message": "Công cụ tìm kiếm"
+  },
+  "search_engine_hint": {
+    "message": "Dùng khi nhập vào thanh địa chỉ nội dung không phải địa chỉ web. Một số công cụ tìm kiếm có thể hiển thị trang đồng ý trong thanh bên."
+  },
+  "options_layout": {
+    "message": "Bố cục"
+  },
+  "tab_layout": {
+    "message": "Bố cục thẻ"
+  },
+  "vertical_tabs": {
+    "message": "Thẻ dọc"
+  },
+  "horizontal_tabs": {
+    "message": "Thẻ ngang (thanh cổ điển)"
+  },
+  "tab_bar_side": {
+    "message": "Vị trí thanh thẻ (thẻ dọc)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Chọn thanh thẻ nằm ở bên nào của thanh bên. Firefox quyết định thanh bên nằm ở bên nào của cửa sổ."
+  },
+  "left": {
+    "message": "Trái"
+  },
+  "right": {
+    "message": "Phải"
+  },
+  "address_bar": {
+    "message": "Thanh địa chỉ"
+  },
+  "show_address_bar": {
+    "message": "Hiện thanh địa chỉ"
+  },
+  "address_bar_hint": {
+    "message": "Bao gồm lùi, tiến, tải lại, sao chép liên kết, địa chỉ và trang đã truy cập trong thẻ hiện tại."
+  },
+  "tab_bar_behavior": {
+    "message": "Hành vi thanh thẻ"
+  },
+  "compact_mode": {
+    "message": "Chế độ gọn"
+  },
+  "compact_mode_hint": {
+    "message": "Thu gọn thanh thẻ thành một dải biểu tượng mảnh. Chỉ dùng cho thẻ dọc."
+  },
+  "expand_on_hover": {
+    "message": "Mở rộng khi rê chuột"
+  },
+  "expand_on_hover_hint": {
+    "message": "Ở chế độ gọn, hiển thị tên đầy đủ khi di chuột qua dải."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Tự động ẩn đến khi rê chuột"
+  },
+  "auto_hide_hint": {
+    "message": "Thanh ẩn sẽ hiện lại khi di chuột qua mép. Hoạt động cùng chế độ gọn."
+  },
+  "off": {
+    "message": "Tắt"
+  },
+  "address_bar_only": {
+    "message": "Chỉ thanh địa chỉ"
+  },
+  "tab_bar_only": {
+    "message": "Chỉ thanh thẻ"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Thanh địa chỉ và thanh thẻ"
+  },
+  "auto_hide_both": {
+    "message": "Tự động ẩn thanh thẻ và thanh địa chỉ"
+  },
+  "auto_hide_both_hint": {
+    "message": "Với thẻ ngang, cả hai đều ở trên nên cùng ẩn và hiện lại."
+  },
+  "hover_style": {
+    "message": "Kiểu khi rê chuột"
+  },
+  "hover_style_hint": {
+    "message": "Quy định cách thanh xuất hiện khi mở rộng hoặc hiện ra."
+  },
+  "float_over_page": {
+    "message": "Nổi trên trang"
+  },
+  "push_page_aside": {
+    "message": "Đẩy trang sang bên"
+  },
+  "toolbar_buttons": {
+    "message": "Nút thanh công cụ"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Các nút nằm ở dưới thanh thẻ. Cài đặt và Tải lại luôn hiển thị."
+  },
+  "collapse_expand_button": {
+    "message": "Nút thu gọn / mở rộng"
+  },
+  "back_button": {
+    "message": "Nút Quay lại"
+  },
+  "forward_button": {
+    "message": "Nút Tiến tới"
+  },
+  "back_forward_hint": {
+    "message": "Lùi và Tiến chỉ xuất hiện khi có trang tương ứng. Chúng nằm trong thanh địa chỉ hoặc thanh công cụ này."
+  },
+  "tab_appearance": {
+    "message": "Giao diện thẻ"
+  },
+  "tab_display": {
+    "message": "Cách hiển thị thẻ"
+  },
+  "favicon_and_name": {
+    "message": "Biểu tượng + tên"
+  },
+  "favicon_only": {
+    "message": "Chỉ biểu tượng"
+  },
+  "name_only": {
+    "message": "Chỉ tên"
+  },
+  "tab_size": {
+    "message": "Kích thước thẻ"
+  },
+  "tab_size_hint": {
+    "message": "Thay đổi biểu tượng, nút, chiều cao thẻ và chữ trong cả hai bố cục. Cỡ vừa khớp thanh bên của Zen."
+  },
+  "small": {
+    "message": "Nhỏ"
+  },
+  "medium": {
+    "message": "Trung bình"
+  },
+  "large": {
+    "message": "Lớn"
+  },
+  "essentials_background_box": {
+    "message": "Khung nền mục thiết yếu"
+  },
+  "essentials_all": {
+    "message": "Tất cả mục thiết yếu"
+  },
+  "essentials_active": {
+    "message": "Chỉ mục thiết yếu đang chọn"
+  },
+  "essentials_off": {
+    "message": "Tắt (chỉ viền khi chọn)"
+  },
+  "always_show_tab_bar": {
+    "message": "Luôn hiện thanh thẻ"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Tự động ẩn thanh thẻ"
+  },
+  "expand_tab_bar": {
+    "message": "Mở rộng thanh thẻ"
+  },
+  "collapse_compact_strip": {
+    "message": "Thu gọn thành dải nhỏ"
+  },
+  "hard_reload_clearing": {
+    "message": "Tải lại cứng: đang xóa bộ nhớ đệm của trang…"
+  },
+  "browsing_permission_needed": {
+    "message": "Xóa dữ liệu trang cần quyền truy cập dữ liệu duyệt web."
+  },
+  "site_data_cleared": {
+    "message": "Dữ liệu trang cho $HOST$: $REPORT$. Đang tải lại…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Thư mục"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nNhấp để $STATE$; nhấp chuột phải để xem thêm",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nNhấp đúp để sửa; nhấp chuột phải để xem thêm",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "mở rộng"
+  },
+  "collapse": {
+    "message": "thu gọn"
+  },
+  "tab": {
+    "message": "thẻ"
+  },
+  "tabs": {
+    "message": "thẻ"
+  },
+  "close_tab": {
+    "message": "Đóng thẻ"
+  },
+  "invalid_address": {
+    "message": "Địa chỉ này không giống một địa chỉ web hợp lệ."
+  },
+  "host_access_denied": {
+    "message": "Không được cấp quyền truy cập $HOST$, nên trang có thể từ chối tải nếu chặn nhúng.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Không được cấp quyền truy cập $HOST$, nên trang có thể từ chối tải nếu chặn nhúng. Hãy sửa thẻ rồi thử lại.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Không thể sao chép liên kết."
+  },
+  "history_empty": {
+    "message": "Chưa có trang nào được truy cập trong thẻ này."
+  },
+  "clear_history": {
+    "message": "Xóa lịch sử của thẻ này"
+  },
+  "edit": {
+    "message": "Chỉnh sửa…"
+  },
+  "hard_reload_menu": {
+    "message": "Tải lại cứng (xóa bộ nhớ đệm)"
+  },
+  "clear_site_data": {
+    "message": "Xóa dữ liệu trang và tải lại…"
+  },
+  "unload_tab": {
+    "message": "Dỡ thẻ"
+  },
+  "use_desktop_site": {
+    "message": "Dùng trang máy tính"
+  },
+  "use_mobile_site": {
+    "message": "Dùng trang di động"
+  },
+  "show_in_frame": {
+    "message": "Hiện trong khung"
+  },
+  "pin_tab": {
+    "message": "Ghim thẻ"
+  },
+  "add_to_essentials": {
+    "message": "Thêm vào Essentials"
+  },
+  "make_regular": {
+    "message": "Chuyển thành thẻ thường"
+  },
+  "remove_from_folder": {
+    "message": "Xóa khỏi thư mục"
+  },
+  "move_to_folder": {
+    "message": "Di chuyển tới $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Thư mục mới với thẻ này…"
+  },
+  "expand_folder": {
+    "message": "Mở rộng thư mục"
+  },
+  "collapse_folder": {
+    "message": "Thu gọn thư mục"
+  },
+  "new_tab_in_folder": {
+    "message": "Thẻ mới trong thư mục…"
+  },
+  "edit_folder": {
+    "message": "Chỉnh sửa thư mục…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Ngừng tải thẻ trong thư mục"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Bỏ nhóm (giữ thẻ)"
+  },
+  "delete_folder": {
+    "message": "Xóa thư mục"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Xóa thư mục và đóng thẻ"
+  },
+  "edit_tab": {
+    "message": "Chỉnh sửa thẻ"
+  },
+  "add": {
+    "message": "Thêm"
+  },
+  "back_to_sidebar": {
+    "message": "Quay lại thẻ Web Sidebar"
+  }
+}

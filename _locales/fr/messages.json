@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Un mini navigateur dans votre barre latérale. Ouvrez n’importe quel site comme un onglet nommé, avec barre d’adresse, recherche, retour/avance et historique. Aucun collecte de données."
+  },
+  "command_toggle_sidebar": {
+    "message": "Afficher ou masquer Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Paramètres de la barre latérale"
+  },
+  "sidebar_settings_title": {
+    "message": "Paramètres de Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Copier le lien"
+  },
+  "address_placeholder": {
+    "message": "Rechercher ou saisir une adresse"
+  },
+  "history_title": {
+    "message": "Pages consultées dans cet onglet"
+  },
+  "tabs_aria": {
+    "message": "Onglets"
+  },
+  "essential_tabs": {
+    "message": "Essentiels"
+  },
+  "pinned_tabs": {
+    "message": "Épinglés"
+  },
+  "add_tab": {
+    "message": "Ajouter un onglet"
+  },
+  "new_tab": {
+    "message": "Nouvel onglet"
+  },
+  "new_folder": {
+    "message": "Nouveau dossier"
+  },
+  "collapse_sidebar": {
+    "message": "Réduire la barre latérale"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "forward": {
+    "message": "Avancer"
+  },
+  "reload": {
+    "message": "Actualiser"
+  },
+  "reload_tooltip": {
+    "message": "Recharger / réessayer (Maj+clic ou clic droit : rechargement forcé)"
+  },
+  "empty_tabs": {
+    "message": "Aucun onglet. Appuyez sur « Nouvel onglet » puis saisissez un site ou une recherche."
+  },
+  "direct_prompt": {
+    "message": "Cet onglet s’ouvre comme une page complète, pas dans une fenêtre intégrée."
+  },
+  "open_full_page": {
+    "message": "Ouvrir la page complète"
+  },
+  "name_optional": {
+    "message": "Nom (facultatif)"
+  },
+  "website_or_search": {
+    "message": "Site ou recherche (ex. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Type d’onglet"
+  },
+  "regular": {
+    "message": "Normal"
+  },
+  "pinned": {
+    "message": "Épinglé"
+  },
+  "essential": {
+    "message": "Essentiel"
+  },
+  "mobile_site": {
+    "message": "Site mobile"
+  },
+  "mobile_site_hint": {
+    "message": "Identifie comme Firefox sur Android. Recharge l’onglet lorsque ce réglage change."
+  },
+  "full_page": {
+    "message": "Page complète"
+  },
+  "full_page_hint": {
+    "message": "Charge le site comme toute la barre latérale plutôt que dans un cadre. Masque la barre d’onglets pendant l’ouverture."
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "folder_name": {
+    "message": "Nom du dossier"
+  },
+  "folder_icon": {
+    "message": "Icône du dossier"
+  },
+  "letters": {
+    "message": "Lettres"
+  },
+  "icon": {
+    "message": "Icône"
+  },
+  "folder_auto_name": {
+    "message": "Automatique selon le nom"
+  },
+  "create": {
+    "message": "Créer"
+  },
+  "options_browsing": {
+    "message": "Navigation"
+  },
+  "search_engine": {
+    "message": "Moteur de recherche"
+  },
+  "search_engine_hint": {
+    "message": "Utilisé lorsque le texte saisi dans la barre d’adresse n’est pas une adresse web. Certains moteurs peuvent afficher une page de consentement."
+  },
+  "options_layout": {
+    "message": "Disposition"
+  },
+  "tab_layout": {
+    "message": "Disposition des onglets"
+  },
+  "vertical_tabs": {
+    "message": "Onglets verticaux"
+  },
+  "horizontal_tabs": {
+    "message": "Onglets horizontaux (barre classique)"
+  },
+  "tab_bar_side": {
+    "message": "Côté de la barre d’onglets (verticale)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Indique de quel côté de la barre latérale se trouve la barre d’onglets. Firefox décide du côté de la fenêtre."
+  },
+  "left": {
+    "message": "Gauche"
+  },
+  "right": {
+    "message": "Droite"
+  },
+  "address_bar": {
+    "message": "Barre d’adresse"
+  },
+  "show_address_bar": {
+    "message": "Afficher la barre d’adresse"
+  },
+  "address_bar_hint": {
+    "message": "Contient retour, avance, rechargement, copie du lien, adresse et pages visitées dans l’onglet."
+  },
+  "tab_bar_behavior": {
+    "message": "Comportement de la barre"
+  },
+  "compact_mode": {
+    "message": "Mode compact"
+  },
+  "compact_mode_hint": {
+    "message": "Réduit la barre d’onglets à une fine rangée d’icônes. Onglets verticaux uniquement."
+  },
+  "expand_on_hover": {
+    "message": "Étendre au survol"
+  },
+  "expand_on_hover_hint": {
+    "message": "En mode compact, affiche les noms complets au survol."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Masquer jusqu’au survol"
+  },
+  "auto_hide_hint": {
+    "message": "Les barres masquées réapparaissent au survol de leur bord. Fonctionne avec le mode compact."
+  },
+  "off": {
+    "message": "Désactivé"
+  },
+  "address_bar_only": {
+    "message": "Barre d’adresse seulement"
+  },
+  "tab_bar_only": {
+    "message": "Barre d’onglets seulement"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Barre d’adresse et barre d’onglets"
+  },
+  "auto_hide_both": {
+    "message": "Masquer automatiquement les onglets et l’adresse"
+  },
+  "auto_hide_both_hint": {
+    "message": "Avec les onglets horizontaux, les deux barres se masquent ensemble au survol du haut."
+  },
+  "hover_style": {
+    "message": "Style au survol"
+  },
+  "hover_style_hint": {
+    "message": "Définit l’apparence de la barre lorsqu’elle s’étend ou apparaît."
+  },
+  "float_over_page": {
+    "message": "Survoler la page"
+  },
+  "push_page_aside": {
+    "message": "Pousser la page"
+  },
+  "toolbar_buttons": {
+    "message": "Boutons de la barre"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Ces boutons sont en bas de la barre d’onglets. Paramètres et Recharger sont toujours affichés."
+  },
+  "collapse_expand_button": {
+    "message": "Bouton réduire / étendre"
+  },
+  "back_button": {
+    "message": "Bouton Retour"
+  },
+  "forward_button": {
+    "message": "Bouton Avancer"
+  },
+  "back_forward_hint": {
+    "message": "Retour et Avant n’apparaissent que lorsqu’une page est disponible. Ils sont dans la barre d’adresse ou dans cette barre d’outils."
+  },
+  "tab_appearance": {
+    "message": "Apparence des onglets"
+  },
+  "tab_display": {
+    "message": "Affichage des onglets"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + nom"
+  },
+  "favicon_only": {
+    "message": "Favicon seulement"
+  },
+  "name_only": {
+    "message": "Nom seulement"
+  },
+  "tab_size": {
+    "message": "Taille des onglets"
+  },
+  "tab_size_hint": {
+    "message": "Ajuste les favicons, boutons, hauteur et texte. Moyen correspond à la barre latérale de Zen."
+  },
+  "small": {
+    "message": "Petit"
+  },
+  "medium": {
+    "message": "Moyen"
+  },
+  "large": {
+    "message": "Grand"
+  },
+  "essentials_background_box": {
+    "message": "Fond des Essentials"
+  },
+  "essentials_all": {
+    "message": "Sur chaque Essential"
+  },
+  "essentials_active": {
+    "message": "Seulement sur l’Essential sélectionné"
+  },
+  "essentials_off": {
+    "message": "Désactivé (contour seulement)"
+  },
+  "always_show_tab_bar": {
+    "message": "Toujours afficher la barre"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Masquer automatiquement la barre"
+  },
+  "expand_tab_bar": {
+    "message": "Étendre la barre d’onglets"
+  },
+  "collapse_compact_strip": {
+    "message": "Réduire en barre compacte"
+  },
+  "hard_reload_clearing": {
+    "message": "Rechargement forcé : effacement du cache du site…"
+  },
+  "browsing_permission_needed": {
+    "message": "Effacer les données du site nécessite l’autorisation de données de navigation."
+  },
+  "site_data_cleared": {
+    "message": "Données du site pour $HOST$ : $REPORT$. Rechargement…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Dossier"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nCliquer pour $STATE$, clic droit pour plus",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDouble-clic pour modifier, clic droit pour plus",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "déplier"
+  },
+  "collapse": {
+    "message": "replier"
+  },
+  "tab": {
+    "message": "onglet"
+  },
+  "tabs": {
+    "message": "onglets"
+  },
+  "close_tab": {
+    "message": "Fermer l’onglet"
+  },
+  "invalid_address": {
+    "message": "Cette adresse ne semble pas être une adresse web valide."
+  },
+  "host_access_denied": {
+    "message": "L’accès à $HOST$ n’a pas été accordé ; la page peut refuser de charger si elle bloque l’insertion.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "L’accès à $HOST$ n’a pas été accordé ; la page peut refuser de charger si elle bloque l’insertion. Modifiez l’onglet puis réessayez.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Impossible de copier le lien."
+  },
+  "history_empty": {
+    "message": "Aucune page visitée dans cet onglet."
+  },
+  "clear_history": {
+    "message": "Effacer l’historique de cet onglet"
+  },
+  "edit": {
+    "message": "Modifier…"
+  },
+  "hard_reload_menu": {
+    "message": "Rechargement forcé (effacer le cache)"
+  },
+  "clear_site_data": {
+    "message": "Effacer les données du site et recharger…"
+  },
+  "unload_tab": {
+    "message": "Décharger l’onglet"
+  },
+  "use_desktop_site": {
+    "message": "Utiliser le site bureau"
+  },
+  "use_mobile_site": {
+    "message": "Utiliser le site mobile"
+  },
+  "show_in_frame": {
+    "message": "Afficher dans une fenêtre intégrée"
+  },
+  "pin_tab": {
+    "message": "Épingler l’onglet"
+  },
+  "add_to_essentials": {
+    "message": "Ajouter aux Essentials"
+  },
+  "make_regular": {
+    "message": "Rendre normal"
+  },
+  "remove_from_folder": {
+    "message": "Retirer du dossier"
+  },
+  "move_to_folder": {
+    "message": "Déplacer vers $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Nouveau dossier avec cet onglet…"
+  },
+  "expand_folder": {
+    "message": "Étendre le dossier"
+  },
+  "collapse_folder": {
+    "message": "Réduire le dossier"
+  },
+  "new_tab_in_folder": {
+    "message": "Nouvel onglet dans le dossier…"
+  },
+  "edit_folder": {
+    "message": "Modifier le dossier…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Décharger les onglets du dossier"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Dégrouper (conserver les onglets)"
+  },
+  "delete_folder": {
+    "message": "Supprimer le dossier"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Supprimer le dossier et fermer les onglets"
+  },
+  "edit_tab": {
+    "message": "Modifier l’onglet"
+  },
+  "add": {
+    "message": "Ajouter"
+  },
+  "back_to_sidebar": {
+    "message": "Retour aux onglets de Web Sidebar"
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "側邊欄中的迷你瀏覽器。以具名稱的分頁開啟任何網站，並提供網址列、搜尋、上一頁/下一頁及歷史記錄。不會收集資料。"
+  },
+  "sidebar_settings": {
+    "message": "側邊欄設定"
+  },
+  "sidebar_settings_title": {
+    "message": "Web Sidebar 設定"
+  },
+  "copy_link": {
+    "message": "複製連結"
+  },
+  "address_placeholder": {
+    "message": "搜尋或輸入網址"
+  },
+  "history_title": {
+    "message": "此分頁瀏覽過的頁面"
+  },
+  "tabs_aria": {
+    "message": "分頁"
+  },
+  "essential_tabs": {
+    "message": "常用項目"
+  },
+  "pinned_tabs": {
+    "message": "已釘選"
+  },
+  "add_tab": {
+    "message": "新增分頁"
+  },
+  "new_tab": {
+    "message": "新增分頁"
+  },
+  "new_folder": {
+    "message": "新增資料夾"
+  },
+  "collapse_sidebar": {
+    "message": "收合側邊欄"
+  },
+  "back": {
+    "message": "上一頁"
+  },
+  "forward": {
+    "message": "下一頁"
+  },
+  "reload": {
+    "message": "重新載入"
+  },
+  "reload_tooltip": {
+    "message": "重新載入 / 重試（Shift+點按或右鍵：強制重新載入）"
+  },
+  "empty_tabs": {
+    "message": "尚無分頁。按「新增分頁」，然後輸入網站或搜尋內容。"
+  },
+  "direct_prompt": {
+    "message": "此分頁會以整頁方式開啟，而不是在框架中開啟。"
+  },
+  "open_full_page": {
+    "message": "開啟整頁"
+  },
+  "name_optional": {
+    "message": "名稱（選填）"
+  },
+  "website_or_search": {
+    "message": "網站或搜尋（例如 wikipedia.org）"
+  },
+  "tab_type": {
+    "message": "分頁類型"
+  },
+  "regular": {
+    "message": "一般"
+  },
+  "pinned": {
+    "message": "釘選"
+  },
+  "essential": {
+    "message": "常用項目"
+  },
+  "mobile_site": {
+    "message": "行動網站"
+  },
+  "mobile_site_hint": {
+    "message": "以 Android 上的 Firefox 身分存取。變更後會重新載入分頁。"
+  },
+  "full_page": {
+    "message": "整頁"
+  },
+  "full_page_hint": {
+    "message": "將網站作為完整側邊欄載入，而非放在框架中；適合無法嵌入的網站。開啟時隱藏分頁列，可使用邊緣分頁或重新開啟側邊欄返回。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "folder_name": {
+    "message": "資料夾名稱"
+  },
+  "folder_icon": {
+    "message": "資料夾圖示"
+  },
+  "letters": {
+    "message": "字母"
+  },
+  "icon": {
+    "message": "圖示"
+  },
+  "folder_auto_name": {
+    "message": "依名稱自動產生"
+  },
+  "create": {
+    "message": "建立"
+  },
+  "options_browsing": {
+    "message": "瀏覽"
+  },
+  "search_engine": {
+    "message": "搜尋引擎"
+  },
+  "search_engine_hint": {
+    "message": "用於地址列中輸入的非網址文字。部分搜尋引擎可能會在側邊欄內顯示同意頁面。"
+  },
+  "options_layout": {
+    "message": "版面"
+  },
+  "tab_layout": {
+    "message": "分頁版面"
+  },
+  "vertical_tabs": {
+    "message": "垂直分頁"
+  },
+  "horizontal_tabs": {
+    "message": "水平分頁（經典列）"
+  },
+  "tab_bar_side": {
+    "message": "分頁列位置（垂直分頁）"
+  },
+  "tab_bar_side_hint": {
+    "message": "設定分頁列位於側邊欄面板的哪一側。Firefox 決定整個側邊欄在視窗的哪一側；請使用 Firefox 自身的側邊欄設定。"
+  },
+  "left": {
+    "message": "左側"
+  },
+  "right": {
+    "message": "右側"
+  },
+  "address_bar": {
+    "message": "網址列"
+  },
+  "show_address_bar": {
+    "message": "顯示網址列"
+  },
+  "address_bar_hint": {
+    "message": "包含上一頁、下一頁、重新載入、複製連結、地址欄及目前分頁的瀏覽紀錄。垂直分頁時位於頂端，水平分頁時位於分頁列下方。"
+  },
+  "tab_bar_behavior": {
+    "message": "分頁列行為"
+  },
+  "compact_mode": {
+    "message": "精簡模式"
+  },
+  "compact_mode_hint": {
+    "message": "將分頁列縮成細圖示列；僅適用於垂直分頁。"
+  },
+  "expand_on_hover": {
+    "message": "游標懸停時展開"
+  },
+  "expand_on_hover_hint": {
+    "message": "緊凊模式下，滑鼠停留時顯示完整分頁名稱。"
+  },
+  "auto_hide_until_hovered": {
+    "message": "游標懸停前自動隱藏"
+  },
+  "auto_hide_hint": {
+    "message": "隱藏的列在滑鼠停留邊緣時重新顯示。可與緊凊模式搭配使用。"
+  },
+  "off": {
+    "message": "關閉"
+  },
+  "address_bar_only": {
+    "message": "僅網址列"
+  },
+  "tab_bar_only": {
+    "message": "僅分頁列"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "網址列與分頁列"
+  },
+  "auto_hide_both": {
+    "message": "自動隱藏分頁列和地址列"
+  },
+  "auto_hide_both_hint": {
+    "message": "水平分頁時兩者都位於頂端，停留上邊緣時一起隱藏或顯示。"
+  },
+  "hover_style": {
+    "message": "懸停樣式"
+  },
+  "hover_style_hint": {
+    "message": "設定列展開或顯示時的外觀。"
+  },
+  "float_over_page": {
+    "message": "浮在頁面上"
+  },
+  "push_page_aside": {
+    "message": "將頁面推開"
+  },
+  "toolbar_buttons": {
+    "message": "工具列按鈕"
+  },
+  "toolbar_buttons_hint": {
+    "message": "這些按鈕位於分頁列底部。設定和重新載入會始終顯示。"
+  },
+  "collapse_expand_button": {
+    "message": "收合/展開按鈕"
+  },
+  "back_button": {
+    "message": "上一頁按鈕"
+  },
+  "forward_button": {
+    "message": "下一頁按鈕"
+  },
+  "back_forward_hint": {
+    "message": "只有在有可前往或返回的頁面時才顯示。顯示地址列時位於其中，否則位於此工具列。"
+  },
+  "tab_appearance": {
+    "message": "分頁外觀"
+  },
+  "tab_display": {
+    "message": "分頁顯示"
+  },
+  "favicon_and_name": {
+    "message": "網站圖示 + 名稱"
+  },
+  "favicon_only": {
+    "message": "僅網站圖示"
+  },
+  "name_only": {
+    "message": "僅名稱"
+  },
+  "tab_size": {
+    "message": "分頁大小"
+  },
+  "tab_size_hint": {
+    "message": "在兩種版面中縮放圖示、按鈕、分頁高度和文字。中等尺寸與 Zen 的側邊欄相同。"
+  },
+  "small": {
+    "message": "小"
+  },
+  "medium": {
+    "message": "中"
+  },
+  "large": {
+    "message": "大"
+  },
+  "essentials_background_box": {
+    "message": "常用項目背景框"
+  },
+  "essentials_all": {
+    "message": "所有常用項目"
+  },
+  "essentials_active": {
+    "message": "僅選取的常用項目"
+  },
+  "essentials_off": {
+    "message": "關閉（僅選取項目顯示外框）"
+  },
+  "always_show_tab_bar": {
+    "message": "一律顯示分頁列"
+  },
+  "auto_hide_tab_bar": {
+    "message": "自動隱藏分頁列"
+  },
+  "expand_tab_bar": {
+    "message": "展開分頁列"
+  },
+  "collapse_compact_strip": {
+    "message": "收合為緊凑列"
+  },
+  "hard_reload_clearing": {
+    "message": "強制重新載入：正在清除此網站快取…"
+  },
+  "browsing_permission_needed": {
+    "message": "清除網站資料需要瀏覽資料權限。"
+  },
+  "site_data_cleared": {
+    "message": "$HOST$ 的網站資料：$REPORT$。正在重新載入…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "資料夾"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\n按一下以$STATE$，右鍵查看更多",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\n按兩下編輯，右鍵查看更多",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "展開"
+  },
+  "collapse": {
+    "message": "收合"
+  },
+  "tab": {
+    "message": "分頁"
+  },
+  "tabs": {
+    "message": "分頁"
+  },
+  "close_tab": {
+    "message": "關閉分頁"
+  },
+  "invalid_address": {
+    "message": "這似乎不是有效的網址。"
+  },
+  "host_access_denied": {
+    "message": "未授予 $HOST$ 的存取權，因此若頁面禁止嵌入，可能拒絕載入。",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "未授予 $HOST$ 的存取權，因此若頁面禁止嵌入，可能拒絕載入。請編輯分頁後再試。",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "無法複製連結。"
+  },
+  "history_empty": {
+    "message": "此分頁尚未瀏覽任何頁面。"
+  },
+  "clear_history": {
+    "message": "清除此分頁的歷史記錄"
+  },
+  "edit": {
+    "message": "編輯…"
+  },
+  "hard_reload_menu": {
+    "message": "強制重新載入（清除快取）"
+  },
+  "clear_site_data": {
+    "message": "清除網站資料並重新載入…"
+  },
+  "unload_tab": {
+    "message": "卸載分頁"
+  },
+  "use_desktop_site": {
+    "message": "使用桌面網站"
+  },
+  "use_mobile_site": {
+    "message": "使用行動網站"
+  },
+  "show_in_frame": {
+    "message": "在框架中顯示"
+  },
+  "pin_tab": {
+    "message": "釘選分頁"
+  },
+  "add_to_essentials": {
+    "message": "新增至 Essentials"
+  },
+  "make_regular": {
+    "message": "設為一般"
+  },
+  "remove_from_folder": {
+    "message": "從資料夾移除"
+  },
+  "move_to_folder": {
+    "message": "移動到 $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "以此分頁建立新資料夾…"
+  },
+  "expand_folder": {
+    "message": "展開資料夾"
+  },
+  "collapse_folder": {
+    "message": "收合資料夾"
+  },
+  "new_tab_in_folder": {
+    "message": "在資料夾中新建分頁…"
+  },
+  "edit_folder": {
+    "message": "編輯資料夾…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "卸載資料夾中的分頁"
+  },
+  "ungroup_keep_tabs": {
+    "message": "取消群組（保留分頁）"
+  },
+  "delete_folder": {
+    "message": "刪除資料夾"
+  },
+  "delete_folder_close_tabs": {
+    "message": "刪除資料夾並關閉分頁"
+  },
+  "edit_tab": {
+    "message": "編輯分頁"
+  },
+  "add": {
+    "message": "新增"
+  },
+  "back_to_sidebar": {
+    "message": "返回 Web Sidebar 分頁"
+  },
+  "command_toggle_sidebar": {
+    "message": "切換 Web Sidebar"
+  }
+}

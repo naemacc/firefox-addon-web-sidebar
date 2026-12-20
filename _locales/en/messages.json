@@ -1,0 +1,208 @@
+{
+  "extension_name": { "message": "Web Sidebar" },
+  "extension_description": {
+    "message": "A mini browser in your sidebar. Open any website as a named tab, with an address bar, search, back/forward and history. No data collection."
+  },
+  "command_toggle_sidebar": { "message": "Toggle the Web Sidebar" },
+  "sidebar_settings": { "message": "Sidebar settings" },
+  "sidebar_settings_title": { "message": "Web Sidebar settings" },
+  "copy_link": { "message": "Copy link" },
+  "address_placeholder": { "message": "Search or enter address" },
+  "history_title": { "message": "Pages visited in this tab" },
+  "tabs_aria": { "message": "Tabs" },
+  "essential_tabs": { "message": "Essentials" },
+  "pinned_tabs": { "message": "Pinned" },
+  "add_tab": { "message": "Add tab" },
+  "new_tab": { "message": "New tab" },
+  "new_folder": { "message": "New folder" },
+  "collapse_sidebar": { "message": "Collapse sidebar" },
+  "back": { "message": "Back" },
+  "forward": { "message": "Forward" },
+  "reload": { "message": "Reload" },
+  "reload_tooltip": {
+    "message": "Reload / retry (Shift+click or right-click: hard reload)"
+  },
+  "empty_tabs": {
+    "message": "No tabs yet. Press “New tab” and type a website or a search."
+  },
+  "direct_prompt": {
+    "message": "This tab opens as a full page, not inside a frame."
+  },
+  "open_full_page": { "message": "Open full page" },
+  "name_optional": { "message": "Name (optional)" },
+  "website_or_search": { "message": "Website or search (e.g. wikipedia.org)" },
+  "tab_type": { "message": "Tab type" },
+  "regular": { "message": "Regular" },
+  "pinned": { "message": "Pinned" },
+  "essential": { "message": "Essential" },
+  "mobile_site": { "message": "Mobile site" },
+  "mobile_site_hint": {
+    "message": "Identify as Firefox on Android. Reloads the tab when changed."
+  },
+  "full_page": { "message": "Full page" },
+  "full_page_hint": {
+    "message": "Load the site as the whole sidebar instead of in a frame, for sites that break when framed. Hides the tab bar while open; use the edge tab or reopen the sidebar to return."
+  },
+  "cancel": { "message": "Cancel" },
+  "save": { "message": "Save" },
+  "folder_name": { "message": "Folder name" },
+  "folder_icon": { "message": "Folder icon" },
+  "letters": { "message": "Letters" },
+  "icon": { "message": "Icon" },
+  "folder_auto_name": { "message": "Auto from the name" },
+  "create": { "message": "Create" },
+  "options_browsing": { "message": "Browsing" },
+  "search_engine": { "message": "Search engine" },
+  "search_engine_hint": {
+    "message": "Used when you type something in the address bar that isn't a web address. Some engines may show a consent page inside the sidebar."
+  },
+  "options_layout": { "message": "Layout" },
+  "tab_layout": { "message": "Tab layout" },
+  "vertical_tabs": { "message": "Vertical tabs" },
+  "horizontal_tabs": { "message": "Horizontal tabs (classic strip)" },
+  "tab_bar_side": { "message": "Tab bar side (vertical tabs)" },
+  "tab_bar_side_hint": {
+    "message": "Which side of the sidebar panel the tab bar sits on. Firefox decides which side of the window the whole sidebar is on; extensions cannot change that, so use Firefox's own sidebar settings for it."
+  },
+  "left": { "message": "Left" },
+  "right": { "message": "Right" },
+  "address_bar": { "message": "Address bar" },
+  "show_address_bar": { "message": "Show address bar" },
+  "address_bar_hint": {
+    "message": "Holds back, forward and reload, a copy-link button, an address field and a list of pages visited in the current tab. With vertical tabs it is a bar across the top; with horizontal tabs it sits below the tab strip. If off, back, forward and reload move to the bottom toolbar."
+  },
+  "tab_bar_behavior": { "message": "Tab bar behavior" },
+  "compact_mode": { "message": "Compact mode" },
+  "compact_mode_hint": {
+    "message": "Shrink the tab bar to a thin strip of icons. Vertical tabs only."
+  },
+  "expand_on_hover": { "message": "Expand on hover" },
+  "expand_on_hover_hint": {
+    "message": "While compact, show full tab names when you hover the strip."
+  },
+  "auto_hide_until_hovered": { "message": "Auto-hide until hovered" },
+  "auto_hide_hint": {
+    "message": "Hidden bars reappear when you hover their edge (the top edge for the address bar). Works together with compact mode."
+  },
+  "off": { "message": "Off" },
+  "address_bar_only": { "message": "Address bar only" },
+  "tab_bar_only": { "message": "Tab bar only" },
+  "address_bar_and_tab_bar": { "message": "Address bar and tab bar" },
+  "auto_hide_both": { "message": "Auto-hide the tab strip and address bar" },
+  "auto_hide_both_hint": {
+    "message": "With horizontal tabs both sit at the top, so they hide and reappear together when you hover the top edge."
+  },
+  "hover_style": { "message": "Hover style" },
+  "hover_style_hint": {
+    "message": "How the bar appears when it expands or reveals itself."
+  },
+  "float_over_page": { "message": "Float over the page" },
+  "push_page_aside": { "message": "Push the page aside" },
+  "toolbar_buttons": { "message": "Toolbar buttons" },
+  "toolbar_buttons_hint": {
+    "message": "These sit at the bottom of the tab bar (bottom to top when compact, left to right when expanded). Settings is always shown, and so is Reload."
+  },
+  "collapse_expand_button": { "message": "Collapse / expand button" },
+  "back_button": { "message": "Back button" },
+  "forward_button": { "message": "Forward button" },
+  "back_forward_hint": {
+    "message": "Back and Forward only appear when there is a page to go back or forward to. They sit in the address bar when it is shown, otherwise in this toolbar."
+  },
+  "tab_appearance": { "message": "Tab appearance" },
+  "tab_display": { "message": "Tab display" },
+  "favicon_and_name": { "message": "Favicon + name" },
+  "favicon_only": { "message": "Favicon only" },
+  "name_only": { "message": "Name only" },
+  "tab_size": { "message": "Tab size" },
+  "tab_size_hint": {
+    "message": "Scales favicons, buttons, tab height and text, in both layouts. Medium matches Zen's own sidebar."
+  },
+  "small": { "message": "Small" },
+  "medium": { "message": "Medium" },
+  "large": { "message": "Large" },
+  "essentials_background_box": { "message": "Essentials background box" },
+  "essentials_all": { "message": "On every Essential" },
+  "essentials_active": { "message": "Only on the selected Essential" },
+  "essentials_off": { "message": "Off (just an outline on the selected one)" },
+  "always_show_tab_bar": { "message": "Always show tab bar" },
+  "auto_hide_tab_bar": { "message": "Auto-hide tab bar" },
+  "expand_tab_bar": { "message": "Expand tab bar" },
+  "collapse_compact_strip": { "message": "Collapse to compact strip" },
+  "hard_reload_clearing": {
+    "message": "Hard reload: clearing this site's caches…"
+  },
+  "browsing_permission_needed": {
+    "message": "Clearing site data needs the browsing data permission."
+  },
+  "site_data_cleared": {
+    "message": "Site data for $HOST$: $REPORT$. Reloading…",
+    "placeholders": {
+      "host": { "content": "$1" },
+      "report": { "content": "$2" }
+    }
+  },
+  "folder": { "message": "Folder" },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nClick to $STATE$, right-click for more",
+    "placeholders": {
+      "label": { "content": "$1" },
+      "count": { "content": "$2" },
+      "count_label": { "content": "$3" },
+      "state": { "content": "$4" }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDouble-click to edit, right-click for more",
+    "placeholders": {
+      "label": { "content": "$1" },
+      "url": { "content": "$2" },
+      "mobile": { "content": "$3" }
+    }
+  },
+  "expand": { "message": "expand" },
+  "collapse": { "message": "collapse" },
+  "tab": { "message": "tab" },
+  "tabs": { "message": "tabs" },
+  "close_tab": { "message": "Close tab" },
+  "invalid_address": {
+    "message": "That doesn't look like a valid web address."
+  },
+  "host_access_denied": {
+    "message": "Access to $HOST$ wasn't granted, so the page may refuse to load if it blocks embedding.",
+    "placeholders": { "host": { "content": "$1" } }
+  },
+  "host_access_denied_edit": {
+    "message": "Access to $HOST$ wasn't granted, so the page may refuse to load if it blocks embedding. Edit the tab to try again.",
+    "placeholders": { "host": { "content": "$1" } }
+  },
+  "copy_failed": { "message": "Couldn't copy the link." },
+  "history_empty": { "message": "No pages visited in this tab yet." },
+  "clear_history": { "message": "Clear history for this tab" },
+  "edit": { "message": "Edit…" },
+  "hard_reload_menu": { "message": "Hard reload (clear caches)" },
+  "clear_site_data": { "message": "Clear site data & reload…" },
+  "unload_tab": { "message": "Unload tab" },
+  "use_desktop_site": { "message": "Use desktop site" },
+  "use_mobile_site": { "message": "Use mobile site" },
+  "show_in_frame": { "message": "Show in a frame" },
+  "pin_tab": { "message": "Pin tab" },
+  "add_to_essentials": { "message": "Add to Essentials" },
+  "make_regular": { "message": "Make regular" },
+  "remove_from_folder": { "message": "Remove from folder" },
+  "move_to_folder": {
+    "message": "Move to $FOLDER$",
+    "placeholders": { "folder": { "content": "$1" } }
+  },
+  "new_folder_with_tab": { "message": "New folder with this tab…" },
+  "expand_folder": { "message": "Expand folder" },
+  "collapse_folder": { "message": "Collapse folder" },
+  "new_tab_in_folder": { "message": "New tab in folder…" },
+  "edit_folder": { "message": "Edit folder…" },
+  "unload_tabs_in_folder": { "message": "Unload tabs in folder" },
+  "ungroup_keep_tabs": { "message": "Ungroup (keep tabs)" },
+  "delete_folder": { "message": "Delete folder" },
+  "delete_folder_close_tabs": { "message": "Delete folder and close tabs" },
+  "edit_tab": { "message": "Edit tab" },
+  "add": { "message": "Add" },
+  "back_to_sidebar": { "message": "Back to Web Sidebar tabs" }
+}

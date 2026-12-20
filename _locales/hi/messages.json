@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "आपकी साइडबार में एक छोटा ब्राउज़र। एड्रेस बार, खोज, आगे/पीछे और इतिहास के साथ किसी भी वेबसाइट को नामित टैब के रूप में खोलें। कोई डेटा संग्रह नहीं।"
+  },
+  "command_toggle_sidebar": {
+    "message": "Web Sidebar बदलें"
+  },
+  "sidebar_settings": {
+    "message": "साइडबार सेटिंग"
+  },
+  "sidebar_settings_title": {
+    "message": "Web Sidebar सेटिंग"
+  },
+  "copy_link": {
+    "message": "लिंक कॉपी करें"
+  },
+  "address_placeholder": {
+    "message": "खोजें या पता दर्ज करें"
+  },
+  "history_title": {
+    "message": "इस टैब में देखे गए पृष्ठ"
+  },
+  "tabs_aria": {
+    "message": "टैब"
+  },
+  "essential_tabs": {
+    "message": "आवश्यक"
+  },
+  "pinned_tabs": {
+    "message": "पिन किए गए"
+  },
+  "add_tab": {
+    "message": "टैब जोड़ें"
+  },
+  "new_tab": {
+    "message": "नया टैब"
+  },
+  "new_folder": {
+    "message": "नया फ़ोल्डर"
+  },
+  "collapse_sidebar": {
+    "message": "साइडबार संक्षिप्त करें"
+  },
+  "back": {
+    "message": "पीछे"
+  },
+  "forward": {
+    "message": "आगे"
+  },
+  "reload": {
+    "message": "रीलोड"
+  },
+  "reload_tooltip": {
+    "message": "रीलोड / पुनः प्रयास (Shift+क्लिक या राइट-क्लिक: हार्ड रीलोड)"
+  },
+  "empty_tabs": {
+    "message": "अभी कोई टैब नहीं है। “नया टैब” दबाएँ और वेबसाइट या खोज दर्ज करें।"
+  },
+  "direct_prompt": {
+    "message": "यह टैब फ़्रेम के अंदर नहीं, पूरे पृष्ठ के रूप में खुलता है।"
+  },
+  "open_full_page": {
+    "message": "पूरा पृष्ठ खोलें"
+  },
+  "name_optional": {
+    "message": "नाम (वैकल्पिक)"
+  },
+  "website_or_search": {
+    "message": "वेबसाइट या खोज (उदा. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "टैब प्रकार"
+  },
+  "regular": {
+    "message": "सामान्य"
+  },
+  "pinned": {
+    "message": "पिन किया गया"
+  },
+  "essential": {
+    "message": "आवश्यक"
+  },
+  "mobile_site": {
+    "message": "मोबाइल साइट"
+  },
+  "mobile_site_hint": {
+    "message": "Android पर Firefox के रूप पहचानता है। बदलने पर टैब पुनः लोड होता है."
+  },
+  "full_page": {
+    "message": "पूरा पृष्ठ"
+  },
+  "full_page_hint": {
+    "message": "साइट को फ्रेम के बजाय पूरी साइडबार में खोलता है."
+  },
+  "cancel": {
+    "message": "रद्द करें"
+  },
+  "save": {
+    "message": "सहेजें"
+  },
+  "folder_name": {
+    "message": "फ़ोल्डर नाम"
+  },
+  "folder_icon": {
+    "message": "फ़ोल्डर आइकन"
+  },
+  "letters": {
+    "message": "अक्षर"
+  },
+  "icon": {
+    "message": "आइकन"
+  },
+  "folder_auto_name": {
+    "message": "नाम से स्वतः"
+  },
+  "create": {
+    "message": "बनाएँ"
+  },
+  "options_browsing": {
+    "message": "ब्राउज़िंग"
+  },
+  "search_engine": {
+    "message": "खोज इंजन"
+  },
+  "search_engine_hint": {
+    "message": "यदि पता बार में दिया गया टेक्स्ट वेब पता नहीं है, तो इसका उपयोग होता है."
+  },
+  "options_layout": {
+    "message": "लेआउट"
+  },
+  "tab_layout": {
+    "message": "टैब लेआउट"
+  },
+  "vertical_tabs": {
+    "message": "ऊर्ध्वाधर टैब"
+  },
+  "horizontal_tabs": {
+    "message": "क्षैतिज टैब (क्लासिक पट्टी)"
+  },
+  "tab_bar_side": {
+    "message": "टैब बार की ओर (ऊर्ध्वाधर टैब)"
+  },
+  "tab_bar_side_hint": {
+    "message": "टैब बार साइडबार के किस तरफ होगा, यह तय करता है."
+  },
+  "left": {
+    "message": "बाएँ"
+  },
+  "right": {
+    "message": "दाएँ"
+  },
+  "address_bar": {
+    "message": "एड्रेस बार"
+  },
+  "show_address_bar": {
+    "message": "एड्रेस बार दिखाएँ"
+  },
+  "address_bar_hint": {
+    "message": "वापस, आगे, रीलोड, लिंक कॉपी, पता और टैब के इतिहास को दिखाता है."
+  },
+  "tab_bar_behavior": {
+    "message": "टैब बार व्यवहार"
+  },
+  "compact_mode": {
+    "message": "कॉम्पैक्ट मोड"
+  },
+  "compact_mode_hint": {
+    "message": "टैब बार को आइकन की पतली पट्टी में छोटा करता है."
+  },
+  "expand_on_hover": {
+    "message": "होवर पर विस्तार"
+  },
+  "expand_on_hover_hint": {
+    "message": "कॉम्पैक्ट मोड में माउस ले जाने पर पूरा नाम दिखाता है."
+  },
+  "auto_hide_until_hovered": {
+    "message": "होवर तक छिपाएँ"
+  },
+  "auto_hide_hint": {
+    "message": "छुपी पट्टियां किनारे पर माउस ले जाने पर फिर दिखती हैं."
+  },
+  "off": {
+    "message": "बंद"
+  },
+  "address_bar_only": {
+    "message": "केवल एड्रेस बार"
+  },
+  "tab_bar_only": {
+    "message": "केवल टैब बार"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "एड्रेस बार और टैब बार"
+  },
+  "auto_hide_both": {
+    "message": "टैब और पता पट्टी स्वतः छिपाएं"
+  },
+  "auto_hide_both_hint": {
+    "message": "क्षैतिज टैब में दोनों ऊपर हैं और साथ छिपते-दिखते हैं."
+  },
+  "hover_style": {
+    "message": "होवर शैली"
+  },
+  "hover_style_hint": {
+    "message": "बार बढ़ने या दिखने पर उसका स्वरूप तय करता है."
+  },
+  "float_over_page": {
+    "message": "पृष्ठ पर तैरते हुए दिखाएँ"
+  },
+  "push_page_aside": {
+    "message": "पृष्ठ को किनारे हटाएँ"
+  },
+  "toolbar_buttons": {
+    "message": "टूलबार बटन"
+  },
+  "toolbar_buttons_hint": {
+    "message": "ये टैब बार के नीचे होते हैं. सेटिंग्स और रीलोड हमेशा दिखते हैं."
+  },
+  "collapse_expand_button": {
+    "message": "संक्षिप्त / विस्तृत बटन"
+  },
+  "back_button": {
+    "message": "पीछे बटन"
+  },
+  "forward_button": {
+    "message": "आगे बटन"
+  },
+  "back_forward_hint": {
+    "message": "वापस और आगे केवल उपलब्ध पृष्ठ होने पर दिखते हैं."
+  },
+  "tab_appearance": {
+    "message": "टैब दिखावट"
+  },
+  "tab_display": {
+    "message": "टैब दिखाना"
+  },
+  "favicon_and_name": {
+    "message": "फ़ेविकॉन + नाम"
+  },
+  "favicon_only": {
+    "message": "केवल फ़ेविकॉन"
+  },
+  "name_only": {
+    "message": "केवल नाम"
+  },
+  "tab_size": {
+    "message": "टैब आकार"
+  },
+  "tab_size_hint": {
+    "message": "दोनों लेआउट में आइकन, बटन, ऊंचाई और टेक्स्ट बदलता है."
+  },
+  "small": {
+    "message": "छोटा"
+  },
+  "medium": {
+    "message": "मध्यम"
+  },
+  "large": {
+    "message": "बड़ा"
+  },
+  "essentials_background_box": {
+    "message": "आवश्यक पृष्ठभूमि बॉक्स"
+  },
+  "essentials_all": {
+    "message": "सभी आवश्यक टैब पर"
+  },
+  "essentials_active": {
+    "message": "केवल चुने हुए आवश्यक टैब पर"
+  },
+  "essentials_off": {
+    "message": "बंद (चयनित पर केवल रूपरेखा)"
+  },
+  "always_show_tab_bar": {
+    "message": "टैब बार हमेशा दिखाएं"
+  },
+  "auto_hide_tab_bar": {
+    "message": "टैब बार स्वतः छिपाएं"
+  },
+  "expand_tab_bar": {
+    "message": "टैब बार फैलाएं"
+  },
+  "collapse_compact_strip": {
+    "message": "कॉम्पैक्ट पट्टी में संकुचित करें"
+  },
+  "hard_reload_clearing": {
+    "message": "हार्ड रीलोड: साइट कैश साफ़ हो रहा है…"
+  },
+  "browsing_permission_needed": {
+    "message": "साइट डेटा साफ़ करने के लिए ब्राउज़िंग डेटा अनुमति चाहिए."
+  },
+  "site_data_cleared": {
+    "message": "$HOST$ का साइट डेटा: $REPORT$. पुनः लोड हो रहा है…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "फ़ोल्डर"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\n$STATE$ करने के लिए क्लिक करें, अधिक के लिए राइट-क्लिक करें",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nसंपादित करने के लिए डबल-क्लिक, अधिक के लिए राइट-क्लिक",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "फैलाएं"
+  },
+  "collapse": {
+    "message": "संकुचित करें"
+  },
+  "tab": {
+    "message": "टैब"
+  },
+  "tabs": {
+    "message": "टैब"
+  },
+  "close_tab": {
+    "message": "टैब बंद करें"
+  },
+  "invalid_address": {
+    "message": "यह वैध वेब पता नहीं लगता।"
+  },
+  "host_access_denied": {
+    "message": "$HOST$ तक पहुंच नहीं मिली; एम्बेडिंग रोकने पर पृष्ठ लोड नहीं हो सकता.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "$HOST$ तक पहुंच नहीं मिली. टैब संपादित करके पुनः प्रयास करें.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "लिंक कॉपी नहीं किया जा सका।"
+  },
+  "history_empty": {
+    "message": "इस टैब में अभी कोई पृष्ठ नहीं देखा गया।"
+  },
+  "clear_history": {
+    "message": "इस टैब का इतिहास साफ़ करें"
+  },
+  "edit": {
+    "message": "संपादित करें…"
+  },
+  "hard_reload_menu": {
+    "message": "हार्ड रीलोड (कैश साफ़ करें)"
+  },
+  "clear_site_data": {
+    "message": "साइट डेटा साफ़ करके रीलोड करें…"
+  },
+  "unload_tab": {
+    "message": "टैब उतारें"
+  },
+  "use_desktop_site": {
+    "message": "डेस्कटॉप साइट उपयोग करें"
+  },
+  "use_mobile_site": {
+    "message": "मोबाइल साइट उपयोग करें"
+  },
+  "show_in_frame": {
+    "message": "फ़्रेम में दिखाएँ"
+  },
+  "pin_tab": {
+    "message": "टैब पिन करें"
+  },
+  "add_to_essentials": {
+    "message": "Essentials में जोड़ें"
+  },
+  "make_regular": {
+    "message": "सामान्य बनाएँ"
+  },
+  "remove_from_folder": {
+    "message": "फ़ोल्डर से हटाएँ"
+  },
+  "move_to_folder": {
+    "message": "$FOLDER$ में ले जाएं",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "इस टैब के साथ नया फ़ोल्डर…"
+  },
+  "expand_folder": {
+    "message": "फ़ोल्डर विस्तृत करें"
+  },
+  "collapse_folder": {
+    "message": "फ़ोल्डर संक्षिप्त करें"
+  },
+  "new_tab_in_folder": {
+    "message": "फ़ोल्डर में नया टैब…"
+  },
+  "edit_folder": {
+    "message": "फ़ोल्डर संपादित करें…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "फ़ोल्डर के टैब अनलोड करें"
+  },
+  "ungroup_keep_tabs": {
+    "message": "ग्रुप हटाएं (टैब रखें)"
+  },
+  "delete_folder": {
+    "message": "फ़ोल्डर हटाएँ"
+  },
+  "delete_folder_close_tabs": {
+    "message": "फ़ोल्डर हटाएं और टैब बंद करें"
+  },
+  "edit_tab": {
+    "message": "टैब संपादित करें"
+  },
+  "add": {
+    "message": "जोड़ें"
+  },
+  "back_to_sidebar": {
+    "message": "Web Sidebar टैब पर वापस जाएँ"
+  }
+}

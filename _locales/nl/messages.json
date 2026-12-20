@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Een kleine browser in je zijbalk. Open websites als benoemde tabbladen, met adresbalk, zoeken, terug/vooruit en geschiedenis. Geen gegevensverzameling."
+  },
+  "command_toggle_sidebar": {
+    "message": "Web Sidebar in-/uitschakelen"
+  },
+  "sidebar_settings": {
+    "message": "Zijbalkinstellingen"
+  },
+  "sidebar_settings_title": {
+    "message": "Instellingen voor Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Link kopiëren"
+  },
+  "address_placeholder": {
+    "message": "Zoeken of adres invoeren"
+  },
+  "history_title": {
+    "message": "Bezochte pagina’s in dit tabblad"
+  },
+  "tabs_aria": {
+    "message": "Tabbladen"
+  },
+  "essential_tabs": {
+    "message": "Essentials"
+  },
+  "pinned_tabs": {
+    "message": "Vastgepind"
+  },
+  "add_tab": {
+    "message": "Tabblad toevoegen"
+  },
+  "new_tab": {
+    "message": "Nieuw tabblad"
+  },
+  "new_folder": {
+    "message": "Nieuwe map"
+  },
+  "collapse_sidebar": {
+    "message": "Zijbalk inklappen"
+  },
+  "back": {
+    "message": "Terug"
+  },
+  "forward": {
+    "message": "Vooruit"
+  },
+  "reload": {
+    "message": "Vernieuwen"
+  },
+  "reload_tooltip": {
+    "message": "Vernieuwen / opnieuw proberen (Shift+klik of rechtsklik: harde vernieuwing)"
+  },
+  "empty_tabs": {
+    "message": "Nog geen tabbladen. Druk op “Nieuw tabblad” en voer een website of zoekopdracht in."
+  },
+  "direct_prompt": {
+    "message": "Dit tabblad wordt als volledige pagina geopend, niet in een frame."
+  },
+  "open_full_page": {
+    "message": "Volledige pagina openen"
+  },
+  "name_optional": {
+    "message": "Naam (optioneel)"
+  },
+  "website_or_search": {
+    "message": "Website of zoekopdracht (bijv. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Tabbladtype"
+  },
+  "regular": {
+    "message": "Normaal"
+  },
+  "pinned": {
+    "message": "Vastgemaakt"
+  },
+  "essential": {
+    "message": "Essential"
+  },
+  "mobile_site": {
+    "message": "Mobiele site"
+  },
+  "mobile_site_hint": {
+    "message": "Identificeert zich als Firefox op Android. Laadt het tabblad opnieuw na wijziging."
+  },
+  "full_page": {
+    "message": "Volledige pagina"
+  },
+  "full_page_hint": {
+    "message": "Laadt de site als volledige zijbalk in plaats van in een kader. Verbergt de tabbladbalk."
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "folder_name": {
+    "message": "Mapnaam"
+  },
+  "folder_icon": {
+    "message": "Mappictogram"
+  },
+  "letters": {
+    "message": "Letters"
+  },
+  "icon": {
+    "message": "Pictogram"
+  },
+  "folder_auto_name": {
+    "message": "Automatisch uit naam"
+  },
+  "create": {
+    "message": "Maken"
+  },
+  "options_browsing": {
+    "message": "Navigatie"
+  },
+  "search_engine": {
+    "message": "Zoekmachine"
+  },
+  "search_engine_hint": {
+    "message": "Gebruikt als tekst in het adresveld geen webadres is. Sommige zoekmachines tonen een toestemmingspagina."
+  },
+  "options_layout": {
+    "message": "Indeling"
+  },
+  "tab_layout": {
+    "message": "Tabbladindeling"
+  },
+  "vertical_tabs": {
+    "message": "Verticale tabbladen"
+  },
+  "horizontal_tabs": {
+    "message": "Horizontale tabbladen (klassieke balk)"
+  },
+  "tab_bar_side": {
+    "message": "Zijde van tabbladbalk (verticaal)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Geeft aan aan welke zijde de tabbladbalk staat."
+  },
+  "left": {
+    "message": "Links"
+  },
+  "right": {
+    "message": "Rechts"
+  },
+  "address_bar": {
+    "message": "Adresbalk"
+  },
+  "show_address_bar": {
+    "message": "Adresbalk tonen"
+  },
+  "address_bar_hint": {
+    "message": "Bevat terug, vooruit, vernieuwen, koppeling kopiëren, adres en bezochte pagina’s."
+  },
+  "tab_bar_behavior": {
+    "message": "Gedrag tabbladbalk"
+  },
+  "compact_mode": {
+    "message": "Compacte modus"
+  },
+  "compact_mode_hint": {
+    "message": "Maakt de tabbladbalk tot een dun icoonstrookje. Alleen voor verticale tabbladen."
+  },
+  "expand_on_hover": {
+    "message": "Uitvouwen bij aanwijzen"
+  },
+  "expand_on_hover_hint": {
+    "message": "Toont in compact modus volledige namen bij aanwijzing."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Verbergen tot aanwijzen"
+  },
+  "auto_hide_hint": {
+    "message": "Verborgen balken verschijnen bij aanwijzing van de rand."
+  },
+  "off": {
+    "message": "Uit"
+  },
+  "address_bar_only": {
+    "message": "Alleen adresbalk"
+  },
+  "tab_bar_only": {
+    "message": "Alleen tabbladbalk"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Adresbalk en tabbladbalk"
+  },
+  "auto_hide_both": {
+    "message": "Tabblad- en adresbalk automatisch verbergen"
+  },
+  "auto_hide_both_hint": {
+    "message": "Bij horizontale tabbladen staan beide bovenaan en verbergen samen."
+  },
+  "hover_style": {
+    "message": "Stijl bij aanwijzen"
+  },
+  "hover_style_hint": {
+    "message": "Geeft aan hoe de balk verschijnt."
+  },
+  "float_over_page": {
+    "message": "Over pagina zweven"
+  },
+  "push_page_aside": {
+    "message": "Pagina opzij duwen"
+  },
+  "toolbar_buttons": {
+    "message": "Werkbalkknoppen"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Deze knoppen staan onderaan de tabbladbalk. Instellingen en Vernieuwen zijn altijd zichtbaar."
+  },
+  "collapse_expand_button": {
+    "message": "Knop inklappen / uitvouwen"
+  },
+  "back_button": {
+    "message": "Knop Terug"
+  },
+  "forward_button": {
+    "message": "Knop Vooruit"
+  },
+  "back_forward_hint": {
+    "message": "Terug en Vooruit verschijnen alleen met een beschikbare pagina."
+  },
+  "tab_appearance": {
+    "message": "Tabbladweergave"
+  },
+  "tab_display": {
+    "message": "Tabbladdisplay"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + naam"
+  },
+  "favicon_only": {
+    "message": "Alleen favicon"
+  },
+  "name_only": {
+    "message": "Alleen naam"
+  },
+  "tab_size": {
+    "message": "Tabbladgrootte"
+  },
+  "tab_size_hint": {
+    "message": "Schaalt favicons, knoppen, hoogte en tekst. Middel komt overeen met Zen."
+  },
+  "small": {
+    "message": "Klein"
+  },
+  "medium": {
+    "message": "Middel"
+  },
+  "large": {
+    "message": "Groot"
+  },
+  "essentials_background_box": {
+    "message": "Achtergrondvak Essentials"
+  },
+  "essentials_all": {
+    "message": "Op alle Essentials"
+  },
+  "essentials_active": {
+    "message": "Alleen op actieve Essential"
+  },
+  "essentials_off": {
+    "message": "Uit (alleen rand op actieve)"
+  },
+  "always_show_tab_bar": {
+    "message": "Tabbladbalk altijd tonen"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Tabbladbalk automatisch verbergen"
+  },
+  "expand_tab_bar": {
+    "message": "Tabbladbalk uitbreiden"
+  },
+  "collapse_compact_strip": {
+    "message": "Inklappen tot compacte strook"
+  },
+  "hard_reload_clearing": {
+    "message": "Harde vernieuwen: cache van deze site wissen…"
+  },
+  "browsing_permission_needed": {
+    "message": "Voor het wissen van sitegegevens is browsingdatatoestemming nodig."
+  },
+  "site_data_cleared": {
+    "message": "Sitegegevens voor $HOST$: $REPORT$. Vernieuwen…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Map"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nKlik om $STATE$, rechtsklik voor meer",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDubbelklik om te bewerken, rechtsklik voor meer",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "uitvouwen"
+  },
+  "collapse": {
+    "message": "invouwen"
+  },
+  "tab": {
+    "message": "tabblad"
+  },
+  "tabs": {
+    "message": "tabbladen"
+  },
+  "close_tab": {
+    "message": "Tabblad sluiten"
+  },
+  "invalid_address": {
+    "message": "Dit lijkt geen geldig webadres."
+  },
+  "host_access_denied": {
+    "message": "Toegang tot $HOST$ is niet verleend; de pagina kan weigeren te laden.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Toegang tot $HOST$ is niet verleend. Bewerk het tabblad en probeer opnieuw.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Link kon niet worden gekopieerd."
+  },
+  "history_empty": {
+    "message": "Nog geen bezochte pagina’s in dit tabblad."
+  },
+  "clear_history": {
+    "message": "Geschiedenis voor dit tabblad wissen"
+  },
+  "edit": {
+    "message": "Bewerken…"
+  },
+  "hard_reload_menu": {
+    "message": "Harde vernieuwen (cache wissen)"
+  },
+  "clear_site_data": {
+    "message": "Sitegegevens wissen en vernieuwen…"
+  },
+  "unload_tab": {
+    "message": "Tabblad ontladen"
+  },
+  "use_desktop_site": {
+    "message": "Desktopsite gebruiken"
+  },
+  "use_mobile_site": {
+    "message": "Mobiele site gebruiken"
+  },
+  "show_in_frame": {
+    "message": "In een frame tonen"
+  },
+  "pin_tab": {
+    "message": "Tabblad vastmaken"
+  },
+  "add_to_essentials": {
+    "message": "Aan Essentials toevoegen"
+  },
+  "make_regular": {
+    "message": "Normaal maken"
+  },
+  "remove_from_folder": {
+    "message": "Uit map verwijderen"
+  },
+  "move_to_folder": {
+    "message": "Verplaatsen naar $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Nieuwe map met dit tabblad…"
+  },
+  "expand_folder": {
+    "message": "Map uitvouwen"
+  },
+  "collapse_folder": {
+    "message": "Map inklappen"
+  },
+  "new_tab_in_folder": {
+    "message": "Nieuw tabblad in map…"
+  },
+  "edit_folder": {
+    "message": "Map bewerken…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Tabbladen in map ontladen"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Groepering opheffen (tabbladen behouden)"
+  },
+  "delete_folder": {
+    "message": "Map verwijderen"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Map verwijderen en tabbladen sluiten"
+  },
+  "edit_tab": {
+    "message": "Tabblad bewerken"
+  },
+  "add": {
+    "message": "Toevoegen"
+  },
+  "back_to_sidebar": {
+    "message": "Terug naar de tabbladen van Web Sidebar"
+  }
+}

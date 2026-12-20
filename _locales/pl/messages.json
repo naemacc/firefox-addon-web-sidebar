@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Mała przeglądarka na pasku bocznym. Otwieraj strony jako nazwane karty z paskiem adresu, wyszukiwaniem, przyciskami wstecz/dalej i historią. Bez zbierania danych."
+  },
+  "command_toggle_sidebar": {
+    "message": "Przełącz pasek boczny"
+  },
+  "sidebar_settings": {
+    "message": "Ustawienia paska bocznego"
+  },
+  "sidebar_settings_title": {
+    "message": "Ustawienia Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Kopiuj link"
+  },
+  "address_placeholder": {
+    "message": "Szukaj lub wpisz adres"
+  },
+  "history_title": {
+    "message": "Odwiedzone strony w tej karcie"
+  },
+  "tabs_aria": {
+    "message": "Karty"
+  },
+  "essential_tabs": {
+    "message": "Kluczowe"
+  },
+  "pinned_tabs": {
+    "message": "Przypięte"
+  },
+  "add_tab": {
+    "message": "Dodaj kartę"
+  },
+  "new_tab": {
+    "message": "Nowa karta"
+  },
+  "new_folder": {
+    "message": "Nowy folder"
+  },
+  "collapse_sidebar": {
+    "message": "Zwiń pasek boczny"
+  },
+  "back": {
+    "message": "Wstecz"
+  },
+  "forward": {
+    "message": "Dalej"
+  },
+  "reload": {
+    "message": "Odśwież"
+  },
+  "reload_tooltip": {
+    "message": "Odśwież / ponów (Shift+kliknięcie lub kliknięcie prawym: odświeżenie bez pamięci podręcznej)"
+  },
+  "empty_tabs": {
+    "message": "Nie ma jeszcze kart. Naciśnij „Nowa karta” i wpisz stronę lub wyszukiwane słowa."
+  },
+  "direct_prompt": {
+    "message": "Ta karta otwiera się jako pełna strona, a nie wewnątrz ramki."
+  },
+  "open_full_page": {
+    "message": "Otwórz pełną stronę"
+  },
+  "name_optional": {
+    "message": "Nazwa (opcjonalnie)"
+  },
+  "website_or_search": {
+    "message": "Strona lub wyszukiwanie (np. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Typ karty"
+  },
+  "regular": {
+    "message": "Zwykła"
+  },
+  "pinned": {
+    "message": "Przypięta"
+  },
+  "essential": {
+    "message": "Kluczowa"
+  },
+  "mobile_site": {
+    "message": "Wersja mobilna"
+  },
+  "mobile_site_hint": {
+    "message": "Podaje identyfikator Firefox na Androida. Po zmianie ustawienia karta zostanie odświeżona."
+  },
+  "full_page": {
+    "message": "Pełna strona"
+  },
+  "full_page_hint": {
+    "message": "Ładuje stronę jako całą zawartość paska bocznego zamiast ramki. Przydatne dla stron, które nie działają w ramce. Ukrywa pasek kart; aby wrócić, użyj karty przy krawędzi lub ponownie otwórz pasek boczny."
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "folder_name": {
+    "message": "Nazwa folderu"
+  },
+  "folder_icon": {
+    "message": "Ikona folderu"
+  },
+  "letters": {
+    "message": "Litery"
+  },
+  "icon": {
+    "message": "Ikona"
+  },
+  "folder_auto_name": {
+    "message": "Automatycznie z nazwy"
+  },
+  "create": {
+    "message": "Utwórz"
+  },
+  "options_browsing": {
+    "message": "Przeglądanie"
+  },
+  "search_engine": {
+    "message": "Wyszukiwarka"
+  },
+  "search_engine_hint": {
+    "message": "Używana, gdy wpiszesz w pasek adresu coś, co nie jest adresem strony. Niektóre wyszukiwarki mogą wyświetlać stronę zgody wewnątrz paska bocznego."
+  },
+  "options_layout": {
+    "message": "Układ"
+  },
+  "tab_layout": {
+    "message": "Układ kart"
+  },
+  "vertical_tabs": {
+    "message": "Pionowe karty"
+  },
+  "horizontal_tabs": {
+    "message": "Poziome karty (klasyczny pasek)"
+  },
+  "tab_bar_side": {
+    "message": "Strona paska kart (karty pionowe)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Określa, po której stronie paska bocznego znajduje się pasek kart. Firefox decyduje o położeniu całego paska; rozszerzenia nie mogą tego zmienić, więc użyj własnych ustawień paska bocznego Firefox."
+  },
+  "left": {
+    "message": "Lewo"
+  },
+  "right": {
+    "message": "Prawo"
+  },
+  "address_bar": {
+    "message": "Pasek adresu"
+  },
+  "show_address_bar": {
+    "message": "Pokaż pasek adresu"
+  },
+  "address_bar_hint": {
+    "message": "Zawiera Wstecz, Dalej i Odśwież, przycisk kopiowania linku, pole adresu oraz listę stron odwiedzonych w bieżącej karcie. Przy pionowych kartach znajduje się u góry, a przy poziomych — pod paskiem kart. Po wyłączeniu Wstecz, Dalej i Odśwież przenoszą się na dolny pasek."
+  },
+  "tab_bar_behavior": {
+    "message": "Zachowanie paska kart"
+  },
+  "compact_mode": {
+    "message": "Tryb kompaktowy"
+  },
+  "compact_mode_hint": {
+    "message": "Zmniejsza pasek kart do cienkiego paska ikon. Tylko dla kart pionowych."
+  },
+  "expand_on_hover": {
+    "message": "Rozszerzaj po najechaniu"
+  },
+  "expand_on_hover_hint": {
+    "message": "W trybie kompaktowym pokazuje pełne nazwy kart po najechaniu na pasek."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Ukrywaj do najechania"
+  },
+  "auto_hide_hint": {
+    "message": "Ukryte paski pojawiają się po najechaniu na ich krawędź (dla paska adresu — na górną krawędź). Działa razem z trybem kompaktowym."
+  },
+  "off": {
+    "message": "Wyłączone"
+  },
+  "address_bar_only": {
+    "message": "Tylko pasek adresu"
+  },
+  "tab_bar_only": {
+    "message": "Tylko pasek kart"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Pasek adresu i pasek kart"
+  },
+  "auto_hide_both": {
+    "message": "Automatycznie ukrywaj pasek kart i pasek adresu"
+  },
+  "auto_hide_both_hint": {
+    "message": "Przy poziomych kartach oba paski znajdują się u góry, więc ukrywają się i pojawiają razem po najechaniu na górną krawędź."
+  },
+  "hover_style": {
+    "message": "Styl rozwijania"
+  },
+  "hover_style_hint": {
+    "message": "Określa wygląd paska podczas rozwijania lub pojawiania się."
+  },
+  "float_over_page": {
+    "message": "Unoszenie nad stroną"
+  },
+  "push_page_aside": {
+    "message": "Odpychanie strony"
+  },
+  "toolbar_buttons": {
+    "message": "Przyciski paska"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Znajdują się na dole paska kart (od dołu do góry w trybie kompaktowym i od lewej do prawej po rozwinięciu). Ustawienia i Odśwież są zawsze widoczne."
+  },
+  "collapse_expand_button": {
+    "message": "Przycisk zwijania / rozwijania"
+  },
+  "back_button": {
+    "message": "Przycisk Wstecz"
+  },
+  "forward_button": {
+    "message": "Przycisk Dalej"
+  },
+  "back_forward_hint": {
+    "message": "Wstecz i Dalej pojawiają się tylko, gdy dostępna jest strona do przejścia. Są w pasku adresu, gdy jest widoczny, a inaczej na tym pasku narzędzi."
+  },
+  "tab_appearance": {
+    "message": "Wygląd kart"
+  },
+  "tab_display": {
+    "message": "Wyświetlanie kart"
+  },
+  "favicon_and_name": {
+    "message": "Ikona + nazwa"
+  },
+  "favicon_only": {
+    "message": "Tylko ikona"
+  },
+  "name_only": {
+    "message": "Tylko nazwa"
+  },
+  "tab_size": {
+    "message": "Rozmiar kart"
+  },
+  "tab_size_hint": {
+    "message": "Skaluje ikony, przyciski, wysokość kart i tekst w obu układach. Rozmiar średni odpowiada paskowi bocznemu Zen."
+  },
+  "small": {
+    "message": "Mały"
+  },
+  "medium": {
+    "message": "Średni"
+  },
+  "large": {
+    "message": "Duży"
+  },
+  "essentials_background_box": {
+    "message": "Tło kluczowych kart"
+  },
+  "essentials_all": {
+    "message": "Na każdej kluczowej karcie"
+  },
+  "essentials_active": {
+    "message": "Tylko na wybranej kluczowej"
+  },
+  "essentials_off": {
+    "message": "Wyłączone (tylko obrys)"
+  },
+  "always_show_tab_bar": {
+    "message": "Zawsze pokazuj pasek kart"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Automatycznie ukrywaj pasek kart"
+  },
+  "expand_tab_bar": {
+    "message": "Rozwiń pasek kart"
+  },
+  "collapse_compact_strip": {
+    "message": "Zwiń do kompaktowego paska"
+  },
+  "hard_reload_clearing": {
+    "message": "Odświeżenie bez pamięci podręcznej: czyszczenie pamięci strony…"
+  },
+  "browsing_permission_needed": {
+    "message": "Czyszczenie danych strony wymaga uprawnienia do danych przeglądania."
+  },
+  "site_data_cleared": {
+    "message": "Dane strony dla $HOST$: $REPORT$. Odświeżanie…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Folder"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nKliknij, aby $STATE$; kliknij prawym przyciskiem po więcej",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nKliknij dwukrotnie, aby edytować; kliknij prawym przyciskiem po więcej",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "rozwinąć"
+  },
+  "collapse": {
+    "message": "zwinąć"
+  },
+  "tab": {
+    "message": "karta"
+  },
+  "tabs": {
+    "message": "karty"
+  },
+  "close_tab": {
+    "message": "Zamknij kartę"
+  },
+  "invalid_address": {
+    "message": "To nie wygląda na prawidłowy adres strony."
+  },
+  "host_access_denied": {
+    "message": "Nie przyznano dostępu do $HOST$, więc strony mogą odmówić wczytania, jeśli blokują osadzanie.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Nie przyznano dostępu do $HOST$, więc strony mogą odmówić wczytania, jeśli blokują osadzanie. Edytuj kartę i spróbuj ponownie.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Nie udało się skopiować linku."
+  },
+  "history_empty": {
+    "message": "W tej karcie nie odwiedzono jeszcze żadnych stron."
+  },
+  "clear_history": {
+    "message": "Wyczyść historię tej karty"
+  },
+  "edit": {
+    "message": "Edytuj…"
+  },
+  "hard_reload_menu": {
+    "message": "Odświeżenie bez pamięci podręcznej (wyczyść pamięć)"
+  },
+  "clear_site_data": {
+    "message": "Wyczyść dane strony i odśwież…"
+  },
+  "unload_tab": {
+    "message": "Zwolnij kartę"
+  },
+  "use_desktop_site": {
+    "message": "Użyj wersji desktopowej"
+  },
+  "use_mobile_site": {
+    "message": "Użyj wersji mobilnej"
+  },
+  "show_in_frame": {
+    "message": "Pokaż w ramce"
+  },
+  "pin_tab": {
+    "message": "Przypnij kartę"
+  },
+  "add_to_essentials": {
+    "message": "Dodaj do kluczowych"
+  },
+  "make_regular": {
+    "message": "Przekształć w zwykłą"
+  },
+  "remove_from_folder": {
+    "message": "Usuń z folderu"
+  },
+  "move_to_folder": {
+    "message": "Przenieś do $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Nowy folder z tą kartą…"
+  },
+  "expand_folder": {
+    "message": "Rozwiń folder"
+  },
+  "collapse_folder": {
+    "message": "Zwiń folder"
+  },
+  "new_tab_in_folder": {
+    "message": "Nowa karta w folderze…"
+  },
+  "edit_folder": {
+    "message": "Edytuj folder…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Zwolnij karty w folderze"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Rozgrupuj (pozostaw karty)"
+  },
+  "delete_folder": {
+    "message": "Usuń folder"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Usuń folder i zamknij karty"
+  },
+  "edit_tab": {
+    "message": "Edytuj kartę"
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "back_to_sidebar": {
+    "message": "Wróć do kart Web Sidebar"
+  }
+}

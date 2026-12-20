@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "サイドバーで使える小さなブラウザーです。アドレスバー、検索、戻る/進む、履歴を備えた名前付きタブでウェブサイトを開きます。データは収集しません。"
+  },
+  "command_toggle_sidebar": {
+    "message": "Web Sidebarを切り替え"
+  },
+  "sidebar_settings": {
+    "message": "サイドバー設定"
+  },
+  "sidebar_settings_title": {
+    "message": "Web Sidebar設定"
+  },
+  "copy_link": {
+    "message": "リンクをコピー"
+  },
+  "address_placeholder": {
+    "message": "検索またはアドレスを入力"
+  },
+  "history_title": {
+    "message": "このタブで開いたページ"
+  },
+  "tabs_aria": {
+    "message": "タブ"
+  },
+  "essential_tabs": {
+    "message": "エッセンシャル"
+  },
+  "pinned_tabs": {
+    "message": "ピン留め"
+  },
+  "add_tab": {
+    "message": "タブを追加"
+  },
+  "new_tab": {
+    "message": "新しいタブ"
+  },
+  "new_folder": {
+    "message": "新しいフォルダー"
+  },
+  "collapse_sidebar": {
+    "message": "サイドバーを折りたたむ"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "forward": {
+    "message": "進む"
+  },
+  "reload": {
+    "message": "再読み込み"
+  },
+  "reload_tooltip": {
+    "message": "再読み込み / 再試行（Shift＋クリックまたは右クリック：強制再読み込み）"
+  },
+  "empty_tabs": {
+    "message": "タブはまだありません。「新しいタブ」を押して、サイトまたは検索語を入力してください。"
+  },
+  "direct_prompt": {
+    "message": "このタブはフレーム内ではなく、全ページとして開きます。"
+  },
+  "open_full_page": {
+    "message": "全ページで開く"
+  },
+  "name_optional": {
+    "message": "名前（任意）"
+  },
+  "website_or_search": {
+    "message": "ウェブサイトまたは検索語（例: wikipedia.org）"
+  },
+  "tab_type": {
+    "message": "タブの種類"
+  },
+  "regular": {
+    "message": "通常"
+  },
+  "pinned": {
+    "message": "ピン留め"
+  },
+  "essential": {
+    "message": "エッセンシャル"
+  },
+  "mobile_site": {
+    "message": "モバイルサイト"
+  },
+  "mobile_site_hint": {
+    "message": "Android 上の Firefox として識別します。変更時にタブを再読み込みします。"
+  },
+  "full_page": {
+    "message": "全ページ"
+  },
+  "full_page_hint": {
+    "message": "サイトをフレーム内ではなくサイドバー全体として読み込みます。開いている間はタブバーを隠します。"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "folder_name": {
+    "message": "フォルダー名"
+  },
+  "folder_icon": {
+    "message": "フォルダーアイコン"
+  },
+  "letters": {
+    "message": "文字"
+  },
+  "icon": {
+    "message": "アイコン"
+  },
+  "folder_auto_name": {
+    "message": "名前から自動"
+  },
+  "create": {
+    "message": "作成"
+  },
+  "options_browsing": {
+    "message": "閲覧"
+  },
+  "search_engine": {
+    "message": "検索エンジン"
+  },
+  "search_engine_hint": {
+    "message": "アドレスバーに入力された内容がWebアドレスでない場合に使用します。検索エンジンによっては同意ページをサイドバー内に表示します。"
+  },
+  "options_layout": {
+    "message": "レイアウト"
+  },
+  "tab_layout": {
+    "message": "タブのレイアウト"
+  },
+  "vertical_tabs": {
+    "message": "縦タブ"
+  },
+  "horizontal_tabs": {
+    "message": "横タブ（従来のバー）"
+  },
+  "tab_bar_side": {
+    "message": "タブバーの位置（縦タブ）"
+  },
+  "tab_bar_side_hint": {
+    "message": "タブバーをサイドバーの左右どちらに表示するか設定します。サイドバー全体の位置は Firefox が決めます。"
+  },
+  "left": {
+    "message": "左"
+  },
+  "right": {
+    "message": "右"
+  },
+  "address_bar": {
+    "message": "アドレスバー"
+  },
+  "show_address_bar": {
+    "message": "アドレスバーを表示"
+  },
+  "address_bar_hint": {
+    "message": "戻る、進む、再読み込み、リンクコピー、アドレス欄、現在のタブの閲覧履歴を含みます。"
+  },
+  "tab_bar_behavior": {
+    "message": "タブバーの動作"
+  },
+  "compact_mode": {
+    "message": "コンパクトモード"
+  },
+  "compact_mode_hint": {
+    "message": "タブバーを細いアイコン列に縮小します。垂直タブのみ有効です。"
+  },
+  "expand_on_hover": {
+    "message": "カーソルで拡張"
+  },
+  "expand_on_hover_hint": {
+    "message": "コンパクト時、カーソルを合わせるとタブ名を表示します。"
+  },
+  "auto_hide_until_hovered": {
+    "message": "カーソルを合わせるまで隠す"
+  },
+  "auto_hide_hint": {
+    "message": "隠れたバーは端にカーソルを合わせると再表示します。コンパクトモードと併用できます。"
+  },
+  "off": {
+    "message": "オフ"
+  },
+  "address_bar_only": {
+    "message": "アドレスバーのみ"
+  },
+  "tab_bar_only": {
+    "message": "タブバーのみ"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "アドレスバーとタブバー"
+  },
+  "auto_hide_both": {
+    "message": "タブバーとアドレスバーを自動的に隠す"
+  },
+  "auto_hide_both_hint": {
+    "message": "水平タブでは両方とも上部に表示され、上端へのカーソル移動で一緒に表示・非表示になります。"
+  },
+  "hover_style": {
+    "message": "ホバースタイル"
+  },
+  "hover_style_hint": {
+    "message": "バーの展開時や表示時の見た目を設定します。"
+  },
+  "float_over_page": {
+    "message": "ページ上に表示"
+  },
+  "push_page_aside": {
+    "message": "ページを押しのける"
+  },
+  "toolbar_buttons": {
+    "message": "ツールバーのボタン"
+  },
+  "toolbar_buttons_hint": {
+    "message": "タブバーの下部に表示されます。設定と再読み込みは常に表示されます。"
+  },
+  "collapse_expand_button": {
+    "message": "折りたたみ/展開ボタン"
+  },
+  "back_button": {
+    "message": "戻るボタン"
+  },
+  "forward_button": {
+    "message": "進むボタン"
+  },
+  "back_forward_hint": {
+    "message": "戻れる／進めるページがある場合のみ表示されます。アドレスバーが表示中はそこに、それ以外はこのツールバーに表示します。"
+  },
+  "tab_appearance": {
+    "message": "タブの外観"
+  },
+  "tab_display": {
+    "message": "タブの表示"
+  },
+  "favicon_and_name": {
+    "message": "ファビコンと名前"
+  },
+  "favicon_only": {
+    "message": "ファビコンのみ"
+  },
+  "name_only": {
+    "message": "名前のみ"
+  },
+  "tab_size": {
+    "message": "タブのサイズ"
+  },
+  "tab_size_hint": {
+    "message": "アイコン、ボタン、タブの高さ、文字を両レイアウトで調整します。中は Zen のサイドバーと一致します。"
+  },
+  "small": {
+    "message": "小"
+  },
+  "medium": {
+    "message": "中"
+  },
+  "large": {
+    "message": "大"
+  },
+  "essentials_background_box": {
+    "message": "エッセンシャルの背景枠"
+  },
+  "essentials_all": {
+    "message": "すべてのエッセンシャル"
+  },
+  "essentials_active": {
+    "message": "選択中のエッセンシャルのみ"
+  },
+  "essentials_off": {
+    "message": "オフ（選択中は枠のみ）"
+  },
+  "always_show_tab_bar": {
+    "message": "タブバーを常に表示"
+  },
+  "auto_hide_tab_bar": {
+    "message": "タブバーを自動的に隠す"
+  },
+  "expand_tab_bar": {
+    "message": "タブバーを展開"
+  },
+  "collapse_compact_strip": {
+    "message": "コンパクトバーに折りたたむ"
+  },
+  "hard_reload_clearing": {
+    "message": "強制再読み込み：このサイトのキャッシュを削除中…"
+  },
+  "browsing_permission_needed": {
+    "message": "サイトデータの削除には閲覧データ権限が必要です。"
+  },
+  "site_data_cleared": {
+    "message": "$HOST$ のサイトデータ：$REPORT$。再読み込み中…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "フォルダー"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nクリックで$STATE$、右クリックでその他",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nダブルクリックで編集、右クリックでその他",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "展開"
+  },
+  "collapse": {
+    "message": "折りたたむ"
+  },
+  "tab": {
+    "message": "タブ"
+  },
+  "tabs": {
+    "message": "タブ"
+  },
+  "close_tab": {
+    "message": "タブを閉じる"
+  },
+  "invalid_address": {
+    "message": "有効なウェブアドレスではないようです。"
+  },
+  "host_access_denied": {
+    "message": "$HOST$ へのアクセスが許可されなかったため、埋め込みを禁止するページでは読み込めない場合があります。",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "$HOST$ へのアクセスが許可されなかったため、埋め込みを禁止するページでは読み込めない場合があります。タブを編集して再試行してください。",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "リンクをコピーできませんでした。"
+  },
+  "history_empty": {
+    "message": "このタブで開いたページはまだありません。"
+  },
+  "clear_history": {
+    "message": "このタブの履歴を消去"
+  },
+  "edit": {
+    "message": "編集…"
+  },
+  "hard_reload_menu": {
+    "message": "強制再読み込み（キャッシュを削除）"
+  },
+  "clear_site_data": {
+    "message": "サイトデータを削除して再読み込み…"
+  },
+  "unload_tab": {
+    "message": "タブをアンロード"
+  },
+  "use_desktop_site": {
+    "message": "デスクトップ版を使う"
+  },
+  "use_mobile_site": {
+    "message": "モバイル版を使う"
+  },
+  "show_in_frame": {
+    "message": "フレーム内に表示"
+  },
+  "pin_tab": {
+    "message": "タブをピン留め"
+  },
+  "add_to_essentials": {
+    "message": "Essentialsに追加"
+  },
+  "make_regular": {
+    "message": "通常にする"
+  },
+  "remove_from_folder": {
+    "message": "フォルダーから削除"
+  },
+  "move_to_folder": {
+    "message": "$FOLDER$ に移動",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "このタブを含む新しいフォルダー…"
+  },
+  "expand_folder": {
+    "message": "フォルダーを展開"
+  },
+  "collapse_folder": {
+    "message": "フォルダーを折りたたむ"
+  },
+  "new_tab_in_folder": {
+    "message": "フォルダー内の新しいタブ…"
+  },
+  "edit_folder": {
+    "message": "フォルダーを編集…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "フォルダー内のタブをアンロード"
+  },
+  "ungroup_keep_tabs": {
+    "message": "グループ解除（タブは保持）"
+  },
+  "delete_folder": {
+    "message": "フォルダーを削除"
+  },
+  "delete_folder_close_tabs": {
+    "message": "フォルダーを削除してタブを閉じる"
+  },
+  "edit_tab": {
+    "message": "タブを編集"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "back_to_sidebar": {
+    "message": "Web Sidebarタブに戻る"
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Kenar çubuğunuzda küçük bir tarayıcı. Adres çubuğu, arama, geri/ileri ve geçmiş ile herhangi bir siteyi adlandırılmış sekme olarak açın. Veri toplanmaz."
+  },
+  "command_toggle_sidebar": {
+    "message": "Web Sidebar aç/kapat"
+  },
+  "sidebar_settings": {
+    "message": "Kenar çubuğu ayarları"
+  },
+  "sidebar_settings_title": {
+    "message": "Web Sidebar ayarları"
+  },
+  "copy_link": {
+    "message": "Bağlantıyı kopyala"
+  },
+  "address_placeholder": {
+    "message": "Adres ara veya gir"
+  },
+  "history_title": {
+    "message": "Bu sekmede ziyaret edilen sayfalar"
+  },
+  "tabs_aria": {
+    "message": "Sekmeler"
+  },
+  "essential_tabs": {
+    "message": "Temel Sekmeler"
+  },
+  "pinned_tabs": {
+    "message": "Sabitlemeler"
+  },
+  "add_tab": {
+    "message": "Sekme ekle"
+  },
+  "new_tab": {
+    "message": "Yeni sekme"
+  },
+  "new_folder": {
+    "message": "Yeni klasör"
+  },
+  "collapse_sidebar": {
+    "message": "Kenar çubuğunu daralt"
+  },
+  "back": {
+    "message": "Geri"
+  },
+  "forward": {
+    "message": "İleri"
+  },
+  "reload": {
+    "message": "Yenile"
+  },
+  "reload_tooltip": {
+    "message": "Yenile / yeniden dene (Shift+tık veya sağ tık: zorla yenile)"
+  },
+  "empty_tabs": {
+    "message": "Henüz sekme yok. “Yeni sekme”ye basıp bir site veya arama yazın."
+  },
+  "direct_prompt": {
+    "message": "Bu sekme çerçeve içinde değil, tam sayfa olarak açılır."
+  },
+  "open_full_page": {
+    "message": "Tam sayfa aç"
+  },
+  "name_optional": {
+    "message": "Ad (isteğe bağlı)"
+  },
+  "website_or_search": {
+    "message": "Site veya arama (örn. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Sekme türü"
+  },
+  "regular": {
+    "message": "Normal"
+  },
+  "pinned": {
+    "message": "Sabitle"
+  },
+  "essential": {
+    "message": "Temel"
+  },
+  "mobile_site": {
+    "message": "Mobil site"
+  },
+  "mobile_site_hint": {
+    "message": "Android’de Firefox olarak tanımlanır. Değiştiğinde sekmeyi yeniden yükler."
+  },
+  "full_page": {
+    "message": "Tam sayfa"
+  },
+  "full_page_hint": {
+    "message": "Siteni çerçeve yerine kenar çubuğunun tamamı olarak açar."
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "folder_name": {
+    "message": "Klasör adı"
+  },
+  "folder_icon": {
+    "message": "Klasör simgesi"
+  },
+  "letters": {
+    "message": "Harfler"
+  },
+  "icon": {
+    "message": "Simge"
+  },
+  "folder_auto_name": {
+    "message": "Adından otomatik"
+  },
+  "create": {
+    "message": "Oluştur"
+  },
+  "options_browsing": {
+    "message": "Gezinti"
+  },
+  "search_engine": {
+    "message": "Arama motoru"
+  },
+  "search_engine_hint": {
+    "message": "Adres çubuğuna girilen metin bir web adresi olmadığında kullanılır."
+  },
+  "options_layout": {
+    "message": "Düzen"
+  },
+  "tab_layout": {
+    "message": "Sekme düzeni"
+  },
+  "vertical_tabs": {
+    "message": "Dikey sekmeler"
+  },
+  "horizontal_tabs": {
+    "message": "Yatay sekmeler (klasik şerit)"
+  },
+  "tab_bar_side": {
+    "message": "Sekme çubuğu tarafı (dikey)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Sekme çubuğunun kenar çubuğunun hangi tarafında olduğunu seçer."
+  },
+  "left": {
+    "message": "Sol"
+  },
+  "right": {
+    "message": "Sağ"
+  },
+  "address_bar": {
+    "message": "Adres çubuğu"
+  },
+  "show_address_bar": {
+    "message": "Adres çubuğunu göster"
+  },
+  "address_bar_hint": {
+    "message": "Geri, ileri, yenile, bağlantıyı kopyala, adres ve ziyaret edilen sayfaları içerir."
+  },
+  "tab_bar_behavior": {
+    "message": "Sekme çubuğu davranışı"
+  },
+  "compact_mode": {
+    "message": "Kompakt mod"
+  },
+  "compact_mode_hint": {
+    "message": "Sekme çubuğunu dar simge şeridine indirir. Yalnızca dikey sekmeler."
+  },
+  "expand_on_hover": {
+    "message": "Üzerine gelince genişlet"
+  },
+  "expand_on_hover_hint": {
+    "message": "Sıkıştırılmışken fareyle üzerine gelindiğinde tam sekme adlarını gösterir."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Üzerine gelene kadar gizle"
+  },
+  "auto_hide_hint": {
+    "message": "Gizli çubuklar kenarın üzerine gelindiğinde yeniden görünür."
+  },
+  "off": {
+    "message": "Kapalı"
+  },
+  "address_bar_only": {
+    "message": "Yalnızca adres çubuğu"
+  },
+  "tab_bar_only": {
+    "message": "Yalnızca sekme çubuğu"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Adres çubuğu ve sekme çubuğu"
+  },
+  "auto_hide_both": {
+    "message": "Sekme çubuğunu ve adres çubuğunu otomatik gizle"
+  },
+  "auto_hide_both_hint": {
+    "message": "Yatay sekmelerde ikisi de üstte bulunur ve birlikte gizlenir."
+  },
+  "hover_style": {
+    "message": "Üzerine gelme biçimi"
+  },
+  "hover_style_hint": {
+    "message": "Çubuk açılırken veya görünürken nasıl görüneceğini belirler."
+  },
+  "float_over_page": {
+    "message": "Sayfanın üzerinde yüzdür"
+  },
+  "push_page_aside": {
+    "message": "Sayfayı yana it"
+  },
+  "toolbar_buttons": {
+    "message": "Araç çubuğu düğmeleri"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Bu düğmeler sekme çubuğunun altındadır. Ayarlar ve Yenile daima gösterilir."
+  },
+  "collapse_expand_button": {
+    "message": "Daralt / genişlet düğmesi"
+  },
+  "back_button": {
+    "message": "Geri düğmesi"
+  },
+  "forward_button": {
+    "message": "İleri düğmesi"
+  },
+  "back_forward_hint": {
+    "message": "Geri ve İleri yalnızca gidilebilecek sayfa olduğunda görünür."
+  },
+  "tab_appearance": {
+    "message": "Sekme görünümü"
+  },
+  "tab_display": {
+    "message": "Sekme görünümü"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + ad"
+  },
+  "favicon_only": {
+    "message": "Yalnızca favicon"
+  },
+  "name_only": {
+    "message": "Yalnızca ad"
+  },
+  "tab_size": {
+    "message": "Sekme boyutu"
+  },
+  "tab_size_hint": {
+    "message": "Simgeleri, düğmeleri, sekme yüksekliğini ve metni ölçekler."
+  },
+  "small": {
+    "message": "Küçük"
+  },
+  "medium": {
+    "message": "Orta"
+  },
+  "large": {
+    "message": "Büyük"
+  },
+  "essentials_background_box": {
+    "message": "Temel sekmeler arka plan kutusu"
+  },
+  "essentials_all": {
+    "message": "Tüm Temel Sekmelerde"
+  },
+  "essentials_active": {
+    "message": "Yalnızca seçili Temel Sekmede"
+  },
+  "essentials_off": {
+    "message": "Kapalı (yalnızca seçili çerçeve)"
+  },
+  "always_show_tab_bar": {
+    "message": "Sekme çubuğunu her zaman göster"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Sekme çubuğunu otomatik gizle"
+  },
+  "expand_tab_bar": {
+    "message": "Sekme çubuğunu genişlet"
+  },
+  "collapse_compact_strip": {
+    "message": "Sıkıştırılmış şeride daralt"
+  },
+  "hard_reload_clearing": {
+    "message": "Zorla yenileme: site önbelleği temizleniyor…"
+  },
+  "browsing_permission_needed": {
+    "message": "Site verilerini temizlemek için gezinti verisi izni gerekir."
+  },
+  "site_data_cleared": {
+    "message": "$HOST$ için site verileri: $REPORT$. Yenileniyor…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Klasör"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\n$STATE$ için tıkla, fazlası için sağ tıkla",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDüzenlemek için çift tıkla, fazlası için sağ tıkla",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "genişlet"
+  },
+  "collapse": {
+    "message": "daralt"
+  },
+  "tab": {
+    "message": "sekme"
+  },
+  "tabs": {
+    "message": "sekme"
+  },
+  "close_tab": {
+    "message": "Sekme yi kapat"
+  },
+  "invalid_address": {
+    "message": "Bu geçerli bir web adresi görünmüyor."
+  },
+  "host_access_denied": {
+    "message": "$HOST$ erişimine izin verilmedi; gömme engellenirse sayfa yüklenmeyebilir.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "$HOST$ erişimine izin verilmedi. Sekmeyi düzenleyip tekrar deneyin.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Bağlantı kopyalanamadı."
+  },
+  "history_empty": {
+    "message": "Bu sekmede henüz ziyaret edilen sayfa yok."
+  },
+  "clear_history": {
+    "message": "Bu sekmenin geçmişini temizle"
+  },
+  "edit": {
+    "message": "Düzenle…"
+  },
+  "hard_reload_menu": {
+    "message": "Zorla yenile (önbelleği temizle)"
+  },
+  "clear_site_data": {
+    "message": "Site verilerini temizle ve yenile…"
+  },
+  "unload_tab": {
+    "message": "Sekmeyi boşalt"
+  },
+  "use_desktop_site": {
+    "message": "Masaüstü sitesi kullan"
+  },
+  "use_mobile_site": {
+    "message": "Mobil site kullan"
+  },
+  "show_in_frame": {
+    "message": "Çerçevede göster"
+  },
+  "pin_tab": {
+    "message": "Sekmeye sabitle"
+  },
+  "add_to_essentials": {
+    "message": "Essentials'e ekle"
+  },
+  "make_regular": {
+    "message": "Normal yap"
+  },
+  "remove_from_folder": {
+    "message": "Klasörden kaldır"
+  },
+  "move_to_folder": {
+    "message": "$FOLDER$ içine taşı",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Bu sekmeyle yeni klasör…"
+  },
+  "expand_folder": {
+    "message": "Klasörü genişlet"
+  },
+  "collapse_folder": {
+    "message": "Klasörü daralt"
+  },
+  "new_tab_in_folder": {
+    "message": "Klasörde yeni sekme…"
+  },
+  "edit_folder": {
+    "message": "Klasörü düzenle…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Klasördeki sekmeleri boşalt"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Grubu çöz (sekmeleri koru)"
+  },
+  "delete_folder": {
+    "message": "Klasörü sil"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Klasörü sil ve sekmeleri kapat"
+  },
+  "edit_tab": {
+    "message": "Sekmeyi düzenle"
+  },
+  "add": {
+    "message": "Ekle"
+  },
+  "back_to_sidebar": {
+    "message": "Web Sidebar sekmelerine dön"
+  }
+}

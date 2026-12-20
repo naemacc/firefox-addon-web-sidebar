@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Мінібраузер на бічній панелі. Відкривайте сайти як іменовані вкладки з адресним рядком, пошуком, кнопками назад/вперед і історією. Дані не збираються."
+  },
+  "command_toggle_sidebar": {
+    "message": "Перемкнути Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Налаштування бічної панелі"
+  },
+  "sidebar_settings_title": {
+    "message": "Налаштування Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Копіювати посилання"
+  },
+  "address_placeholder": {
+    "message": "Пошук або введення адреси"
+  },
+  "history_title": {
+    "message": "Сторінки, відвідані в цій вкладці"
+  },
+  "tabs_aria": {
+    "message": "Вкладки"
+  },
+  "essential_tabs": {
+    "message": "Основні"
+  },
+  "pinned_tabs": {
+    "message": "Закріплені"
+  },
+  "add_tab": {
+    "message": "Додати вкладку"
+  },
+  "new_tab": {
+    "message": "Нова вкладка"
+  },
+  "new_folder": {
+    "message": "Нова папка"
+  },
+  "collapse_sidebar": {
+    "message": "Згорнути бічну панель"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "forward": {
+    "message": "Вперед"
+  },
+  "reload": {
+    "message": "Оновити"
+  },
+  "reload_tooltip": {
+    "message": "Перезавантажити / повторити (Shift+клік або правий клік: примусове перезавантаження)"
+  },
+  "empty_tabs": {
+    "message": "Вкладок ще немає. Натисніть «Нова вкладка» та введіть сайт або пошуковий запит."
+  },
+  "direct_prompt": {
+    "message": "Ця вкладка відкривається як повна сторінка, а не у фреймі."
+  },
+  "open_full_page": {
+    "message": "Відкрити повну сторінку"
+  },
+  "name_optional": {
+    "message": "Назва (необов’язково)"
+  },
+  "website_or_search": {
+    "message": "Сайт або пошук (наприклад, wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Тип вкладки"
+  },
+  "regular": {
+    "message": "Звичайна"
+  },
+  "pinned": {
+    "message": "Закріплена"
+  },
+  "essential": {
+    "message": "Основна"
+  },
+  "mobile_site": {
+    "message": "Мобільний сайт"
+  },
+  "mobile_site_hint": {
+    "message": "Видає себе за Firefox на Android. Перезавантажує вкладку після зміни."
+  },
+  "full_page": {
+    "message": "Повна сторінка"
+  },
+  "full_page_hint": {
+    "message": "Завантажує сайт як всю бокову панель замість фрейма."
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "save": {
+    "message": "Зберегти"
+  },
+  "folder_name": {
+    "message": "Назва папки"
+  },
+  "folder_icon": {
+    "message": "Значок папки"
+  },
+  "letters": {
+    "message": "Літери"
+  },
+  "icon": {
+    "message": "Значок"
+  },
+  "folder_auto_name": {
+    "message": "Автоматично з назви"
+  },
+  "create": {
+    "message": "Створити"
+  },
+  "options_browsing": {
+    "message": "Перегляд"
+  },
+  "search_engine": {
+    "message": "Пошукова система"
+  },
+  "search_engine_hint": {
+    "message": "Використовується, якщо текст у адресному рядку не є адресою вебсайту."
+  },
+  "options_layout": {
+    "message": "Макет"
+  },
+  "tab_layout": {
+    "message": "Макет вкладок"
+  },
+  "vertical_tabs": {
+    "message": "Вертикальні вкладки"
+  },
+  "horizontal_tabs": {
+    "message": "Горизонтальні вкладки (класична панель)"
+  },
+  "tab_bar_side": {
+    "message": "Сторона панелі вкладок (вертикальні)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Визначає, з якого боку панелі розміщено панель вкладок."
+  },
+  "left": {
+    "message": "Зліва"
+  },
+  "right": {
+    "message": "Справа"
+  },
+  "address_bar": {
+    "message": "Адресний рядок"
+  },
+  "show_address_bar": {
+    "message": "Показувати адресний рядок"
+  },
+  "address_bar_hint": {
+    "message": "Містить назад, вперед, оновити, копіювати посилання, адресу та відвідані сторінки."
+  },
+  "tab_bar_behavior": {
+    "message": "Поведінка панелі вкладок"
+  },
+  "compact_mode": {
+    "message": "Компактний режим"
+  },
+  "compact_mode_hint": {
+    "message": "Зменшує панель вкладок до тонкої смуги значків."
+  },
+  "expand_on_hover": {
+    "message": "Розгортати під час наведення"
+  },
+  "expand_on_hover_hint": {
+    "message": "У компактному режимі показує повні назви вкладок під час наведення."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Ховати до наведення"
+  },
+  "auto_hide_hint": {
+    "message": "Приховані панелі з’являються при наведенні на край."
+  },
+  "off": {
+    "message": "Вимкнено"
+  },
+  "address_bar_only": {
+    "message": "Лише адресний рядок"
+  },
+  "tab_bar_only": {
+    "message": "Лише панель вкладок"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Адресний рядок і панель вкладок"
+  },
+  "auto_hide_both": {
+    "message": "Автоматично приховувати панель вкладок і адресний рядок"
+  },
+  "auto_hide_both_hint": {
+    "message": "При горизонтальних вкладках обидві розміщені зверху й приховуються разом."
+  },
+  "hover_style": {
+    "message": "Стиль наведення"
+  },
+  "hover_style_hint": {
+    "message": "Визначає вигляд панелі під час розгортання або появи."
+  },
+  "float_over_page": {
+    "message": "Накласти поверх сторінки"
+  },
+  "push_page_aside": {
+    "message": "Відсунути сторінку"
+  },
+  "toolbar_buttons": {
+    "message": "Кнопки панелі"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Кнопки розміщені внизу панелі вкладок. Параметри й Оновити завжди показані."
+  },
+  "collapse_expand_button": {
+    "message": "Кнопка згорнути / розгорнути"
+  },
+  "back_button": {
+    "message": "Кнопка Назад"
+  },
+  "forward_button": {
+    "message": "Кнопка Вперед"
+  },
+  "back_forward_hint": {
+    "message": "Назад і Вперед показуються лише за наявності відповідної сторінки."
+  },
+  "tab_appearance": {
+    "message": "Вигляд вкладок"
+  },
+  "tab_display": {
+    "message": "Показ вкладок"
+  },
+  "favicon_and_name": {
+    "message": "Значок + назва"
+  },
+  "favicon_only": {
+    "message": "Лише значок"
+  },
+  "name_only": {
+    "message": "Лише назва"
+  },
+  "tab_size": {
+    "message": "Розмір вкладок"
+  },
+  "tab_size_hint": {
+    "message": "Масштабує значки, кнопки, висоту вкладок і текст."
+  },
+  "small": {
+    "message": "Малий"
+  },
+  "medium": {
+    "message": "Середній"
+  },
+  "large": {
+    "message": "Великий"
+  },
+  "essentials_background_box": {
+    "message": "Фонова рамка Основних"
+  },
+  "essentials_all": {
+    "message": "На всіх Основних"
+  },
+  "essentials_active": {
+    "message": "Лише для вибраної Основної"
+  },
+  "essentials_off": {
+    "message": "Вимкнено (лише рамка)"
+  },
+  "always_show_tab_bar": {
+    "message": "Завжди показувати панель вкладок"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Автоматично приховувати панель вкладок"
+  },
+  "expand_tab_bar": {
+    "message": "Розгорнути панель вкладок"
+  },
+  "collapse_compact_strip": {
+    "message": "Згорнути в компактну смугу"
+  },
+  "hard_reload_clearing": {
+    "message": "Примусове оновлення: очищення кешу сайту…"
+  },
+  "browsing_permission_needed": {
+    "message": "Для очищення даних сайту потрібен дозвіл на дані перегляду."
+  },
+  "site_data_cleared": {
+    "message": "Дані сайту для $HOST$: $REPORT$. Перезавантаження…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Папка"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nКлацніть для $STATE$, правий клік — ще",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nПодвійний клік — редагувати, правий клік — ще",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "розгорнути"
+  },
+  "collapse": {
+    "message": "згорнути"
+  },
+  "tab": {
+    "message": "вкладка"
+  },
+  "tabs": {
+    "message": "вкладки"
+  },
+  "close_tab": {
+    "message": "Закрити вкладку"
+  },
+  "invalid_address": {
+    "message": "Це не схоже на правильну вебадресу."
+  },
+  "host_access_denied": {
+    "message": "Доступ до $HOST$ не надано; сторінка може відмовити в завантаженні.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Доступ до $HOST$ не надано. Відредагуйте вкладку й повторіть.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Не вдалося скопіювати посилання."
+  },
+  "history_empty": {
+    "message": "У цій вкладці ще немає відвіданих сторінок."
+  },
+  "clear_history": {
+    "message": "Очистити історію цієї вкладки"
+  },
+  "edit": {
+    "message": "Редагувати…"
+  },
+  "hard_reload_menu": {
+    "message": "Примусове оновлення (очистити кеш)"
+  },
+  "clear_site_data": {
+    "message": "Очистити дані сайту й оновити…"
+  },
+  "unload_tab": {
+    "message": "Вивантажити вкладку"
+  },
+  "use_desktop_site": {
+    "message": "Використовувати повний сайт"
+  },
+  "use_mobile_site": {
+    "message": "Використовувати мобільний сайт"
+  },
+  "show_in_frame": {
+    "message": "Показати у фреймі"
+  },
+  "pin_tab": {
+    "message": "Закріпити вкладку"
+  },
+  "add_to_essentials": {
+    "message": "Додати до основних"
+  },
+  "make_regular": {
+    "message": "Зробити звичайною"
+  },
+  "remove_from_folder": {
+    "message": "Видалити з папки"
+  },
+  "move_to_folder": {
+    "message": "Перемістити до $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Нова папка з цією вкладкою…"
+  },
+  "expand_folder": {
+    "message": "Розгорнути папку"
+  },
+  "collapse_folder": {
+    "message": "Згорнути папку"
+  },
+  "new_tab_in_folder": {
+    "message": "Нова вкладка в папці…"
+  },
+  "edit_folder": {
+    "message": "Редагувати папку…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Вивантажити вкладки в папці"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Розгрупувати (залишити вкладки)"
+  },
+  "delete_folder": {
+    "message": "Видалити папку"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Видалити папку й закрити вкладки"
+  },
+  "edit_tab": {
+    "message": "Редагувати вкладку"
+  },
+  "add": {
+    "message": "Додати"
+  },
+  "back_to_sidebar": {
+    "message": "Повернутися до вкладок Web Sidebar"
+  }
+}

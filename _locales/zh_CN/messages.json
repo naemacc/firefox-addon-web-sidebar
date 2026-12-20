@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "侧边栏中的迷你浏览器。以带名称的标签页打开任意网站，并提供地址栏、搜索、前进/后退和历史记录。不会收集数据。"
+  },
+  "command_toggle_sidebar": {
+    "message": "切换 Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "侧边栏设置"
+  },
+  "sidebar_settings_title": {
+    "message": "Web Sidebar 设置"
+  },
+  "copy_link": {
+    "message": "复制链接"
+  },
+  "address_placeholder": {
+    "message": "搜索或输入地址"
+  },
+  "history_title": {
+    "message": "此标签页访问过的页面"
+  },
+  "tabs_aria": {
+    "message": "标签页"
+  },
+  "essential_tabs": {
+    "message": "常用"
+  },
+  "pinned_tabs": {
+    "message": "已固定"
+  },
+  "add_tab": {
+    "message": "添加标签页"
+  },
+  "new_tab": {
+    "message": "新标签页"
+  },
+  "new_folder": {
+    "message": "新建文件夹"
+  },
+  "collapse_sidebar": {
+    "message": "收起侧边栏"
+  },
+  "back": {
+    "message": "后退"
+  },
+  "forward": {
+    "message": "前进"
+  },
+  "reload": {
+    "message": "重新加载"
+  },
+  "reload_tooltip": {
+    "message": "重新加载 / 重试（Shift+点击或右键：强制重新加载）"
+  },
+  "empty_tabs": {
+    "message": "尚无标签页。点击“新标签页”，然后输入网站或搜索内容。"
+  },
+  "direct_prompt": {
+    "message": "此标签页以整页方式打开，而不是在框架中打开。"
+  },
+  "open_full_page": {
+    "message": "打开整页"
+  },
+  "name_optional": {
+    "message": "名称（可选）"
+  },
+  "website_or_search": {
+    "message": "网站或搜索（例如 wikipedia.org）"
+  },
+  "tab_type": {
+    "message": "标签页类型"
+  },
+  "regular": {
+    "message": "普通"
+  },
+  "pinned": {
+    "message": "已固定"
+  },
+  "essential": {
+    "message": "常用"
+  },
+  "mobile_site": {
+    "message": "移动网站"
+  },
+  "mobile_site_hint": {
+    "message": "以 Android 上的 Firefox 身份访问。更改后会重新加载标签页。"
+  },
+  "full_page": {
+    "message": "整页"
+  },
+  "full_page_hint": {
+    "message": "将网站作为整个侧边栏加载，而不是在框架中加载；适用于无法嵌入的站点。打开时隐藏标签栏，可使用边缘标签或重新打开侧边栏返回。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "folder_name": {
+    "message": "文件夹名称"
+  },
+  "folder_icon": {
+    "message": "文件夹图标"
+  },
+  "letters": {
+    "message": "字母"
+  },
+  "icon": {
+    "message": "图标"
+  },
+  "folder_auto_name": {
+    "message": "根据名称自动生成"
+  },
+  "create": {
+    "message": "创建"
+  },
+  "options_browsing": {
+    "message": "浏览"
+  },
+  "search_engine": {
+    "message": "搜索引擎"
+  },
+  "search_engine_hint": {
+    "message": "用于地址栏中输入的非网址内容。某些搜索引擎可能会在侧边栏内显示同意页面。"
+  },
+  "options_layout": {
+    "message": "布局"
+  },
+  "tab_layout": {
+    "message": "标签页布局"
+  },
+  "vertical_tabs": {
+    "message": "垂直标签页"
+  },
+  "horizontal_tabs": {
+    "message": "水平标签页（经典栏）"
+  },
+  "tab_bar_side": {
+    "message": "标签栏位置（垂直标签页）"
+  },
+  "tab_bar_side_hint": {
+    "message": "设置标签栏位于侧边栏面板的哪一侧。Firefox 决定侧边栏位于窗口的哪一侧，扩展无法更改；请使用 Firefox 自身的侧边栏设置。"
+  },
+  "left": {
+    "message": "左侧"
+  },
+  "right": {
+    "message": "右侧"
+  },
+  "address_bar": {
+    "message": "地址栏"
+  },
+  "show_address_bar": {
+    "message": "显示地址栏"
+  },
+  "address_bar_hint": {
+    "message": "包含后退、前进、重新加载、复制链接、地址栏和当前标签页访问过的页面。垂直标签页时位于顶部，水平标签页时位于标签栏下方。"
+  },
+  "tab_bar_behavior": {
+    "message": "标签栏行为"
+  },
+  "compact_mode": {
+    "message": "紧凑模式"
+  },
+  "compact_mode_hint": {
+    "message": "将标签栏缩成细长图标条，仅适用于垂直标签页。"
+  },
+  "expand_on_hover": {
+    "message": "悬停时展开"
+  },
+  "expand_on_hover_hint": {
+    "message": "紧凑模式下，鼠标悬停在条上时显示完整标签名。"
+  },
+  "auto_hide_until_hovered": {
+    "message": "悬停前自动隐藏"
+  },
+  "auto_hide_hint": {
+    "message": "隐藏的栏在鼠标悬停边缘时重新出现（地址栏为上边缘），可与紧凑模式配合使用。"
+  },
+  "off": {
+    "message": "关闭"
+  },
+  "address_bar_only": {
+    "message": "仅地址栏"
+  },
+  "tab_bar_only": {
+    "message": "仅标签栏"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "地址栏和标签栏"
+  },
+  "auto_hide_both": {
+    "message": "自动隐藏标签栏和地址栏"
+  },
+  "auto_hide_both_hint": {
+    "message": "水平标签页中两者都位于顶部，悬停上边缘时会一起隐藏或重新出现。"
+  },
+  "hover_style": {
+    "message": "悬停样式"
+  },
+  "hover_style_hint": {
+    "message": "设置栏展开或显示时的外观。"
+  },
+  "float_over_page": {
+    "message": "悬浮于页面上"
+  },
+  "push_page_aside": {
+    "message": "挤开页面"
+  },
+  "toolbar_buttons": {
+    "message": "工具栏按钮"
+  },
+  "toolbar_buttons_hint": {
+    "message": "这些按钮位于标签栏底部。设置和重新加载始终显示。"
+  },
+  "collapse_expand_button": {
+    "message": "收起/展开按钮"
+  },
+  "back_button": {
+    "message": "后退按钮"
+  },
+  "forward_button": {
+    "message": "前进按钮"
+  },
+  "back_forward_hint": {
+    "message": "仅在存在可前进或后退的页面时显示。显示地址栏时位于地址栏中，否则位于此工具栏。"
+  },
+  "tab_appearance": {
+    "message": "标签页外观"
+  },
+  "tab_display": {
+    "message": "标签页显示"
+  },
+  "favicon_and_name": {
+    "message": "网站图标 + 名称"
+  },
+  "favicon_only": {
+    "message": "仅网站图标"
+  },
+  "name_only": {
+    "message": "仅名称"
+  },
+  "tab_size": {
+    "message": "标签页大小"
+  },
+  "tab_size_hint": {
+    "message": "可在两种布局中缩放图标、按钮、标签高度和文字。中等尺寸与 Zen 自身的侧边栏相同。"
+  },
+  "small": {
+    "message": "小"
+  },
+  "medium": {
+    "message": "中"
+  },
+  "large": {
+    "message": "大"
+  },
+  "essentials_background_box": {
+    "message": "常用项背景框"
+  },
+  "essentials_all": {
+    "message": "所有常用项"
+  },
+  "essentials_active": {
+    "message": "仅选中的常用项"
+  },
+  "essentials_off": {
+    "message": "关闭（仅选中项显示轮廓）"
+  },
+  "always_show_tab_bar": {
+    "message": "始终显示标签栏"
+  },
+  "auto_hide_tab_bar": {
+    "message": "自动隐藏标签栏"
+  },
+  "expand_tab_bar": {
+    "message": "展开标签栏"
+  },
+  "collapse_compact_strip": {
+    "message": "收起为紧凑条"
+  },
+  "hard_reload_clearing": {
+    "message": "强制重新加载：正在清除此站点缓存…"
+  },
+  "browsing_permission_needed": {
+    "message": "清除站点数据需要浏览数据权限。"
+  },
+  "site_data_cleared": {
+    "message": "$HOST$ 的站点数据：$REPORT$。正在重新加载…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "文件夹"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\n点击以$STATE$，右键查看更多",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\n双击编辑，右键查看更多",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "展开"
+  },
+  "collapse": {
+    "message": "收起"
+  },
+  "tab": {
+    "message": "标签页"
+  },
+  "tabs": {
+    "message": "标签页"
+  },
+  "close_tab": {
+    "message": "关闭标签页"
+  },
+  "invalid_address": {
+    "message": "这似乎不是有效的网址。"
+  },
+  "host_access_denied": {
+    "message": "未授予对 $HOST$ 的访问权限，因此若该页面禁止嵌入，可能拒绝加载。",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "未授予对 $HOST$ 的访问权限，因此若该页面禁止嵌入，可能拒绝加载。请编辑标签页后重试。",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "无法复制链接。"
+  },
+  "history_empty": {
+    "message": "此标签页尚未访问任何页面。"
+  },
+  "clear_history": {
+    "message": "清除此标签页的历史记录"
+  },
+  "edit": {
+    "message": "编辑…"
+  },
+  "hard_reload_menu": {
+    "message": "强制重新加载（清除缓存）"
+  },
+  "clear_site_data": {
+    "message": "清除站点数据并重新加载…"
+  },
+  "unload_tab": {
+    "message": "卸载标签页"
+  },
+  "use_desktop_site": {
+    "message": "使用桌面网站"
+  },
+  "use_mobile_site": {
+    "message": "使用移动网站"
+  },
+  "show_in_frame": {
+    "message": "在框架中显示"
+  },
+  "pin_tab": {
+    "message": "固定标签页"
+  },
+  "add_to_essentials": {
+    "message": "添加到 Essentials"
+  },
+  "make_regular": {
+    "message": "设为普通"
+  },
+  "remove_from_folder": {
+    "message": "从文件夹移除"
+  },
+  "move_to_folder": {
+    "message": "移动到 $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "使用此标签页新建文件夹…"
+  },
+  "expand_folder": {
+    "message": "展开文件夹"
+  },
+  "collapse_folder": {
+    "message": "收起文件夹"
+  },
+  "new_tab_in_folder": {
+    "message": "在文件夹中新建标签页…"
+  },
+  "edit_folder": {
+    "message": "编辑文件夹…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "卸载文件夹中的标签页"
+  },
+  "ungroup_keep_tabs": {
+    "message": "取消分组（保留标签页）"
+  },
+  "delete_folder": {
+    "message": "删除文件夹"
+  },
+  "delete_folder_close_tabs": {
+    "message": "删除文件夹并关闭标签页"
+  },
+  "edit_tab": {
+    "message": "编辑标签页"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "back_to_sidebar": {
+    "message": "返回 Web Sidebar 标签页"
+  }
+}

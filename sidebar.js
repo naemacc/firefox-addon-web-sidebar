@@ -7,6 +7,27 @@ const SEED = [
     mobile: true,
   },
 ];
+const i18n = (key, substitutions) =>
+  browser.i18n.getMessage(key, substitutions) || key;
+
+function localizeDocument() {
+  document.documentElement.lang = browser.i18n
+    .getUILanguage()
+    .replace("-", "_");
+  for (const el of document.querySelectorAll("[data-i18n]")) {
+    el.textContent = i18n(el.dataset.i18n);
+  }
+  for (const el of document.querySelectorAll("[data-i18n-title]")) {
+    el.title = i18n(el.dataset.i18nTitle);
+  }
+  for (const el of document.querySelectorAll("[data-i18n-placeholder]")) {
+    el.placeholder = i18n(el.dataset.i18nPlaceholder);
+  }
+  for (const el of document.querySelectorAll("[data-i18n-aria-label]")) {
+    el.setAttribute("aria-label", i18n(el.dataset.i18nAriaLabel));
+  }
+}
+localizeDocument();
 const DEFAULTS = {
   layout: "horizontal",
   placement: "left",
@@ -160,7 +181,10 @@ async function findIcon(pageUrl) {
       const u = new URL(pageUrl);
       icon = u.origin + "/favicon.ico";
       const res = await fetch(pageUrl, { signal: AbortSignal.timeout(4000) });
-      const doc = new DOMParser().parseFromString(await res.text(), "text/html");
+      const doc = new DOMParser().parseFromString(
+        await res.text(),
+        "text/html",
+      );
       const href = doc.querySelector('link[rel~="icon"]')?.getAttribute("href");
       if (href) icon = new URL(href, res.url).href;
     } catch (err) {
@@ -403,11 +427,11 @@ function applyLayout() {
 
   $("toggle").title = horiz
     ? model.autohide !== "none"
-      ? "Always show tab bar"
-      : "Auto-hide tab bar"
+      ? i18n("always_show_tab_bar")
+      : i18n("auto_hide_tab_bar")
     : model.compact
-      ? "Expand tab bar"
-      : "Collapse to compact strip";
+      ? i18n("expand_tab_bar")
+      : i18n("collapse_compact_strip");
 }
 
 // Hover is tracked per bar: the tab bar ("rail") and the address bar ("url").
@@ -647,7 +671,7 @@ function reloadTab(id, hard) {
   if (info?.live)
     f.contentWindow.postMessage({ ssb: "reload", hard: hard === true }, "*"); // no new entry
   else goFrame(f, info?.url || t.url, true);
-  if (hard) toast("Hard reload: clearing this site\u2019s caches…");
+  if (hard) toast(i18n("hard_reload_clearing"));
 }
 
 // "Clear site data & reload": what Firefox's own "clear cookies and site data" does for one site,
@@ -669,7 +693,7 @@ async function clearSiteData(id) {
       console.debug("Could not request browsing data permission", err);
       return false;
     });
-  if (!ok) return toast("Clearing site data needs the browsing data permission.");
+  if (!ok) return toast(i18n("browsing_permission_needed"));
   // Pages in a frame keep their cache and storage separate from normal tabs ("partitioned"), so
   // each step is tried on its own and the result is reported instead of hidden.
   const types = {
@@ -679,7 +703,10 @@ async function clearSiteData(id) {
     serviceWorkers: true,
   };
   const steps = [
-    ["by host", () => browser.browsingData.remove({ hostnames: [host] }, types)],
+    [
+      "by host",
+      () => browser.browsingData.remove({ hostnames: [host] }, types),
+    ],
     // the HTTP cache cannot be cleared per site, so all of it goes (it only costs speed)
     ["cache", () => browser.browsingData.removeCache({})],
   ];
@@ -692,7 +719,7 @@ async function clearSiteData(id) {
       report.push(`${label} failed (${err?.message || err})`);
     }
   }
-  toast(`Site data for ${host}: ${report.join(", ")}. Reloading…`);
+  toast(i18n("site_data_cleared", [host, report.join(", ")]));
   // Build the page's frame again from nothing rather than navigating the old one, so no old
   // document or worker is kept alive.
   const f = made.get(id);
@@ -713,9 +740,9 @@ $("reload").onclick = (e) => reloadTab(model.activeId, e.shiftKey);
 $("reload").oncontextmenu = (e) => {
   e.preventDefault();
   showMenu(e, [
-    ["Reload", () => reloadTab(model.activeId)],
-    ["Hard reload (clear caches)", () => reloadTab(model.activeId, true)],
-    ["Clear site data & reload…", () => clearSiteData(model.activeId)],
+    [i18n("reload"), () => reloadTab(model.activeId)],
+    [i18n("hard_reload_menu"), () => reloadTab(model.activeId, true)],
+    [i18n("clear_site_data"), () => clearSiteData(model.activeId)],
   ]);
 };
 
@@ -903,7 +930,7 @@ function folderIcon(icon, name, open) {
   return el;
 }
 
-const folderLabel = (f) => f.name.trim() || "Folder";
+const folderLabel = (f) => f.name.trim() || i18n("folder");
 
 function makeFolder(f, kids) {
   const label = folderLabel(f);
@@ -918,7 +945,12 @@ function makeFolder(f, kids) {
   head.setAttribute("aria-expanded", String(!f.collapsed));
   head.tabIndex = 0;
   head.draggable = true;
-  head.title = `${label}\n${kids.length} ${kids.length === 1 ? "tab" : "tabs"}\nClick to ${f.collapsed ? "expand" : "collapse"}, right-click for more`;
+  head.title = i18n("folder_tooltip", [
+    label,
+    String(kids.length),
+    kids.length === 1 ? i18n("tab") : i18n("tabs"),
+    f.collapsed ? i18n("expand") : i18n("collapse"),
+  ]);
 
   const text = document.createElement("span");
   text.className = "label";
@@ -1006,7 +1038,11 @@ function makeTab(t) {
   el.setAttribute("aria-selected", String(t.id === model.activeId));
   el.tabIndex = 0;
   el.draggable = true;
-  el.title = `${label}\n${t.url}${t.mobile ? "\nMobile site" : ""}\nDouble-click to edit, right-click for more`;
+  el.title = i18n("tab_tooltip", [
+    label,
+    t.url,
+    t.mobile ? "\n" + i18n("mobile_site") : "",
+  ]);
 
   const icon = document.createElement("span");
   icon.className = "icon";
@@ -1037,7 +1073,7 @@ function makeTab(t) {
     const x = document.createElement("button");
     x.className = "x";
     x.append(xIcon());
-    x.title = "Close tab";
+    x.title = i18n("close_tab");
     x.tabIndex = -1;
     x.onclick = (e) => {
       e.stopPropagation();
@@ -1332,17 +1368,14 @@ async function navigateTo(raw) {
   try {
     u = resolveInput(raw, currentUrl() || HOME);
   } catch {
-    toast("That doesn't look like a valid web address.");
+    toast(i18n("invalid_address"));
     return;
   }
   if (!f) return goDirect(u.href); // full-page tab
   const granted = await hasHostAccess(u);
   if (model.activeId !== active.id || made.get(active.id) !== f) return;
   goFrame(f, u.href, false);
-  if (!granted)
-    toast(
-      `Access to ${u.hostname} wasn't granted, so the page may refuse to load if it blocks embedding.`,
-    );
+  if (!granted) toast(i18n("host_access_denied", [u.hostname]));
 }
 
 // The manifest already grants access to every http/https site, so this normally just confirms it.
@@ -1407,7 +1440,7 @@ async function copyLink() {
     } catch {}
     ta.remove();
   }
-  if (!ok) return toast("Couldn't copy the link.");
+  if (!ok) return toast(i18n("copy_failed"));
   $("copy").classList.add("ok");
   clearTimeout(copyTimer);
   copyTimer = setTimeout(() => $("copy").classList.remove("ok"), 1300);
@@ -1489,12 +1522,12 @@ function openHistory() {
   if (!items.length) {
     const e = document.createElement("div");
     e.className = "empty";
-    e.textContent = "No pages visited in this tab yet.";
+    e.textContent = i18n("history_empty");
     items.push(e);
   } else {
     const clear = document.createElement("button");
     clear.className = "hitem";
-    clear.textContent = "Clear history for this tab";
+    clear.textContent = i18n("clear_history");
     clear.onclick = () => {
       delete hist[model.activeId];
       saveHistory();
@@ -1557,42 +1590,43 @@ function openMenu(e, id) {
   const canUnload =
     made.has(id) && (id !== model.activeId || !!unloadNeighbour(id));
   const items = [
-    ["Edit…", () => openPanel(id)],
-    ["Reload", () => reloadTab(id)],
-    ["Hard reload (clear caches)", () => reloadTab(id, true)],
-    ["Clear site data & reload…", () => clearSiteData(id)],
-    ["Unload tab", () => unloadTab(id), !canUnload],
+    [i18n("edit"), () => openPanel(id)],
+    [i18n("reload"), () => reloadTab(id)],
+    [i18n("hard_reload_menu"), () => reloadTab(id, true)],
+    [i18n("clear_site_data"), () => clearSiteData(id)],
+    [i18n("unload_tab"), () => unloadTab(id), !canUnload],
     [
-      t.mobile ? "Use desktop site" : "Use mobile site",
+      t.mobile ? i18n("use_desktop_site") : i18n("use_mobile_site"),
       () => setMobile(id, !t.mobile),
     ],
     [
-      t.direct ? "Show in a frame" : "Open as full page",
+      t.direct ? i18n("show_in_frame") : i18n("open_full_page"),
       () => setDirect(id, !t.direct),
     ],
     null,
-    ["Pin tab", () => setKind(id, "pinned"), t.kind === "pinned"],
+    [i18n("pin_tab"), () => setKind(id, "pinned"), t.kind === "pinned"],
     [
-      "Add to Essentials",
+      i18n("add_to_essentials"),
       () => setKind(id, "essential"),
       t.kind === "essential",
     ],
-    ["Make regular", () => setKind(id, "regular"), t.kind === "regular"],
+    [i18n("make_regular"), () => setKind(id, "regular"), t.kind === "regular"],
   ];
   // Folders live in the Pinned area; putting a tab in one pins it.
   if (t.kind !== "essential") {
     items.push(null);
     if (t.folder)
-      items.push(["Remove from folder", () => removeFromFolder(id)]);
+      items.push([i18n("remove_from_folder"), () => removeFromFolder(id)]);
     for (const f of model.folders)
       if (f.id !== t.folder)
         items.push([
-          `Move to ${folderLabel(f)}`,
+          i18n("move_to_folder", [folderLabel(f)]),
           () => moveTabIntoFolder(id, f.id),
         ]);
-    items.push(["New folder with this tab…", () => openFolderPanel(null, id)]);
+    items.push([i18n("new_folder_with_tab"), () => openFolderPanel(null, id)]);
   }
-  if (t.kind === "regular") items.push(null, ["Close tab", () => closeTab(id)]);
+  if (t.kind === "regular")
+    items.push(null, [i18n("close_tab"), () => closeTab(id)]);
   showMenu(e, items);
 }
 
@@ -1602,21 +1636,24 @@ function openFolderMenu(e, id) {
   const kids = model.tabs.filter((t) => t.folder === id);
   const loaded = kids.filter((t) => made.has(t.id) && t.id !== model.activeId);
   showMenu(e, [
-    [f.collapsed ? "Expand folder" : "Collapse folder", () => toggleFolder(id)],
-    ["New tab in folder…", () => openPanel(null, id)],
-    ["Edit folder…", () => openFolderPanel(id)],
     [
-      "Unload tabs in folder",
+      f.collapsed ? i18n("expand_folder") : i18n("collapse_folder"),
+      () => toggleFolder(id),
+    ],
+    [i18n("new_tab_in_folder"), () => openPanel(null, id)],
+    [i18n("edit_folder"), () => openFolderPanel(id)],
+    [
+      i18n("unload_tabs_in_folder"),
       () => loaded.forEach((t) => unloadTab(t.id)),
       !loaded.length,
     ],
     null,
     [
-      kids.length ? "Ungroup (keep tabs)" : "Delete folder",
+      kids.length ? i18n("ungroup_keep_tabs") : i18n("delete_folder"),
       () => deleteFolder(id, true),
     ],
     [
-      "Delete folder and close tabs",
+      i18n("delete_folder_close_tabs"),
       () => deleteFolder(id, false),
       !kids.length,
     ],
@@ -1628,8 +1665,8 @@ rail.addEventListener("contextmenu", (e) => {
   if (e.target.closest("[data-id], [data-folder], #foot")) return;
   e.preventDefault();
   showMenu(e, [
-    ["New tab", () => openPanel(null)],
-    ["New folder…", () => openFolderPanel(null)],
+    [i18n("new_tab"), () => openPanel(null)],
+    [i18n("new_folder"), () => openFolderPanel(null)],
   ]);
 });
 
@@ -1653,13 +1690,13 @@ function openPanel(id, folderId) {
   pendingFolder = id ? null : folderId || null;
   const t = id ? model.tabs.find((x) => x.id === id) : null;
   if (id && !t) return;
-  formTitle.textContent = t ? "Edit tab" : "Add tab";
+  formTitle.textContent = t ? i18n("edit_tab") : i18n("add_tab");
   nameIn.value = t ? t.name : "";
   urlIn.value = t ? t.url : "";
   form.elements.kind.value = t ? t.kind : pendingFolder ? "pinned" : "regular";
   mobileIn.checked = t ? t.mobile === true : false;
   directIn.checked = t ? t.direct === true : false;
-  $("save").textContent = t ? "Save" : "Add";
+  $("save").textContent = t ? i18n("save") : i18n("add");
   form.hidden = false;
   const first = t ? nameIn : urlIn;
   first.focus();
@@ -1683,7 +1720,7 @@ form.onsubmit = async (e) => {
   try {
     u = resolveInput(raw, HOME);
   } catch {
-    toast("That doesn't look like a valid web address.");
+    toast(i18n("invalid_address"));
     return;
   }
 
@@ -1725,9 +1762,7 @@ form.onsubmit = async (e) => {
   if (entry.direct) return goDirect(entry.url);
 
   if (!granted) {
-    toast(
-      `Access to ${u.hostname} wasn't granted, so the page may refuse to load if it blocks embedding. Edit the tab to try again.`,
-    );
+    toast(i18n("host_access_denied_edit", [u.hostname]));
   }
 };
 
@@ -1775,13 +1810,13 @@ function openFolderPanel(id, withTab) {
   if (id && !f) return;
   folderEditing = id;
   folderWithTab = withTab || null;
-  $("folderTitle").textContent = f ? "Edit folder" : "New folder";
-  fName.value = f ? f.name : "New folder";
+  $("folderTitle").textContent = f ? i18n("edit_folder") : i18n("new_folder");
+  fName.value = f ? f.name : i18n("new_folder");
   const icon = f ? f.icon : { type: "auto" };
   folderForm.elements.ficon.value = icon.type === "glyph" ? "glyph" : "text";
   fText.value = icon.type === "text" ? icon.text : "";
   fGlyph = icon.type === "glyph" ? icon.name : null;
-  $("fSave").textContent = f ? "Save" : "Create";
+  $("fSave").textContent = f ? i18n("save") : i18n("create");
   folderForm.hidden = false;
   syncFolderForm();
   fName.focus();

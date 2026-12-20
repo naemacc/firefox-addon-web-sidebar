@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Un mini browser nella barra laterale. Apri qualsiasi sito come scheda con nome, barra degli indirizzi, ricerca, avanti/indietro e cronologia. Nessuna raccolta dati."
+  },
+  "command_toggle_sidebar": {
+    "message": "Attiva o disattiva Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Impostazioni della barra laterale"
+  },
+  "sidebar_settings_title": {
+    "message": "Impostazioni di Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Copia link"
+  },
+  "address_placeholder": {
+    "message": "Cerca o inserisci indirizzo"
+  },
+  "history_title": {
+    "message": "Pagine visitate in questa scheda"
+  },
+  "tabs_aria": {
+    "message": "Schede"
+  },
+  "essential_tabs": {
+    "message": "Essenziali"
+  },
+  "pinned_tabs": {
+    "message": "Fissate"
+  },
+  "add_tab": {
+    "message": "Aggiungi scheda"
+  },
+  "new_tab": {
+    "message": "Nuova scheda"
+  },
+  "new_folder": {
+    "message": "Nuova cartella"
+  },
+  "collapse_sidebar": {
+    "message": "Comprimi barra laterale"
+  },
+  "back": {
+    "message": "Indietro"
+  },
+  "forward": {
+    "message": "Avanti"
+  },
+  "reload": {
+    "message": "Ricarica"
+  },
+  "reload_tooltip": {
+    "message": "Ricarica / riprova (Maiusc+clic o clic destro: ricarica forzata)"
+  },
+  "empty_tabs": {
+    "message": "Nessuna scheda. Premi “Nuova scheda” e inserisci un sito o una ricerca."
+  },
+  "direct_prompt": {
+    "message": "Questa scheda si apre come pagina completa, non dentro un frame."
+  },
+  "open_full_page": {
+    "message": "Apri pagina completa"
+  },
+  "name_optional": {
+    "message": "Nome (facoltativo)"
+  },
+  "website_or_search": {
+    "message": "Sito o ricerca (es. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Tipo di scheda"
+  },
+  "regular": {
+    "message": "Normale"
+  },
+  "pinned": {
+    "message": "Fissata"
+  },
+  "essential": {
+    "message": "Essenziale"
+  },
+  "mobile_site": {
+    "message": "Sito mobile"
+  },
+  "mobile_site_hint": {
+    "message": "Si identifica come Firefox su Android. Ricarica la scheda quando viene modificato."
+  },
+  "full_page": {
+    "message": "Pagina completa"
+  },
+  "full_page_hint": {
+    "message": "Carica il sito come intera barra laterale anziché in un riquadro. Nasconde la barra delle schede."
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "folder_name": {
+    "message": "Nome cartella"
+  },
+  "folder_icon": {
+    "message": "Icona cartella"
+  },
+  "letters": {
+    "message": "Lettere"
+  },
+  "icon": {
+    "message": "Icona"
+  },
+  "folder_auto_name": {
+    "message": "Automatico dal nome"
+  },
+  "create": {
+    "message": "Crea"
+  },
+  "options_browsing": {
+    "message": "Navigazione"
+  },
+  "search_engine": {
+    "message": "Motore di ricerca"
+  },
+  "search_engine_hint": {
+    "message": "Usato quando il testo nella barra degli indirizzi non è un indirizzo web. Alcuni motori possono mostrare una pagina di consenso."
+  },
+  "options_layout": {
+    "message": "Layout"
+  },
+  "tab_layout": {
+    "message": "Layout schede"
+  },
+  "vertical_tabs": {
+    "message": "Schede verticali"
+  },
+  "horizontal_tabs": {
+    "message": "Schede orizzontali (barra classica)"
+  },
+  "tab_bar_side": {
+    "message": "Lato della barra schede (verticale)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Indica su quale lato della barra laterale si trova la barra delle schede."
+  },
+  "left": {
+    "message": "Sinistra"
+  },
+  "right": {
+    "message": "Destra"
+  },
+  "address_bar": {
+    "message": "Barra degli indirizzi"
+  },
+  "show_address_bar": {
+    "message": "Mostra barra degli indirizzi"
+  },
+  "address_bar_hint": {
+    "message": "Include indietro, avanti, ricarica, copia link, indirizzo e pagine visitate nella scheda."
+  },
+  "tab_bar_behavior": {
+    "message": "Comportamento barra schede"
+  },
+  "compact_mode": {
+    "message": "Modalità compatta"
+  },
+  "compact_mode_hint": {
+    "message": "Riduce la barra delle schede a una sottile striscia di icone. Solo schede verticali."
+  },
+  "expand_on_hover": {
+    "message": "Espandi al passaggio"
+  },
+  "expand_on_hover_hint": {
+    "message": "In modalità compatta mostra i nomi completi al passaggio del puntatore."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Nascondi fino al passaggio"
+  },
+  "auto_hide_hint": {
+    "message": "Le barre nascoste riappaiono al passaggio sul bordo. Funziona con la modalità compatta."
+  },
+  "off": {
+    "message": "Disattivato"
+  },
+  "address_bar_only": {
+    "message": "Solo barra degli indirizzi"
+  },
+  "tab_bar_only": {
+    "message": "Solo barra schede"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Barra indirizzi e barra schede"
+  },
+  "auto_hide_both": {
+    "message": "Nascondi automaticamente schede e indirizzo"
+  },
+  "auto_hide_both_hint": {
+    "message": "Con schede orizzontali entrambe stanno in alto e si nascondono insieme."
+  },
+  "hover_style": {
+    "message": "Stile al passaggio"
+  },
+  "hover_style_hint": {
+    "message": "Definisce l’aspetto della barra quando si espande o appare."
+  },
+  "float_over_page": {
+    "message": "Sovrapponi alla pagina"
+  },
+  "push_page_aside": {
+    "message": "Sposta la pagina"
+  },
+  "toolbar_buttons": {
+    "message": "Pulsanti della barra"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Questi pulsanti sono in fondo alla barra delle schede. Impostazioni e Ricarica sono sempre visibili."
+  },
+  "collapse_expand_button": {
+    "message": "Pulsante comprimi / espandi"
+  },
+  "back_button": {
+    "message": "Pulsante Indietro"
+  },
+  "forward_button": {
+    "message": "Pulsante Avanti"
+  },
+  "back_forward_hint": {
+    "message": "Indietro e Avanti appaiono solo se esiste una pagina disponibile. Sono nella barra degli indirizzi o in questa barra."
+  },
+  "tab_appearance": {
+    "message": "Aspetto schede"
+  },
+  "tab_display": {
+    "message": "Visualizzazione schede"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + nome"
+  },
+  "favicon_only": {
+    "message": "Solo favicon"
+  },
+  "name_only": {
+    "message": "Solo nome"
+  },
+  "tab_size": {
+    "message": "Dimensione schede"
+  },
+  "tab_size_hint": {
+    "message": "Ridimensiona favicon, pulsanti, altezza e testo in entrambi i layout. Medio corrisponde alla barra laterale Zen."
+  },
+  "small": {
+    "message": "Piccolo"
+  },
+  "medium": {
+    "message": "Medio"
+  },
+  "large": {
+    "message": "Grande"
+  },
+  "essentials_background_box": {
+    "message": "Riquadro sfondo Essenziali"
+  },
+  "essentials_all": {
+    "message": "Su tutti gli Essenziali"
+  },
+  "essentials_active": {
+    "message": "Solo sull’essenziale attivo"
+  },
+  "essentials_off": {
+    "message": "Disattivato (solo contorno)"
+  },
+  "always_show_tab_bar": {
+    "message": "Mostra sempre la barra delle schede"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Nascondi automaticamente la barra"
+  },
+  "expand_tab_bar": {
+    "message": "Espandi la barra"
+  },
+  "collapse_compact_strip": {
+    "message": "Comprimi in striscia compatta"
+  },
+  "hard_reload_clearing": {
+    "message": "Ricarica forzata: svuotamento cache del sito…"
+  },
+  "browsing_permission_needed": {
+    "message": "La cancellazione dei dati richiede l’autorizzazione ai dati di navigazione."
+  },
+  "site_data_cleared": {
+    "message": "Dati del sito per $HOST$: $REPORT$. Ricaricamento…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Cartella"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nClic per $STATE$, clic destro per altro",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDoppio clic per modificare, clic destro per altro",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "espandi"
+  },
+  "collapse": {
+    "message": "comprimi"
+  },
+  "tab": {
+    "message": "scheda"
+  },
+  "tabs": {
+    "message": "schede"
+  },
+  "close_tab": {
+    "message": "Chiudi scheda"
+  },
+  "invalid_address": {
+    "message": "Questo non sembra un indirizzo web valido."
+  },
+  "host_access_denied": {
+    "message": "L’accesso a $HOST$ non è stato concesso; la pagina potrebbe rifiutare il caricamento.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "L’accesso a $HOST$ non è stato concesso. Modifica la scheda e riprova.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Impossibile copiare il link."
+  },
+  "history_empty": {
+    "message": "Nessuna pagina visitata in questa scheda."
+  },
+  "clear_history": {
+    "message": "Cancella cronologia di questa scheda"
+  },
+  "edit": {
+    "message": "Modifica…"
+  },
+  "hard_reload_menu": {
+    "message": "Ricarica forzata (svuota cache)"
+  },
+  "clear_site_data": {
+    "message": "Cancella dati del sito e ricarica…"
+  },
+  "unload_tab": {
+    "message": "Scarica scheda"
+  },
+  "use_desktop_site": {
+    "message": "Usa sito desktop"
+  },
+  "use_mobile_site": {
+    "message": "Usa sito mobile"
+  },
+  "show_in_frame": {
+    "message": "Mostra nel frame"
+  },
+  "pin_tab": {
+    "message": "Fissa scheda"
+  },
+  "add_to_essentials": {
+    "message": "Aggiungi agli Essentials"
+  },
+  "make_regular": {
+    "message": "Rendi normale"
+  },
+  "remove_from_folder": {
+    "message": "Rimuovi dalla cartella"
+  },
+  "move_to_folder": {
+    "message": "Sposta in $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Nuova cartella con questa scheda…"
+  },
+  "expand_folder": {
+    "message": "Espandi cartella"
+  },
+  "collapse_folder": {
+    "message": "Comprimi cartella"
+  },
+  "new_tab_in_folder": {
+    "message": "Nuova scheda nella cartella…"
+  },
+  "edit_folder": {
+    "message": "Modifica cartella…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Scarica le schede nella cartella"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Separa (mantieni schede)"
+  },
+  "delete_folder": {
+    "message": "Elimina cartella"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Elimina cartella e chiudi schede"
+  },
+  "edit_tab": {
+    "message": "Modifica scheda"
+  },
+  "add": {
+    "message": "Aggiungi"
+  },
+  "back_to_sidebar": {
+    "message": "Torna alle schede di Web Sidebar"
+  }
+}

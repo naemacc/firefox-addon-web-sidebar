@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Ein kleiner Browser in Ihrer Seitenleiste. Öffnen Sie Websites als benannte Tabs mit Adressleiste, Suche, Zurück/Vorwärts und Verlauf. Keine Datenerfassung."
+  },
+  "command_toggle_sidebar": {
+    "message": "Web-Seitenleiste umschalten"
+  },
+  "sidebar_settings": {
+    "message": "Seitenleisteneinstellungen"
+  },
+  "sidebar_settings_title": {
+    "message": "Web-Sidebar-Einstellungen"
+  },
+  "copy_link": {
+    "message": "Link kopieren"
+  },
+  "address_placeholder": {
+    "message": "Suchen oder Adresse eingeben"
+  },
+  "history_title": {
+    "message": "Besuchte Seiten in diesem Tab"
+  },
+  "tabs_aria": {
+    "message": "Tabs"
+  },
+  "essential_tabs": {
+    "message": "Essentials"
+  },
+  "pinned_tabs": {
+    "message": "Angepinnte Tabs"
+  },
+  "add_tab": {
+    "message": "Tab hinzufügen"
+  },
+  "new_tab": {
+    "message": "Neuer Tab"
+  },
+  "new_folder": {
+    "message": "Neuer Ordner"
+  },
+  "collapse_sidebar": {
+    "message": "Seitenleiste einklappen"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "forward": {
+    "message": "Vorwärts"
+  },
+  "reload": {
+    "message": "Neu laden"
+  },
+  "reload_tooltip": {
+    "message": "Neu laden / Wiederholen (Umschalt+Klick oder Rechtsklick: Neu laden ohne Cache)"
+  },
+  "empty_tabs": {
+    "message": "Noch keine Tabs. Klicken Sie auf „Neuer Tab“ und geben Sie eine Website oder eine Suche ein."
+  },
+  "direct_prompt": {
+    "message": "Dieser Tab öffnet sich als vollständige Seite, nicht in einem Rahmen."
+  },
+  "open_full_page": {
+    "message": "Vollständige Seite öffnen"
+  },
+  "name_optional": {
+    "message": "Name (optional)"
+  },
+  "website_or_search": {
+    "message": "Website oder Suche (z. B. wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Tab-Typ"
+  },
+  "regular": {
+    "message": "Normal"
+  },
+  "pinned": {
+    "message": "Angepinnt"
+  },
+  "essential": {
+    "message": "Essential"
+  },
+  "mobile_site": {
+    "message": "Mobilseite"
+  },
+  "mobile_site_hint": {
+    "message": "Als Firefox auf Android ausgeben. Lädt die Seite neu, wenn diese Einstellung geändert wird."
+  },
+  "full_page": {
+    "message": "Vollständige Seite"
+  },
+  "full_page_hint": {
+    "message": "Die Website als ganze Seitenleiste statt in einem Rahmen laden. Dies ist für Websites sinnvoll, die in Frames nicht funktionieren. Blendet die Tab-Leiste aus; über den Rand-Tab oder durch erneutes Öffnen der Seitenleiste zurückkehren."
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "folder_name": {
+    "message": "Ordnername"
+  },
+  "folder_icon": {
+    "message": "Ordnersymbol"
+  },
+  "letters": {
+    "message": "Buchstaben"
+  },
+  "icon": {
+    "message": "Symbol"
+  },
+  "folder_auto_name": {
+    "message": "Automatisch aus dem Namen"
+  },
+  "create": {
+    "message": "Erstellen"
+  },
+  "options_browsing": {
+    "message": "Browsen"
+  },
+  "search_engine": {
+    "message": "Suchmaschine"
+  },
+  "search_engine_hint": {
+    "message": "Wird verwendet, wenn etwas eingegeben wird, das keine Webadresse ist. Einige Suchmaschinen können eine Zustimmungsseite innerhalb der Seitenleiste anzeigen."
+  },
+  "options_layout": {
+    "message": "Layout"
+  },
+  "tab_layout": {
+    "message": "Tab-Layout"
+  },
+  "vertical_tabs": {
+    "message": "Vertikale Tabs"
+  },
+  "horizontal_tabs": {
+    "message": "Horizontale Tabs (klassische Leiste)"
+  },
+  "tab_bar_side": {
+    "message": "Seite der Tab-Leiste (vertikale Tabs)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Legt fest, auf welcher Seite der Seitenleiste die Tab-Leiste erscheint. Firefox entscheidet, auf welcher Seite des Fensters die gesamte Seitenleiste liegt; dafür müssen die Firefox-Einstellungen für Seitenleisten verwendet werden."
+  },
+  "left": {
+    "message": "Links"
+  },
+  "right": {
+    "message": "Rechts"
+  },
+  "address_bar": {
+    "message": "Adressleiste"
+  },
+  "show_address_bar": {
+    "message": "Adressleiste anzeigen"
+  },
+  "address_bar_hint": {
+    "message": "Enthält Zurück, Vorwärts und Neu laden, einen Linkkopier-Button, das Adressfeld und die besuchten Seiten des aktuellen Tabs. Bei vertikalen Tabs liegt sie oben; bei horizontalen Tabs unter der Tab-Leiste. Ist sie aus, werden Zurück, Vorwärts und Neu laden in der unteren Symbolleiste angezeigt."
+  },
+  "tab_bar_behavior": {
+    "message": "Verhalten der Tab-Leiste"
+  },
+  "compact_mode": {
+    "message": "Kompakter Modus"
+  },
+  "compact_mode_hint": {
+    "message": "Verkleinert die Tab-Leiste zu einem schmalen Streifen mit Symbolen. Nur für vertikale Tabs."
+  },
+  "expand_on_hover": {
+    "message": "Beim Darüberfahren erweitern"
+  },
+  "expand_on_hover_hint": {
+    "message": "Im kompakten Modus werden beim Überfahren des Streifens vollständige Tab-Namen angezeigt."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Automatisch ausblenden"
+  },
+  "auto_hide_hint": {
+    "message": "Ausgeblendete Leisten erscheinen beim Überfahren ihres Randes wieder (bei der Adressleiste der obere Rand). Funktioniert mit dem kompakten Modus zusammen."
+  },
+  "off": {
+    "message": "Aus"
+  },
+  "address_bar_only": {
+    "message": "Nur Adressleiste"
+  },
+  "tab_bar_only": {
+    "message": "Nur Tab-Leiste"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Adressleiste und Tab-Leiste"
+  },
+  "auto_hide_both": {
+    "message": "Tab-Streifen und Adressleiste automatisch ausblenden"
+  },
+  "auto_hide_both_hint": {
+    "message": "Bei horizontalen Tabs liegen beide oben, daher werden sie gemeinsam ausgeblendet und beim Überfahren des oberen Randes wieder eingeblendet."
+  },
+  "hover_style": {
+    "message": "Hover-Stil"
+  },
+  "hover_style_hint": {
+    "message": "Legt fest, wie die Leiste beim Erweitern oder Einblenden erscheint."
+  },
+  "float_over_page": {
+    "message": "Über der Seite"
+  },
+  "push_page_aside": {
+    "message": "Seite zur Seite verschieben"
+  },
+  "toolbar_buttons": {
+    "message": "Symbolleisten-Schaltflächen"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Diese liegen unten in der Tab-Leiste (im kompakten Modus von unten nach oben, im erweiterten Modus von links nach rechts). Einstellungen und Neu laden werden immer angezeigt."
+  },
+  "collapse_expand_button": {
+    "message": "Ausklappen-/Einklappen-Schaltfläche"
+  },
+  "back_button": {
+    "message": "Zurück-Schaltfläche"
+  },
+  "forward_button": {
+    "message": "Vorwärts-Schaltfläche"
+  },
+  "back_forward_hint": {
+    "message": "Zurück und Vorwärts werden nur angezeigt, wenn eine vorherige oder nächste Seite verfügbar ist. Sind sie sichtbar, liegen sie in der Adressleiste; andernfalls in dieser Symbolleiste."
+  },
+  "tab_appearance": {
+    "message": "Darstellung der Tabs"
+  },
+  "tab_display": {
+    "message": "Tab-Anzeige"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + Name"
+  },
+  "favicon_only": {
+    "message": "Nur Favicon"
+  },
+  "name_only": {
+    "message": "Nur Name"
+  },
+  "tab_size": {
+    "message": "Tab-Größe"
+  },
+  "tab_size_hint": {
+    "message": "Skaliert Favicons, Schaltflächen, Tab-Höhe und Text in beiden Layouts. Mittel entspricht der Seitenleiste von Zen."
+  },
+  "small": {
+    "message": "Klein"
+  },
+  "medium": {
+    "message": "Mittel"
+  },
+  "large": {
+    "message": "Groß"
+  },
+  "essentials_background_box": {
+    "message": "Hintergrundkasten für Essentials"
+  },
+  "essentials_all": {
+    "message": "Bei jedem Essential"
+  },
+  "essentials_active": {
+    "message": "Nur beim ausgewählten Essential"
+  },
+  "essentials_off": {
+    "message": "Aus (nur Umriss beim ausgewählten)"
+  },
+  "always_show_tab_bar": {
+    "message": "Tab-Leiste immer anzeigen"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Tab-Leiste automatisch ausblenden"
+  },
+  "expand_tab_bar": {
+    "message": "Tab-Leiste erweitern"
+  },
+  "collapse_compact_strip": {
+    "message": "Zu kompaktem Streifen reduzieren"
+  },
+  "hard_reload_clearing": {
+    "message": "Erzwungenes Neuladen: Cache dieser Website wird gelöscht…"
+  },
+  "browsing_permission_needed": {
+    "message": "Zum Löschen der Website-Daten ist die Berechtigung für Browsingdaten erforderlich."
+  },
+  "site_data_cleared": {
+    "message": "Website-Daten für $HOST$: $REPORT$. Wird neu geladen…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Ordner"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nZum $STATE$ klicken; Rechtsklick für weitere Optionen",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDoppelklick zum Bearbeiten; Rechtsklick für weitere Optionen",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "ausklappen"
+  },
+  "collapse": {
+    "message": "einklappen"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "tabs": {
+    "message": "Tabs"
+  },
+  "close_tab": {
+    "message": "Tab schließen"
+  },
+  "invalid_address": {
+    "message": "Das sieht nicht wie eine gültige Webadresse aus."
+  },
+  "host_access_denied": {
+    "message": "Der Zugriff auf $HOST$ wurde nicht gewährt; die Seite lädt möglicherweise nicht, wenn sie das Einbetten blockiert.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "Der Zugriff auf $HOST$ wurde nicht gewährt; die Seite lädt möglicherweise nicht, wenn sie das Einbetten blockiert. Tab bearbeiten und erneut versuchen.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "Der Link konnte nicht kopiert werden."
+  },
+  "history_empty": {
+    "message": "In diesem Tab wurden noch keine Seiten besucht."
+  },
+  "clear_history": {
+    "message": "Verlauf für diesen Tab löschen"
+  },
+  "edit": {
+    "message": "Bearbeiten…"
+  },
+  "hard_reload_menu": {
+    "message": "Erzwungenes Neuladen (Caches löschen)"
+  },
+  "clear_site_data": {
+    "message": "Website-Daten löschen und neu laden…"
+  },
+  "unload_tab": {
+    "message": "Tab entladen"
+  },
+  "use_desktop_site": {
+    "message": "Desktop-Seite verwenden"
+  },
+  "use_mobile_site": {
+    "message": "Mobilseite verwenden"
+  },
+  "show_in_frame": {
+    "message": "In Rahmen anzeigen"
+  },
+  "pin_tab": {
+    "message": "Tab anpinnen"
+  },
+  "add_to_essentials": {
+    "message": "Zu Essentials hinzufügen"
+  },
+  "make_regular": {
+    "message": "In normalen Tab ändern"
+  },
+  "remove_from_folder": {
+    "message": "Aus Ordner entfernen"
+  },
+  "move_to_folder": {
+    "message": "In $FOLDER$ verschieben",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Neuer Ordner mit diesem Tab…"
+  },
+  "expand_folder": {
+    "message": "Ordner ausklappen"
+  },
+  "collapse_folder": {
+    "message": "Ordner einklappen"
+  },
+  "new_tab_in_folder": {
+    "message": "Neuer Tab im Ordner…"
+  },
+  "edit_folder": {
+    "message": "Ordner bearbeiten…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Tabs im Ordner entladen"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Gruppierung aufheben (Tabs behalten)"
+  },
+  "delete_folder": {
+    "message": "Ordner löschen"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Ordner löschen und Tabs schließen"
+  },
+  "edit_tab": {
+    "message": "Tab bearbeiten"
+  },
+  "add": {
+    "message": "Hinzufügen"
+  },
+  "back_to_sidebar": {
+    "message": "Zurück zu den Tabs der Web Sidebar"
+  }
+}

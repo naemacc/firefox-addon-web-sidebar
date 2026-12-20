@@ -34,8 +34,11 @@
               transition:width .12s ease,opacity .12s ease}
             button:hover,button:focus-visible{width:26px;opacity:1}`;
           const btn = document.createElement("button");
-          btn.title = "Back to Web Sidebar tabs";
-          btn.setAttribute("aria-label", "Back to Web Sidebar tabs");
+          const label =
+            browser.i18n.getMessage("back_to_sidebar") ||
+            "Back to Web Sidebar tabs";
+          btn.title = label;
+          btn.setAttribute("aria-label", label);
           btn.textContent = "\u2039";
           btn.onclick = () =>
             browser.runtime.sendMessage({ ssb: "home" }).catch(() => {});

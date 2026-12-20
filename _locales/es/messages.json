@@ -1,0 +1,458 @@
+{
+  "extension_name": {
+    "message": "Web Sidebar"
+  },
+  "extension_description": {
+    "message": "Un navegador pequeño en tu barra lateral. Abre sitios web como pestañas con nombre, barra de dirección, búsqueda, historial y navegación atrás/adelante. Sin recopilación de datos."
+  },
+  "command_toggle_sidebar": {
+    "message": "Alternar Web Sidebar"
+  },
+  "sidebar_settings": {
+    "message": "Configuración de la barra lateral"
+  },
+  "sidebar_settings_title": {
+    "message": "Configuración de Web Sidebar"
+  },
+  "copy_link": {
+    "message": "Copiar enlace"
+  },
+  "address_placeholder": {
+    "message": "Buscar o introducir dirección"
+  },
+  "history_title": {
+    "message": "Páginas visitadas en esta pestaña"
+  },
+  "tabs_aria": {
+    "message": "Pestañas"
+  },
+  "essential_tabs": {
+    "message": "Elementos esenciales"
+  },
+  "pinned_tabs": {
+    "message": "Fijadas"
+  },
+  "add_tab": {
+    "message": "Añadir pestaña"
+  },
+  "new_tab": {
+    "message": "Nueva pestaña"
+  },
+  "new_folder": {
+    "message": "Nueva carpeta"
+  },
+  "collapse_sidebar": {
+    "message": "Contraer barra lateral"
+  },
+  "back": {
+    "message": "Atrás"
+  },
+  "forward": {
+    "message": "Adelante"
+  },
+  "reload": {
+    "message": "Recargar"
+  },
+  "reload_tooltip": {
+    "message": "Recargar / reintentar (Mayús+clic o clic derecho: recarga completa)"
+  },
+  "empty_tabs": {
+    "message": "Aún no hay pestañas. Pulsa “Nueva pestaña” y escribe un sitio o una búsqueda."
+  },
+  "direct_prompt": {
+    "message": "Esta pestaña se abre como página completa, no dentro de un marco."
+  },
+  "open_full_page": {
+    "message": "Abrir página completa"
+  },
+  "name_optional": {
+    "message": "Nombre (opcional)"
+  },
+  "website_or_search": {
+    "message": "Sitio web o búsqueda (p. ej., wikipedia.org)"
+  },
+  "tab_type": {
+    "message": "Tipo de pestaña"
+  },
+  "regular": {
+    "message": "Normal"
+  },
+  "pinned": {
+    "message": "Fijada"
+  },
+  "essential": {
+    "message": "Essencial"
+  },
+  "mobile_site": {
+    "message": "Sitio móvil"
+  },
+  "mobile_site_hint": {
+    "message": "Se identifica como Firefox en Android. Recarga la pestaña al cambiar."
+  },
+  "full_page": {
+    "message": "Página completa"
+  },
+  "full_page_hint": {
+    "message": "Carga el sitio como la barra lateral completa en vez de dentro de un marco. Oculta la barra de pestañas mientras está abierta; usa la pestaña del borde o vuelve a abrir la barra lateral."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "folder_name": {
+    "message": "Nombre de carpeta"
+  },
+  "folder_icon": {
+    "message": "Icono de carpeta"
+  },
+  "letters": {
+    "message": "Letras"
+  },
+  "icon": {
+    "message": "Icono"
+  },
+  "folder_auto_name": {
+    "message": "Automático según el nombre"
+  },
+  "create": {
+    "message": "Crear"
+  },
+  "options_browsing": {
+    "message": "Navegación"
+  },
+  "search_engine": {
+    "message": "Motor de búsqueda"
+  },
+  "search_engine_hint": {
+    "message": "Se usa al escribir texto en la barra de dirección que no sea una dirección web. Algunos buscadores pueden mostrar una página de consentimiento dentro de la barra lateral."
+  },
+  "options_layout": {
+    "message": "Diseño"
+  },
+  "tab_layout": {
+    "message": "Diseño de pestañas"
+  },
+  "vertical_tabs": {
+    "message": "Pestañas verticales"
+  },
+  "horizontal_tabs": {
+    "message": "Pestañas horizontales (barra clásica)"
+  },
+  "tab_bar_side": {
+    "message": "Lado de la barra de pestañas (vertical)"
+  },
+  "tab_bar_side_hint": {
+    "message": "Indica en qué lado del panel se encuentra la barra de pestañas. Firefox controla el lado de la ventana donde está toda la barra lateral; usa la configuración propia de Firefox."
+  },
+  "left": {
+    "message": "Izquierda"
+  },
+  "right": {
+    "message": "Derecha"
+  },
+  "address_bar": {
+    "message": "Barra de dirección"
+  },
+  "show_address_bar": {
+    "message": "Mostrar barra de dirección"
+  },
+  "address_bar_hint": {
+    "message": "Incluye atrás, adelante y recargar, copiar enlace, campo de dirección e historial de la pestaña. Con pestañas verticales aparece arriba; con horizontales, debajo de la barra."
+  },
+  "tab_bar_behavior": {
+    "message": "Comportamiento de la barra"
+  },
+  "compact_mode": {
+    "message": "Modo compacto"
+  },
+  "compact_mode_hint": {
+    "message": "Reduce la barra de pestañas a una tira fina de iconos. Solo para pestañas verticales."
+  },
+  "expand_on_hover": {
+    "message": "Expandir al pasar el cursor"
+  },
+  "expand_on_hover_hint": {
+    "message": "En modo compacto, muestra los nombres completos al pasar el cursor por la tira."
+  },
+  "auto_hide_until_hovered": {
+    "message": "Ocultar hasta pasar el cursor"
+  },
+  "auto_hide_hint": {
+    "message": "Las barras ocultas reaparecen al pasar el cursor por su borde. Funciona junto con el modo compacto."
+  },
+  "off": {
+    "message": "Desactivado"
+  },
+  "address_bar_only": {
+    "message": "Solo barra de dirección"
+  },
+  "tab_bar_only": {
+    "message": "Solo barra de pestañas"
+  },
+  "address_bar_and_tab_bar": {
+    "message": "Barra de dirección y pestañas"
+  },
+  "auto_hide_both": {
+    "message": "Ocultar automáticamente pestañas y dirección"
+  },
+  "auto_hide_both_hint": {
+    "message": "Con pestañas horizontales, ambas se encuentran arriba y se ocultan o reaparecen juntas."
+  },
+  "hover_style": {
+    "message": "Estilo al pasar el cursor"
+  },
+  "hover_style_hint": {
+    "message": "Define cómo aparece la barra al expandirse o mostrarse."
+  },
+  "float_over_page": {
+    "message": "Flotar sobre la página"
+  },
+  "push_page_aside": {
+    "message": "Empujar la página"
+  },
+  "toolbar_buttons": {
+    "message": "Botones de herramientas"
+  },
+  "toolbar_buttons_hint": {
+    "message": "Están en la parte inferior de la barra de pestañas. Ajustes y Recargar siempre se muestran."
+  },
+  "collapse_expand_button": {
+    "message": "Botón contraer / expandir"
+  },
+  "back_button": {
+    "message": "Botón Atrás"
+  },
+  "forward_button": {
+    "message": "Botón Adelante"
+  },
+  "back_forward_hint": {
+    "message": "Atrás y Adelante aparecen solo cuando hay una página disponible. Se muestran en la barra de dirección o, si está oculta, en esta barra."
+  },
+  "tab_appearance": {
+    "message": "Aspecto de pestañas"
+  },
+  "tab_display": {
+    "message": "Mostrar pestañas"
+  },
+  "favicon_and_name": {
+    "message": "Favicon + nombre"
+  },
+  "favicon_only": {
+    "message": "Solo favicon"
+  },
+  "name_only": {
+    "message": "Solo nombre"
+  },
+  "tab_size": {
+    "message": "Tamaño de pestaña"
+  },
+  "tab_size_hint": {
+    "message": "Escala iconos, botones, altura y texto en ambos diseños. Mediano coincide con la barra lateral de Zen."
+  },
+  "small": {
+    "message": "Pequeño"
+  },
+  "medium": {
+    "message": "Mediano"
+  },
+  "large": {
+    "message": "Grande"
+  },
+  "essentials_background_box": {
+    "message": "Fondo de Essentials"
+  },
+  "essentials_all": {
+    "message": "En todos los Essentials"
+  },
+  "essentials_active": {
+    "message": "Solo en el Essential seleccionado"
+  },
+  "essentials_off": {
+    "message": "Desactivado (solo contorno)"
+  },
+  "always_show_tab_bar": {
+    "message": "Mostrar siempre la barra"
+  },
+  "auto_hide_tab_bar": {
+    "message": "Ocultar automáticamente la barra"
+  },
+  "expand_tab_bar": {
+    "message": "Expandir barra de pestañas"
+  },
+  "collapse_compact_strip": {
+    "message": "Contraer a barra compacta"
+  },
+  "hard_reload_clearing": {
+    "message": "Recarga completa: borrando cachés del sitio…"
+  },
+  "browsing_permission_needed": {
+    "message": "Borrar datos del sitio necesita permiso de datos de navegación."
+  },
+  "site_data_cleared": {
+    "message": "Datos del sitio para $HOST$: $REPORT$. Recargando…",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      },
+      "report": {
+        "content": "$2"
+      }
+    }
+  },
+  "folder": {
+    "message": "Carpeta"
+  },
+  "folder_tooltip": {
+    "message": "$LABEL$\n$COUNT$ $COUNT_LABEL$\nClic para $STATE$; clic derecho para más",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "count_label": {
+        "content": "$3"
+      },
+      "state": {
+        "content": "$4"
+      }
+    }
+  },
+  "tab_tooltip": {
+    "message": "$LABEL$\n$URL$$MOBILE$\nDoble clic para editar; clic derecho para más",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      },
+      "mobile": {
+        "content": "$3"
+      }
+    }
+  },
+  "expand": {
+    "message": "expandir"
+  },
+  "collapse": {
+    "message": "contraer"
+  },
+  "tab": {
+    "message": "pestaña"
+  },
+  "tabs": {
+    "message": "pestañas"
+  },
+  "close_tab": {
+    "message": "Cerrar pestaña"
+  },
+  "invalid_address": {
+    "message": "Eso no parece una dirección web válida."
+  },
+  "host_access_denied": {
+    "message": "No se concedió acceso a $HOST$, así que la página puede rechazar la carga si bloquea marcos.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "host_access_denied_edit": {
+    "message": "No se concedió acceso a $HOST$, así que la página puede rechazar la carga si bloquea marcos. Edita la pestaña e inténtalo de nuevo.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_failed": {
+    "message": "No se pudo copiar el enlace."
+  },
+  "history_empty": {
+    "message": "Aún no se han visitado páginas en esta pestaña."
+  },
+  "clear_history": {
+    "message": "Borrar el historial de esta pestaña"
+  },
+  "edit": {
+    "message": "Editar…"
+  },
+  "hard_reload_menu": {
+    "message": "Recarga completa (borrar cachés)"
+  },
+  "clear_site_data": {
+    "message": "Borrar datos del sitio y recargar…"
+  },
+  "unload_tab": {
+    "message": "Descargar pestaña"
+  },
+  "use_desktop_site": {
+    "message": "Usar sitio de escritorio"
+  },
+  "use_mobile_site": {
+    "message": "Usar sitio móvil"
+  },
+  "show_in_frame": {
+    "message": "Mostrar en un marco"
+  },
+  "pin_tab": {
+    "message": "Fijar pestaña"
+  },
+  "add_to_essentials": {
+    "message": "Añadir a Essentials"
+  },
+  "make_regular": {
+    "message": "Convertir en normal"
+  },
+  "remove_from_folder": {
+    "message": "Quitar de la carpeta"
+  },
+  "move_to_folder": {
+    "message": "Mover a $FOLDER$",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "new_folder_with_tab": {
+    "message": "Nueva carpeta con esta pestaña…"
+  },
+  "expand_folder": {
+    "message": "Expandir carpeta"
+  },
+  "collapse_folder": {
+    "message": "Contraer carpeta"
+  },
+  "new_tab_in_folder": {
+    "message": "Nueva pestaña en carpeta…"
+  },
+  "edit_folder": {
+    "message": "Editar carpeta…"
+  },
+  "unload_tabs_in_folder": {
+    "message": "Descargar pestañas de la carpeta"
+  },
+  "ungroup_keep_tabs": {
+    "message": "Desagrupar (conservar pestañas)"
+  },
+  "delete_folder": {
+    "message": "Eliminar carpeta"
+  },
+  "delete_folder_close_tabs": {
+    "message": "Eliminar carpeta y cerrar pestañas"
+  },
+  "edit_tab": {
+    "message": "Editar pestaña"
+  },
+  "add": {
+    "message": "Añadir"
+  },
+  "back_to_sidebar": {
+    "message": "Volver a las pestañas de Web Sidebar"
+  }
+}
