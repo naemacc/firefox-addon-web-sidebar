@@ -3,7 +3,7 @@
   "author": "Naem",
   "default_locale": "en",
   "name": "__MSG_extension_name__",
-  "version": "1.8.5.991",
+  "version": "1.8.6",
   "description": "__MSG_extension_description__",
   "browser_specific_settings": {
     "gecko": {
