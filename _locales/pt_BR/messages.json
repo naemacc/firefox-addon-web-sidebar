@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Um navegador compacto na barra lateral. Abra qualquer site como uma aba nomeada, com barra de endereço, pesquisa, voltar/avançar e histórico. Sem coleta de dados."
   },
+  "popup_open_options": { "message": "Abrir opções" },
+  "popup_shortcut_hint": { "message": "Atalho padrão: Alt+Shift+W (personalizável)" },
+  "popup_support": { "message": "Pague-me um café" },
+  "popup_repository": { "message": "Web Sidebar no GitHub" },
+  "popup_open_options_error": { "message": "Não foi possível abrir as opções." },
   "command_toggle_sidebar": {
     "message": "Alternar a Web Sidebar"
   },

@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "사이드바에서 사용하는 작은 브라우저입니다. 주소 표시줄, 검색, 뒤로/앞으로 및 방문 기록이 있는 이름 있는 탭으로 모든 웹사이트를 여세요. 데이터를 수집하지 않습니다."
   },
+  "popup_open_options": { "message": "옵션 열기" },
+  "popup_shortcut_hint": { "message": "기본 단축키: Alt+Shift+W (변경 가능)" },
+  "popup_support": { "message": "커피 한 잔 후원하기" },
+  "popup_repository": { "message": "GitHub의 Web Sidebar" },
+  "popup_open_options_error": { "message": "옵션을 열 수 없습니다." },
   "command_toggle_sidebar": {
     "message": "Web Sidebar 전환"
   },

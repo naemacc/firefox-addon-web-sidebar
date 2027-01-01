@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Un mini navigateur dans votre barre latérale. Ouvrez n’importe quel site comme un onglet nommé, avec barre d’adresse, recherche, retour/avance et historique. Aucun collecte de données."
   },
+  "popup_open_options": { "message": "Ouvrir les options" },
+  "popup_shortcut_hint": { "message": "Raccourci par défaut : Alt+Shift+W (modifiable)" },
+  "popup_support": { "message": "Offrez-moi un café" },
+  "popup_repository": { "message": "Web Sidebar sur GitHub" },
+  "popup_open_options_error": { "message": "Impossible d’ouvrir les options." },
   "command_toggle_sidebar": {
     "message": "Afficher ou masquer Web Sidebar"
   },

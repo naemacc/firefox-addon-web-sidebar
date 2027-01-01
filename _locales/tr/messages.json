@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Kenar çubuğunuzda küçük bir tarayıcı. Adres çubuğu, arama, geri/ileri ve geçmiş ile herhangi bir siteyi adlandırılmış sekme olarak açın. Veri toplanmaz."
   },
+  "popup_open_options": { "message": "Seçenekleri aç" },
+  "popup_shortcut_hint": { "message": "Varsayılan kısayol: Alt+Shift+W (değiştirilebilir)" },
+  "popup_support": { "message": "Bana bir kahve ısmarla" },
+  "popup_repository": { "message": "GitHub'da Web Sidebar" },
+  "popup_open_options_error": { "message": "Seçenekler açılamadı." },
   "command_toggle_sidebar": {
     "message": "Web Sidebar aç/kapat"
   },

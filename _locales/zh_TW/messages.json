@@ -473,6 +473,11 @@
   "back_to_sidebar": {
     "message": "返回 Web Sidebar 分頁"
   },
+  "popup_open_options": { "message": "開啟選項" },
+  "popup_shortcut_hint": { "message": "預設快速鍵：Alt+Shift+W（可變更）" },
+  "popup_support": { "message": "請我喝杯咖啡" },
+  "popup_repository": { "message": "GitHub 上的 Web Sidebar" },
+  "popup_open_options_error": { "message": "無法開啟選項。" },
   "command_toggle_sidebar": {
     "message": "切換 Web Sidebar"
   }

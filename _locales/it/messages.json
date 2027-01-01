@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Un mini browser nella barra laterale. Apri qualsiasi sito come scheda con nome, barra degli indirizzi, ricerca, avanti/indietro e cronologia. Nessuna raccolta dati."
   },
+  "popup_open_options": { "message": "Apri le opzioni" },
+  "popup_shortcut_hint": { "message": "Scorciatoia predefinita: Alt+Shift+W (modificabile)" },
+  "popup_support": { "message": "Offrimi un caffè" },
+  "popup_repository": { "message": "Web Sidebar su GitHub" },
+  "popup_open_options_error": { "message": "Impossibile aprire le opzioni." },
   "command_toggle_sidebar": {
     "message": "Attiva o disattiva Web Sidebar"
   },

@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Ein kleiner Browser in Ihrer Seitenleiste. Öffnen Sie Websites als benannte Tabs mit Adressleiste, Suche, Zurück/Vorwärts und Verlauf. Keine Datenerfassung."
   },
+  "popup_open_options": { "message": "Optionen öffnen" },
+  "popup_shortcut_hint": { "message": "Standard-Tastenkürzel: Alt+Shift+W (anpassbar)" },
+  "popup_support": { "message": "Spendiere mir einen Kaffee" },
+  "popup_repository": { "message": "Web Sidebar auf GitHub" },
+  "popup_open_options_error": { "message": "Optionen konnten nicht geöffnet werden." },
   "command_toggle_sidebar": {
     "message": "Web-Seitenleiste umschalten"
   },

@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "サイドバーで使える小さなブラウザーです。アドレスバー、検索、戻る/進む、履歴を備えた名前付きタブでウェブサイトを開きます。データは収集しません。"
   },
+  "popup_open_options": { "message": "オプションを開く" },
+  "popup_shortcut_hint": { "message": "既定のショートカット: Alt+Shift+W（変更可能）" },
+  "popup_support": { "message": "コーヒーをおごる" },
+  "popup_repository": { "message": "GitHub の Web Sidebar" },
+  "popup_open_options_error": { "message": "オプションを開けませんでした。" },
   "command_toggle_sidebar": {
     "message": "Web Sidebarを切り替え"
   },

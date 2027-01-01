@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "En liten webbläsare i sidofältet. Öppna vilken webbplats som helst som en namngiven flik, med adressfält, sökning, bakåt/framåt och historik. Ingen datainsamling."
   },
+  "popup_open_options": { "message": "Öppna alternativ" },
+  "popup_shortcut_hint": { "message": "Standardgenväg: Alt+Shift+W (kan ändras)" },
+  "popup_support": { "message": "Bjud mig på en kaffe" },
+  "popup_repository": { "message": "Web Sidebar på GitHub" },
+  "popup_open_options_error": { "message": "Det gick inte att öppna alternativen." },
   "command_toggle_sidebar": {
     "message": "Visa/dölj Web Sidebar"
   },

@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Мінібраузер на бічній панелі. Відкривайте сайти як іменовані вкладки з адресним рядком, пошуком, кнопками назад/вперед і історією. Дані не збираються."
   },
+  "popup_open_options": { "message": "Відкрити налаштування" },
+  "popup_shortcut_hint": { "message": "Типове сполучення клавіш: Alt+Shift+W (можна змінити)" },
+  "popup_support": { "message": "Пригостити кавою" },
+  "popup_repository": { "message": "Web Sidebar на GitHub" },
+  "popup_open_options_error": { "message": "Не вдалося відкрити налаштування." },
   "command_toggle_sidebar": {
     "message": "Перемкнути Web Sidebar"
   },

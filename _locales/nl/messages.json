@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Een kleine browser in je zijbalk. Open websites als benoemde tabbladen, met adresbalk, zoeken, terug/vooruit en geschiedenis. Geen gegevensverzameling."
   },
+  "popup_open_options": { "message": "Opties openen" },
+  "popup_shortcut_hint": { "message": "Standaardsneltoets: Alt+Shift+W (aanpasbaar)" },
+  "popup_support": { "message": "Trakteer me op koffie" },
+  "popup_repository": { "message": "Web Sidebar op GitHub" },
+  "popup_open_options_error": { "message": "De opties konden niet worden geopend." },
   "command_toggle_sidebar": {
     "message": "Web Sidebar in-/uitschakelen"
   },

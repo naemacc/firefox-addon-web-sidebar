@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "侧边栏中的迷你浏览器。以带名称的标签页打开任意网站，并提供地址栏、搜索、前进/后退和历史记录。不会收集数据。"
   },
+  "popup_open_options": { "message": "打开选项" },
+  "popup_shortcut_hint": { "message": "默认快捷键：Alt+Shift+W（可更改）" },
+  "popup_support": { "message": "请我喝杯咖啡" },
+  "popup_repository": { "message": "GitHub 上的 Web Sidebar" },
+  "popup_open_options_error": { "message": "无法打开选项。" },
   "command_toggle_sidebar": {
     "message": "切换 Web Sidebar"
   },

@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Trình duyệt nhỏ trong thanh bên. Mở bất kỳ trang web nào dưới dạng thẻ có tên, cùng thanh địa chỉ, tìm kiếm, lùi/tới và lịch sử. Không thu thập dữ liệu."
   },
+  "popup_open_options": { "message": "Mở tùy chọn" },
+  "popup_shortcut_hint": { "message": "Phím tắt mặc định: Alt+Shift+W (có thể thay đổi)" },
+  "popup_support": { "message": "Mời tôi một ly cà phê" },
+  "popup_repository": { "message": "Web Sidebar trên GitHub" },
+  "popup_open_options_error": { "message": "Không thể mở tùy chọn." },
   "command_toggle_sidebar": {
     "message": "Bật/tắt Web Sidebar"
   },

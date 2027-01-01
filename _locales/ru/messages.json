@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Мини-браузер в боковой панели. Открывайте сайты как именованные вкладки с адресной строкой, поиском, кнопками назад/вперёд и историей. Без сбора данных."
   },
+  "popup_open_options": { "message": "Открыть настройки" },
+  "popup_shortcut_hint": { "message": "Сочетание по умолчанию: Alt+Shift+W (можно изменить)" },
+  "popup_support": { "message": "Угостить кофе" },
+  "popup_repository": { "message": "Web Sidebar на GitHub" },
+  "popup_open_options_error": { "message": "Не удалось открыть настройки." },
   "command_toggle_sidebar": {
     "message": "Показать или скрыть боковую панель"
   },

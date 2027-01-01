@@ -13,6 +13,8 @@
 
 [![Get the add-on](https://img.shields.io/badge/Firefox-Get%20the%20add--on-FF7139?logo=firefox-browser&logoColor=white&style=for-the-badge)](https://addons.mozilla.org/en-US/firefox/addon/web-sidebar/)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/U8A82D81I5)
+
 ![Firefox 142+](https://img.shields.io/badge/Firefox-142%2B-orange?logo=firefox-browser&logoColor=white)
 ![License: MIT](https://img.shields.io/github/license/naemacc/firefox-addon-web-sidebar)
 ![No data collected](https://img.shields.io/badge/data%20collected-none-brightgreen)

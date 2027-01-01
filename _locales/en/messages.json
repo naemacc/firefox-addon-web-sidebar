@@ -3,6 +3,11 @@
   "extension_description": {
     "message": "A mini browser in your sidebar. Open any website as a named tab, with an address bar, search, back/forward and history. No data collection."
   },
+  "popup_open_options": { "message": "Open Options" },
+  "popup_shortcut_hint": { "message": "Default shortcut: Alt+Shift+W (customizable)" },
+  "popup_support": { "message": "Buy me a coffee" },
+  "popup_repository": { "message": "Web Sidebar on GitHub" },
+  "popup_open_options_error": { "message": "Could not open options." },
   "command_toggle_sidebar": { "message": "Toggle the Web Sidebar" },
   "sidebar_settings": { "message": "Sidebar settings" },
   "sidebar_settings_title": { "message": "Web Sidebar settings" },

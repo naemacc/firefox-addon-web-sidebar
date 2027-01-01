@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Mała przeglądarka na pasku bocznym. Otwieraj strony jako nazwane karty z paskiem adresu, wyszukiwaniem, przyciskami wstecz/dalej i historią. Bez zbierania danych."
   },
+  "popup_open_options": { "message": "Otwórz opcje" },
+  "popup_shortcut_hint": { "message": "Domyślny skrót: Alt+Shift+W (można zmienić)" },
+  "popup_support": { "message": "Postaw mi kawę" },
+  "popup_repository": { "message": "Web Sidebar w serwisie GitHub" },
+  "popup_open_options_error": { "message": "Nie udało się otworzyć opcji." },
   "command_toggle_sidebar": {
     "message": "Przełącz pasek boczny"
   },

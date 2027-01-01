@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "आपकी साइडबार में एक छोटा ब्राउज़र। एड्रेस बार, खोज, आगे/पीछे और इतिहास के साथ किसी भी वेबसाइट को नामित टैब के रूप में खोलें। कोई डेटा संग्रह नहीं।"
   },
+  "popup_open_options": { "message": "विकल्प खोलें" },
+  "popup_shortcut_hint": { "message": "डिफ़ॉल्ट शॉर्टकट: Alt+Shift+W (बदला जा सकता है)" },
+  "popup_support": { "message": "मुझे कॉफ़ी पिलाएँ" },
+  "popup_repository": { "message": "GitHub पर Web Sidebar" },
+  "popup_open_options_error": { "message": "विकल्प नहीं खुल सके।" },
   "command_toggle_sidebar": {
     "message": "Web Sidebar बदलें"
   },

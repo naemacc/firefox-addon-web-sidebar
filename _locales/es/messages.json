@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Un navegador pequeño en tu barra lateral. Abre sitios web como pestañas con nombre, barra de dirección, búsqueda, historial y navegación atrás/adelante. Sin recopilación de datos."
   },
+  "popup_open_options": { "message": "Abrir opciones" },
+  "popup_shortcut_hint": { "message": "Atajo predeterminado: Alt+Shift+W (personalizable)" },
+  "popup_support": { "message": "Invítame a un café" },
+  "popup_repository": { "message": "Web Sidebar en GitHub" },
+  "popup_open_options_error": { "message": "No se pudieron abrir las opciones." },
   "command_toggle_sidebar": {
     "message": "Alternar Web Sidebar"
   },

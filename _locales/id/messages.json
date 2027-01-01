@@ -5,6 +5,11 @@
   "extension_description": {
     "message": "Browser mini di bilah samping Firefox. Buka situs apa pun sebagai tab bernama, dengan bilah alamat, pencarian, tombol kembali/maju, dan riwayat. Tidak ada pengumpulan data."
   },
+  "popup_open_options": { "message": "Buka Opsi" },
+  "popup_shortcut_hint": { "message": "Pintasan default: Alt+Shift+W (dapat diubah)" },
+  "popup_support": { "message": "Traktir saya kopi" },
+  "popup_repository": { "message": "Web Sidebar di GitHub" },
+  "popup_open_options_error": { "message": "Opsi tidak dapat dibuka." },
   "command_toggle_sidebar": {
     "message": "Buka atau tutup Web Sidebar"
   },
