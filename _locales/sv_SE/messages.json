@@ -152,6 +152,27 @@
   "right": {
     "message": "Höger"
   },
+  "tab_bar_position": {
+    "message": "Flikradens position (v?gr?ta flikar)"
+  },
+  "address_bar_position": {
+    "message": "Adressf?ltets position"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "Flikraden kan placeras ?verst eller nederst i v?gr?tt l?ge. F?r lodr?ta flikar anv?nder du inst?llningen V?nster/H?ger ovan."
+  },
+  "address_bar_position_hint": {
+    "message": "Adressf?ltet kan placeras ?verst eller nederst i b?da layouterna, oberoende av flikraden."
+  },
+  "top": {
+    "message": "?verst"
+  },
+  "bottom": {
+    "message": "Nederst"
+  },
+  "tab_display_hint": {
+    "message": "I v?gr?tt l?ge g?ller detta bara vanliga flikar. F?sta flikar och Essentials visas fortfarande bara som ikoner."
+  },
   "address_bar": {
     "message": "Adressfält"
   },
@@ -159,7 +180,7 @@
     "message": "Visa adressfält"
   },
   "address_bar_hint": {
-    "message": "Innehåller bakåt, framåt, ladda om, kopiera länk, adressfält och sidor besökta i aktuell flik."
+    "message": "Inneh?ller bak?t, fram?t och uppdatera, en knapp f?r att kopiera l?nken, ett adressf?lt och sidor som bes?kts i den aktuella fliken. I b?da layouterna v?ljer du placering ?verst eller nederst oberoende av flikraden. Om det st?ngs av finns bak?t, fram?t och uppdatera kvar i flikradens sidfot."
   },
   "tab_bar_behavior": {
     "message": "Flikfältets beteende"
@@ -198,7 +219,7 @@
     "message": "Dölj flikfältet och adressfältet automatiskt"
   },
   "auto_hide_both_hint": {
-    "message": "Med horisontella flikar ligger båda överst och visas eller döljs tillsammans."
+    "message": "Rader p? samma sida visas tillsammans; rader p? motsatta sidor har separata hovringszoner och visas oberoende av varandra."
   },
   "hover_style": {
     "message": "Stil vid hovring"
@@ -216,7 +237,7 @@
     "message": "Verktygsfältsknappar"
   },
   "toolbar_buttons_hint": {
-    "message": "Dessa knappar finns längst ned i flikraden. Inställningar och Läs om visas alltid."
+    "message": "Kontrollerna finns kvar i flikradens sidfot (l?ngst ned i lodr?tt l?ge och i slutet av den v?gr?ta raden). N?r adressf?ltet ?r avst?ngt flyttas bak?t, fram?t och uppdatera hit."
   },
   "collapse_expand_button": {
     "message": "Komprimera/expandera-knapp"

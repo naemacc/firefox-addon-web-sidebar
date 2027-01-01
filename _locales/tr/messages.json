@@ -152,6 +152,27 @@
   "right": {
     "message": "Sağ"
   },
+  "tab_bar_position": {
+    "message": "Sekme ?ubu?u konumu (Yatay sekmeler)"
+  },
+  "address_bar_position": {
+    "message": "Adres ?ubu?u konumu"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "Sekme ?ubu?u Yatay modda ?stte veya altta konumland?r?labilir. Dikey sekmeler i?in yukar?daki Sol/Sa? ayar?n? kullan?n."
+  },
+  "address_bar_position_hint": {
+    "message": "Adres ?ubu?u her iki d?zende de sekme ?ubu?undan ba??ms?z olarak ?stte veya altta konumland?r?labilir."
+  },
+  "top": {
+    "message": "?st"
+  },
+  "bottom": {
+    "message": "Alt"
+  },
+  "tab_display_hint": {
+    "message": "Yatay modda bu ayar yaln?zca Normal sekmelere uygulan?r. Sabitlenmi? ve Temel sekmeler yaln?zca simge olarak kal?r."
+  },
   "address_bar": {
     "message": "Adres çubuğu"
   },
@@ -159,7 +180,7 @@
     "message": "Adres çubuğunu göster"
   },
   "address_bar_hint": {
-    "message": "Geri, ileri, yenile, bağlantıyı kopyala, adres ve ziyaret edilen sayfaları içerir."
+    "message": "Geri, ?leri ve Yenile d??melerini, ba?lant? kopyalama d??mesini, adres alan?n? ve ge?erli sekmede ziyaret edilen sayfalar? i?erir. Her iki d?zende de ?st veya alt konumu sekme ?ubu?undan ba??ms?z se?in. Kapat?l?rsa Geri, ?leri ve Yenile sekme ?ubu?unun alt bilgisinde kal?r."
   },
   "tab_bar_behavior": {
     "message": "Sekme çubuğu davranışı"
@@ -198,7 +219,7 @@
     "message": "Sekme çubuğunu ve adres çubuğunu otomatik gizle"
   },
   "auto_hide_both_hint": {
-    "message": "Yatay sekmelerde ikisi de üstte bulunur ve birlikte gizlenir."
+    "message": "Ayn? kenardaki ?ubuklar birlikte g?r?n?r; kar?? kenarlardakilerin ayr? gezinme alanlar? vard?r ve ba??ms?z g?r?n?rler."
   },
   "hover_style": {
     "message": "Üzerine gelme biçimi"
@@ -216,7 +237,7 @@
     "message": "Araç çubuğu düğmeleri"
   },
   "toolbar_buttons_hint": {
-    "message": "Bu düğmeler sekme çubuğunun altındadır. Ayarlar ve Yenile daima gösterilir."
+    "message": "Bu denetimler sekme ?ubu?unun alt bilgisinde kal?r (Dikey modda altta, Yatay ?eridin sonunda). Adres ?ubu?u kapat?ld???nda Geri, ?leri ve Yenile buraya ta??n?r."
   },
   "collapse_expand_button": {
     "message": "Daralt / genişlet düğmesi"

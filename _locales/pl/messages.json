@@ -152,6 +152,27 @@
   "right": {
     "message": "Prawo"
   },
+  "tab_bar_position": {
+    "message": "Po?o?enie paska kart (karty poziome)"
+  },
+  "address_bar_position": {
+    "message": "Po?o?enie paska adresu"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "W uk?adzie poziomym pasek kart mo?na umie?ci? u g?ry lub u do?u. W przypadku kart pionowych u?yj powy?szego ustawienia Lewo/Prawo."
+  },
+  "address_bar_position_hint": {
+    "message": "Pasek adresu mo?na umie?ci? u g?ry lub u do?u w obu uk?adach, niezale?nie od paska kart."
+  },
+  "top": {
+    "message": "U g?ry"
+  },
+  "bottom": {
+    "message": "U do?u"
+  },
+  "tab_display_hint": {
+    "message": "W uk?adzie poziomym dotyczy to tylko zwyk?ych kart. Przypi?te i wa?ne karty pozostaj? ikonami."
+  },
   "address_bar": {
     "message": "Pasek adresu"
   },
@@ -159,7 +180,7 @@
     "message": "Pokaż pasek adresu"
   },
   "address_bar_hint": {
-    "message": "Zawiera Wstecz, Dalej i Odśwież, przycisk kopiowania linku, pole adresu oraz listę stron odwiedzonych w bieżącej karcie. Przy pionowych kartach znajduje się u góry, a przy poziomych — pod paskiem kart. Po wyłączeniu Wstecz, Dalej i Odśwież przenoszą się na dolny pasek."
+    "message": "Zawiera przyciski Wstecz, Dalej i Od?wie?, przycisk kopiowania linku, pole adresu oraz list? stron odwiedzonych w bie??cej karcie. W obu uk?adach wybierz g?r? lub d?? niezale?nie od paska kart. Po wy??czeniu Wstecz, Dalej i Od?wie? pozostaj? w stopce paska kart."
   },
   "tab_bar_behavior": {
     "message": "Zachowanie paska kart"
@@ -198,7 +219,7 @@
     "message": "Automatycznie ukrywaj pasek kart i pasek adresu"
   },
   "auto_hide_both_hint": {
-    "message": "Przy poziomych kartach oba paski znajdują się u góry, więc ukrywają się i pojawiają razem po najechaniu na górną krawędź."
+    "message": "Paski po tej samej stronie pojawiaj? si? razem; paski po przeciwnych stronach maj? osobne strefy najechania i pojawiaj? si? niezale?nie."
   },
   "hover_style": {
     "message": "Styl rozwijania"
@@ -216,7 +237,7 @@
     "message": "Przyciski paska"
   },
   "toolbar_buttons_hint": {
-    "message": "Znajdują się na dole paska kart (od dołu do góry w trybie kompaktowym i od lewej do prawej po rozwinięciu). Ustawienia i Odśwież są zawsze widoczne."
+    "message": "Te elementy pozostaj? w stopce paska kart (na dole w uk?adzie pionowym, na ko?cu poziomego paska). Po wy??czeniu paska adresu Wstecz, Dalej i Od?wie? s? przenoszone tutaj."
   },
   "collapse_expand_button": {
     "message": "Przycisk zwijania / rozwijania"

@@ -128,6 +128,42 @@
         >
       </fieldset>
 
+      <fieldset id="fsTabPos">
+        <legend data-i18n="tab_bar_position">
+          Tab bar position (horizontal tabs)
+        </legend>
+        <p class="hint" data-i18n="horizontal_bar_position_hint">
+          The tab bar can be placed at the top or bottom in Horizontal mode.
+          Vertical tabs use the Left/Right setting above.
+        </p>
+        <label
+          ><input type="radio" name="tabPos" value="top" />
+          <span data-i18n="top">Top</span></label
+        >
+        <label
+          ><input type="radio" name="tabPos" value="bottom" />
+          <span data-i18n="bottom">Bottom</span></label
+        >
+      </fieldset>
+
+      <fieldset id="fsUrlPos">
+        <legend data-i18n="address_bar_position">
+          Address bar position
+        </legend>
+        <p class="hint" data-i18n="address_bar_position_hint">
+          Place the address bar at the top or bottom in either layout,
+          independently from the tab bar.
+        </p>
+        <label
+          ><input type="radio" name="urlPos" value="top" />
+          <span data-i18n="top">Top</span></label
+        >
+        <label
+          ><input type="radio" name="urlPos" value="bottom" />
+          <span data-i18n="bottom">Bottom</span></label
+        >
+      </fieldset>
+
       <h2 data-i18n="address_bar">Address bar</h2>
       <label
         ><input type="checkbox" name="urlbar" />
@@ -135,9 +171,9 @@
       >
       <p class="hint" data-i18n="address_bar_hint">
         Holds back, forward and reload, a copy-link button, an address field and
-        a list of pages visited in the current tab. With vertical tabs it is a
-        bar across the top; with horizontal tabs it sits below the tab strip. If
-        off, back, forward and reload move to the bottom toolbar.
+        a list of pages visited in the current tab. In either layout, choose
+        its top or bottom placement independently from the tab bar. If off,
+        Back, Forward and Reload stay in the tab bar footer wherever it sits.
       </p>
 
       <h2 data-i18n="tab_bar_behavior">Tab bar behavior</h2>
@@ -186,13 +222,13 @@
       </fieldset>
       <label id="lblAutoH"
         ><input type="checkbox" id="autoH" />
-        <span data-i18n="auto_hide_both"
+        <span id="autoHText" data-i18n="auto_hide_both"
           >Auto-hide the tab strip and address bar</span
         ></label
       >
       <p class="hint" id="hintAutoH" data-i18n="auto_hide_both_hint">
-        With horizontal tabs both sit at the top, so they hide and reappear
-        together when you hover the top edge.
+        Bars on the same edge reveal together; bars on opposite edges have
+        separate hover zones and reveal independently.
       </p>
 
       <fieldset id="fsHover">
@@ -212,8 +248,9 @@
 
       <h2 data-i18n="toolbar_buttons">Toolbar buttons</h2>
       <p class="hint" style="margin-left: 0" data-i18n="toolbar_buttons_hint">
-        These sit at the bottom of the tab bar (bottom to top when compact, left
-        to right when expanded). Settings is always shown, and so is Reload.
+        These controls stay in the tab bar footer (at the bottom for Vertical
+        tabs and at the end of the Horizontal strip). Back, Forward and Reload
+        move here when the address bar is off.
       </p>
       <label
         ><input type="checkbox" name="showToggle" />
@@ -238,6 +275,10 @@
       <h2 data-i18n="tab_appearance">Tab appearance</h2>
       <fieldset>
         <legend data-i18n="tab_display">Tab display</legend>
+        <p class="hint" data-i18n="tab_display_hint">
+          In Horizontal mode this applies to Regular tabs only. Pinned and
+          Essential tabs stay icon-only.
+        </p>
         <label
           ><input type="radio" name="display" value="both" />
           <span data-i18n="favicon_and_name">Favicon + name</span></label

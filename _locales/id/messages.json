@@ -152,6 +152,27 @@
   "right": {
     "message": "Kanan"
   },
+  "tab_bar_position": {
+    "message": "Posisi bilah tab (tab horizontal)"
+  },
+  "address_bar_position": {
+    "message": "Posisi bilah alamat"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "Bilah tab dapat ditempatkan di atas atau bawah dalam mode Horizontal. Untuk tab Vertikal, gunakan pengaturan Kiri/Kanan di atas."
+  },
+  "address_bar_position_hint": {
+    "message": "Bilah alamat dapat ditempatkan di atas atau bawah dalam kedua tata letak, secara terpisah dari bilah tab."
+  },
+  "top": {
+    "message": "Atas"
+  },
+  "bottom": {
+    "message": "Bawah"
+  },
+  "tab_display_hint": {
+    "message": "Dalam mode Horizontal, pengaturan ini hanya berlaku untuk tab Reguler. Tab Disematkan dan Esensial tetap hanya menampilkan ikon."
+  },
   "address_bar": {
     "message": "Bilah alamat"
   },
@@ -159,7 +180,7 @@
     "message": "Tampilkan bilah alamat"
   },
   "address_bar_hint": {
-    "message": "Berisi kembali, maju, muat ulang, salin tautan, alamat, dan halaman yang dikunjungi."
+    "message": "Berisi tombol Kembali, Maju, dan Muat Ulang, tombol salin tautan, kolom alamat, serta daftar halaman yang dikunjungi di tab aktif. Dalam kedua tata letak, pilih posisi atas atau bawah secara terpisah dari bilah tab. Jika dimatikan, Kembali, Maju, dan Muat Ulang tetap di footer bilah tab."
   },
   "tab_bar_behavior": {
     "message": "Perilaku bilah tab"
@@ -198,7 +219,7 @@
     "message": "Sembunyikan bilah tab dan alamat otomatis"
   },
   "auto_hide_both_hint": {
-    "message": "Pada tab horizontal keduanya di atas dan muncul bersama."
+    "message": "Bilah di sisi yang sama muncul bersama; bilah di sisi berlawanan memiliki zona hover terpisah dan muncul secara independen."
   },
   "hover_style": {
     "message": "Gaya arahkan"
@@ -216,7 +237,7 @@
     "message": "Tombol bilah alat"
   },
   "toolbar_buttons_hint": {
-    "message": "Tombol berada di bawah bilah tab. Pengaturan dan Muat ulang selalu ditampilkan."
+    "message": "Kontrol ini tetap berada di footer bilah tab (di bawah untuk mode Vertikal dan di ujung strip Horizontal). Jika bilah alamat dimatikan, Kembali, Maju, dan Muat Ulang berpindah ke sini."
   },
   "collapse_expand_button": {
     "message": "Tombol ciutkan / luaskan"

@@ -152,6 +152,27 @@
   "right": {
     "message": "Derecha"
   },
+  "tab_bar_position": {
+    "message": "Posici?n de la barra de pesta?as (pesta?as horizontales)"
+  },
+  "address_bar_position": {
+    "message": "Posici?n de la barra de direcciones"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "La barra de pesta?as puede ir arriba o abajo en el modo Horizontal. Para las pesta?as Verticales, usa el ajuste Izquierda/Derecha anterior."
+  },
+  "address_bar_position_hint": {
+    "message": "La barra de direcciones puede colocarse arriba o abajo en cualquiera de los dos dise?os, independientemente de la barra de pesta?as."
+  },
+  "top": {
+    "message": "Arriba"
+  },
+  "bottom": {
+    "message": "Abajo"
+  },
+  "tab_display_hint": {
+    "message": "En el modo horizontal, esto solo se aplica a las pesta?as normales. Las pesta?as fijadas y las esenciales siguen mostrando solo el icono."
+  },
   "address_bar": {
     "message": "Barra de dirección"
   },
@@ -159,7 +180,7 @@
     "message": "Mostrar barra de dirección"
   },
   "address_bar_hint": {
-    "message": "Contiene atrás, adelante, recargar, copiar enlace, dirección y páginas visitadas."
+    "message": "Incluye atr?s, adelante y recargar, un bot?n para copiar el enlace, un campo de direcci?n y las p?ginas visitadas en la pesta?a actual. En cualquiera de los dos dise?os, elige si va arriba o abajo, independientemente de la barra de pesta?as. Si se desactiva, atr?s, adelante y recargar permanecen en el pie de la barra de pesta?as."
   },
   "tab_bar_behavior": {
     "message": "Comportamiento de la barra"
@@ -198,7 +219,7 @@
     "message": "Ocultar automáticamente pestañas y dirección"
   },
   "auto_hide_both_hint": {
-    "message": "Con pestañas horizontales ambas están arriba y se ocultan juntas."
+    "message": "Las barras del mismo borde aparecen juntas; las de bordes opuestos tienen zonas de activaci?n independientes y aparecen por separado."
   },
   "hover_style": {
     "message": "Estilo al pasar el cursor"
@@ -216,7 +237,7 @@
     "message": "Botones de herramientas"
   },
   "toolbar_buttons_hint": {
-    "message": "Estos botones están abajo en la barra de pestañas. Ajustes y Recargar siempre se muestran."
+    "message": "Estos controles permanecen en el pie de la barra de pesta?as (abajo en el modo vertical y al final de la franja horizontal). Si se desactiva la barra de direcciones, atr?s, adelante y recargar aparecen aqu?."
   },
   "collapse_expand_button": {
     "message": "Botón contraer / expandir"

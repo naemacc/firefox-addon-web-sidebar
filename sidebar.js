@@ -31,6 +31,8 @@ localizeDocument();
 const DEFAULTS = {
   layout: "horizontal",
   placement: "left",
+  tabPos: "top",
+  urlPos: "top",
   compact: false,
   autohide: "none",
   urlbar: true,
@@ -246,6 +248,8 @@ async function load() {
     "hover",
     "compact",
     "layout",
+    "tabPos",
+    "urlPos",
     "bar",
     "size",
     "autohide",
@@ -259,23 +263,35 @@ async function load() {
   ]);
   const folders = normFolders(s.folders);
   const folderIds = new Set(folders.map((f) => f.id));
-  const tabs = (Array.isArray(s.tabs) ? s.tabs : structuredClone(SEED)).map(
-    (t) => {
-      let kind = KINDS.includes(t.kind) ? t.kind : "regular";
-      // Folders live in the Pinned area, so every tab in one is pinned (older versions
-      // allowed regular tabs in folders; they are pinned here).
-      const inFolder = kind !== "essential" && folderIds.has(t.folder);
-      if (inFolder) kind = "pinned";
-      return {
-        ...t,
-        name: t.name || "",
-        kind,
-        mobile: t.mobile === true,
-        direct: t.direct === true,
-        folder: inFolder ? t.folder : null,
-      };
-    },
-  );
+  const storedTabs = Array.isArray(s.tabs) ? s.tabs : structuredClone(SEED);
+  let clearedMobileFromDirect = false;
+  const tabs = storedTabs.map((t) => {
+    let kind = KINDS.includes(t.kind) ? t.kind : "regular";
+    // Folders live in the Pinned area, so every tab in one is pinned (older versions
+    // allowed regular tabs in folders; they are pinned here).
+    const inFolder = kind !== "essential" && folderIds.has(t.folder);
+    if (inFolder) kind = "pinned";
+    const direct = t.direct === true;
+    if (direct && t.mobile === true) clearedMobileFromDirect = true;
+    return {
+      ...t,
+      name: t.name || "",
+      kind,
+      mobile: !direct && t.mobile === true,
+      direct,
+      folder: inFolder ? t.folder : null,
+    };
+  });
+  if (clearedMobileFromDirect)
+    await browser.storage.local
+      .set({
+        tabs: storedTabs.map((t) =>
+          t.direct === true && t.mobile === true ? { ...t, mobile: false } : t,
+        ),
+      })
+      .catch((err) =>
+        console.error("Could not disable Mobile site in Full page", err),
+      );
   let activeId = s.active;
   if (!tabs.some((t) => t.id === activeId)) {
     // older versions stored the active tab as an index
@@ -288,6 +304,8 @@ async function load() {
     folders,
     activeId,
     placement: pick("placement", ["left", "right"]),
+    tabPos: pick("tabPos", ["top", "bottom"]),
+    urlPos: pick("urlPos", ["top", "bottom"]),
     display: pick("display", ["both", "icon", "name"]),
     // older versions stored hover "none" and a three-way "bar" setting; honour them until migrated
     hover: s.hover === "push" ? "push" : "overlay",
@@ -325,11 +343,20 @@ browser.storage.onChanged.addListener((changes, area) => {
 
 /* ---------- layout: compact + hover ---------- */
 
-// Which bars are currently set to auto-hide. With horizontal tabs the tab strip and the address
-// bar both sit at the top, so any auto-hide setting hides them together.
+function barsLinked() {
+  return (
+    model.layout === "horizontal" &&
+    model.urlbar &&
+    model.tabPos === model.urlPos
+  );
+}
+
+// Which bars are currently set to auto-hide. A saved address-bar-only setting has no effect
+// while the address bar is off.
 function hides() {
   const horiz = model.layout === "horizontal";
-  const ah = model.autohide;
+  const ah =
+    !model.urlbar && model.autohide === "urlbar" ? "none" : model.autohide;
   return {
     tabs: horiz ? ah !== "none" : ah === "tabs" || ah === "both",
     url:
@@ -347,13 +374,15 @@ function applyLayout() {
   const expandedW = S.tile + S.btn * 4 + 20;
   const compactW = S.tile + 12;
   const full = horiz ? S.tabH + 8 : expandedW;
-  const compact = !horiz && model.compact; // a horizontal strip has no compact form
+  const iconRail = !horiz && model.display === "icon";
+  const compact = !horiz && (model.compact || iconRail);
   const push = model.hover === "push";
   const hide = hides();
+  const linked = barsLinked();
 
   // Tab bar. compact: icon strip that opens to full tabs while hovered (if "expand").
   // auto-hide: hidden until its edge is hovered, then shown in its current form.
-  const open = compact && model.expand && hoverState.rail;
+  const open = compact && !iconRail && model.expand && hoverState.rail;
   const restSize = compact ? (open ? expandedW : compactW) : full;
   const slotRest = compact ? (open && push ? expandedW : compactW) : full;
   const railHidden = hide.tabs && !hoverState.rail;
@@ -374,16 +403,39 @@ function applyLayout() {
     urlSlotSize = hide.url
       ? hoverState.url && push
         ? urlH
-        : horiz
+        : horiz && linked
           ? 0
           : EDGE
       : urlH;
-  // below a floating tab strip the bar must start under the strip, not under the thin hover edge
-  const urlTop = horiz ? railSize - slotSize : 0;
+  // When bars share an edge, keep the address bar just inside a floating tab bar.
+  const urlOffset =
+    linked && hide.tabs && hoverState.rail && !push
+      ? Math.max(0, railSize - slotSize)
+      : 0;
+  const bottomOverlay =
+    (horiz &&
+    model.tabPos === "bottom" &&
+    hide.tabs &&
+    hoverState.rail &&
+    !push
+      ? Math.max(0, railSize - slotSize)
+      : 0) +
+    (model.urlbar &&
+    model.urlPos === "bottom" &&
+    hide.url &&
+    hoverState.url &&
+    !push
+      ? Math.max(0, urlH - urlSlotSize)
+      : 0);
 
   shell.dataset.layout = model.layout;
+  shell.dataset.urlpos = model.urlPos;
+  shell.dataset.hover = model.hover;
   app.dataset.layout = model.layout;
   app.dataset.placement = model.placement;
+  app.dataset.tabpos = model.tabPos;
+  app.dataset.urlpos = model.urlPos;
+  app.dataset.urlbar = String(model.urlbar);
   shell.dataset.placement = model.placement;
   app.dataset.display = model.display;
   app.dataset.essbox = model.essBox;
@@ -397,16 +449,47 @@ function applyLayout() {
     "--rail-size": railSize + "px",
     "--url-slot": urlSlotSize + "px",
     "--url-size": urlSize + "px",
-    "--url-top": urlTop + "px",
+    "--url-offset": urlOffset + "px",
+    "--bottom-overlay": bottomOverlay + "px",
   };
   for (const [k, v] of Object.entries(vars)) shell.style.setProperty(k, v);
 
-  // vertical: the address bar is a bar across the top; horizontal: it sits below the tab strip
+  // Vertical keeps the address bar outside the tab/page row; horizontal puts all three
+  // participants in one column. Each layout orders the bars at their selected edges.
   urlslot.hidden = !model.urlbar;
   if (horiz && urlslot.parentElement !== app)
     app.insertBefore(urlslot, $("main"));
-  else if (!horiz && urlslot.parentElement !== shell)
-    shell.insertBefore(urlslot, app);
+  else if (!horiz) {
+    if (model.urlPos === "bottom") {
+      if (urlslot.parentElement !== shell || urlslot.nextElementSibling)
+        shell.append(urlslot);
+    } else if (
+      urlslot.parentElement !== shell ||
+      urlslot.nextElementSibling !== app
+    ) {
+      shell.insertBefore(urlslot, app);
+    }
+  }
+  const main = $("main");
+  if (horiz) {
+    const top = [];
+    const bottom = [];
+    if (linked) {
+      if (model.tabPos === "top") top.push(slot, urlslot);
+      else bottom.push(urlslot, slot);
+    } else {
+      (model.tabPos === "top" ? top : bottom).push(slot);
+      if (model.urlbar)
+        (model.urlPos === "top" ? top : bottom).push(urlslot);
+    }
+    top.forEach((el, i) => (el.style.order = i));
+    main.style.order = top.length;
+    bottom.forEach((el, i) => (el.style.order = top.length + 1 + i));
+  } else {
+    slot.style.order = "";
+    urlslot.style.order = "";
+    main.style.order = "";
+  }
 
   // back / forward / reload live in the address bar when it is shown, otherwise in the footer
   const host = model.urlbar ? $("navgrp") : $("foot");
@@ -414,8 +497,9 @@ function applyLayout() {
   if (nav[0].parentElement !== host) for (const b of nav) host.append(b);
 
   $("hot").hidden = !hide.tabs;
-  $("hotUrl").hidden = !(hide.url && !horiz);
+  $("hotUrl").hidden = !(hide.url && (!horiz || !linked));
   $("toggle").hidden = !model.showToggle;
+  $("toggle").disabled = iconRail;
   rail.classList.toggle("collapsed", compact && !open);
   rail.classList.toggle("hiddenbar", railHidden);
   slot.classList.toggle("floating", floating);
@@ -425,8 +509,9 @@ function applyLayout() {
     model.urlbar && hide.url && hoverState.url && !push,
   );
 
+  const autoHidden = hide.tabs || hide.url;
   $("toggle").title = horiz
-    ? model.autohide !== "none"
+    ? autoHidden
       ? i18n("always_show_tab_bar")
       : i18n("auto_hide_tab_bar")
     : model.compact
@@ -434,10 +519,10 @@ function applyLayout() {
       : i18n("collapse_compact_strip");
 }
 
-// Hover is tracked per bar: the tab bar ("rail") and the address bar ("url").
-// With horizontal tabs both sit at the top, so they reveal and hide together.
+// Hover is tracked per bar. Horizontal bars on the same edge reveal together;
+// bars on opposite edges have independent hover zones.
 function setHover(target, on, delay) {
-  const linked = model.layout === "horizontal";
+  const linked = barsLinked();
   const targets = linked ? ["rail", "url"] : [target];
   // keep the address bar open while typing in it or while its history list is open
   if (
@@ -473,7 +558,14 @@ for (const [el, target] of [
 $("toggle").onclick = () =>
   browser.storage.local.set(
     model.layout === "horizontal"
-      ? { autohide: model.autohide === "none" ? "both" : "none" }
+      ? {
+          autohide:
+            hides().tabs || hides().url
+              ? "none"
+              : model.urlbar
+                ? "both"
+                : "tabs",
+        }
       : { compact: !model.compact },
   );
 $("settings").onclick = () => browser.runtime.openOptionsPage();
@@ -496,10 +588,9 @@ function startFrame(f, url, mobile) {
     });
 }
 
-// "Full page" tabs are not framed: the sidebar itself navigates to the site (see goDirect), so
-// frame-only problems (storage partitioning, framing checks) do not apply. Nothing of this
-// wrapper is left while that page is open; reopening the sidebar brings it back.
+// Full-page mode does not support Mobile site mode, so clear any old marker before navigating.
 function goDirect(url) {
+  window.name = "";
   location.replace(url);
 }
 
@@ -526,7 +617,13 @@ function show(tab) {
     f.addEventListener("load", () => {
       const i = navInfo.get(tab.id);
       const now = performance.now();
-      if (i) i.live = false; // until the page's helper script answers the handshake
+      if (i) {
+        i.live = false;
+        i.native = false;
+        i.index = -1;
+        i.length = 0;
+        i.base = -1;
+      }
       if (i && now < i.settleUntil)
         i.settleUntil = Math.max(i.settleUntil, now + 800); // redirect chains
       try {
@@ -534,6 +631,7 @@ function show(tab) {
       } catch (err) {
         console.debug("Could not send frame handshake", tab.id, err);
       }
+      if (tab.id === model.activeId) updateNav();
     });
     frames.appendChild(f);
     made.set(tab.id, f);
@@ -553,6 +651,7 @@ function show(tab) {
 // can go "back" to, so entries created inside this window become the baseline for Back.
 const SETTLE_MS = 1800;
 const newInfo = () => ({
+  live: false,
   native: false,
   index: -1, // Navigation API: current entry index
   length: 0, // Navigation API: number of entries
@@ -572,31 +671,69 @@ function infoFor(id) {
   return i;
 }
 
-// Fallback when the Navigation API is missing: keep our own list of visited URLs.
-function track(info, url) {
+function sameOrigin(a, b) {
+  try {
+    return new URL(a).origin === new URL(b).origin;
+  } catch {
+    return false;
+  }
+}
+
+// Keep URL history alongside the Navigation API so cross-origin transitions remain navigable.
+function track(info, url, prevUrl, prevIndex) {
   if (performance.now() < info.settleUntil) {
     info.stack = [url];
     info.idx = 0;
     info.expect = null;
     return;
   }
-  if (info.expect !== null && url === info.expect) {
+  if (info.expect !== null) {
+    if (url === prevUrl && url !== info.expect) return;
+    info.stack[info.idx] = url;
     info.expect = null;
     return;
   }
   if (info.stack[info.idx] === url) return;
-  info.expect = null;
+  const same = sameOrigin(url, prevUrl);
+  if (same && info.index >= 0 && info.index === prevIndex) {
+    info.stack[info.idx] = url;
+    return;
+  }
+  if (
+    same &&
+    info.index < prevIndex &&
+    info.stack[info.idx - 1] === url
+  ) {
+    info.idx--;
+    return;
+  }
+  if (
+    same &&
+    info.index > prevIndex &&
+    info.stack[info.idx + 1] === url
+  ) {
+    info.idx++;
+    return;
+  }
+  if (!same && info.stack[info.idx - 1] === url) {
+    info.idx--;
+    return;
+  }
+  if (!same && info.stack[info.idx + 1] === url) {
+    info.idx++;
+    return;
+  }
   info.stack.splice(info.idx + 1);
   info.stack.push(url);
   info.idx = info.stack.length - 1;
 }
 
-const canBack = (i) => !!i && (i.native ? i.index > i.base : i.idx > 0);
+const canBack = (i) =>
+  !!i && ((i.native && i.index > i.base) || i.idx > 0);
 const canForward = (i) =>
   !!i &&
-  (i.native
-    ? i.index >= 0 && i.index < i.length - 1
-    : i.idx >= 0 && i.idx < i.stack.length - 1);
+  ((i.native && i.index >= 0 && i.index < i.length - 1) ||
+    (i.idx >= 0 && i.idx < i.stack.length - 1));
 
 function updateNav() {
   const info = navInfo.get(model.activeId);
@@ -612,11 +749,24 @@ function updateNav() {
 
 window.addEventListener("message", (e) => {
   const m = e.data;
-  if (!m || m.ssb !== "nav" || typeof m.id !== "string") return;
+  if (
+    !m ||
+    (m.ssb !== "nav" && m.ssb !== "bye") ||
+    typeof m.id !== "string"
+  )
+    return;
   const f = made.get(m.id);
   if (!f || e.source !== f.contentWindow) return; // must come from that tab's own frame
   const info = infoFor(m.id);
-  info.url = String(m.url || "");
+  if (m.ssb === "bye") {
+    if (String(m.url || "") === info.url) info.live = false;
+    return;
+  }
+  const url = String(m.url || "");
+  if (info.expect !== null && url === info.url && url !== info.expect) return;
+  const prevUrl = info.url;
+  const prevIndex = info.index;
+  info.url = url;
   info.live = true;
   info.native = m.native === true;
   recordHistory(m.id, info.url, String(m.title || ""), info);
@@ -625,21 +775,33 @@ window.addEventListener("message", (e) => {
     info.length = Number.isInteger(m.length) ? m.length : 0;
     if (performance.now() < info.settleUntil || info.base < 0)
       info.base = info.index;
-  } else if (info.url) {
-    track(info, info.url);
   }
+  if (info.url) track(info, info.url, prevUrl, prevIndex);
   if (m.id === model.activeId) {
     updateNav();
     updateAddr();
   }
 });
 
+// A page can finish loading before its registered content script is ready to answer.
+setInterval(() => {
+  const id = model.activeId;
+  const f = made.get(id);
+  if (f && !navInfo.get(id)?.live)
+    f.contentWindow?.postMessage({ ssb: "hello", id }, "*");
+}, 1000);
+
 function step(dir) {
   const id = model.activeId;
   const f = made.get(id);
   const info = navInfo.get(id);
   if (!f || !info) return;
-  if (info.native) {
+  const canNative =
+    info.native &&
+    (dir === "back"
+      ? info.index > info.base
+      : info.index >= 0 && info.index < info.length - 1);
+  if (canNative) {
     f.contentWindow.postMessage({ ssb: dir }, "*");
     return;
   }
@@ -647,6 +809,10 @@ function step(dir) {
   if (to < 0 || to >= info.stack.length) return;
   info.idx = to;
   info.expect = info.stack[to];
+  info.native = false;
+  info.index = -1;
+  info.length = 0;
+  info.base = -1;
   goFrame(f, info.expect, true);
   updateNav();
 }
@@ -954,11 +1120,14 @@ function makeFolder(f, kids) {
 
   const text = document.createElement("span");
   text.className = "label";
-  text.textContent = label;
+  text.textContent = f.name.trim();
   const chev = document.createElement("span");
   chev.className = "chev";
   chev.append(svgEl("0 0 16 16", [["M6 4l4 4-4 4"]]));
-  head.append(folderIcon(f.icon, f.name, !f.collapsed), text, chev);
+  head.setAttribute("aria-label", label);
+  head.append(folderIcon(f.icon, f.name, !f.collapsed));
+  if (f.name.trim()) head.append(text);
+  head.append(chev);
   wrap.append(head);
 
   // A collapsed folder still shows the tab you are on, like Firefox and Zen do.
@@ -1299,12 +1468,16 @@ async function closeTab(id) {
 }
 
 async function setMobile(id, mobile) {
-  const tabs = model.tabs.map((t) => (t.id === id ? { ...t, mobile } : t));
+  const tabs = model.tabs.map((t) =>
+    t.id === id ? { ...t, mobile: t.direct ? false : mobile } : t,
+  );
   await browser.storage.local.set({ tabs });
 }
 
 async function setDirect(id, direct) {
-  const tabs = model.tabs.map((t) => (t.id === id ? { ...t, direct } : t));
+  const tabs = model.tabs.map((t) =>
+    t.id === id ? { ...t, direct, mobile: direct ? false : t.mobile } : t,
+  );
   await browser.storage.local.set({ tabs });
   const t = tabs.find((x) => x.id === id);
   if (direct && id === model.activeId && t) goDirect(t.url);
@@ -1540,10 +1713,19 @@ function openHistory() {
   const f = $("field").getBoundingClientRect();
   const hb = $("hist").getBoundingClientRect();
   const w = Math.min(Math.max(f.width, 240), innerWidth - 12);
+  const openUp = model.urlbar && model.urlPos === "bottom";
+  const available = openUp
+    ? hb.top - 12
+    : innerHeight - hb.bottom - 12;
   hmenu.style.width = w + "px";
+  hmenu.style.maxHeight =
+    Math.max(0, Math.min(360, innerHeight * 0.6, available)) + "px";
   hmenu.style.left =
     Math.max(6, Math.min(hb.right - w, innerWidth - w - 6)) + "px"; // under the button
-  hmenu.style.top = hb.bottom + 4 + "px";
+  hmenu.style.top = openUp ? "auto" : hb.bottom + 4 + "px";
+  hmenu.style.bottom = openUp
+    ? innerHeight - hb.top + 4 + "px"
+    : "auto";
 }
 
 function closeHistory() {
@@ -1578,10 +1760,14 @@ function showMenu(e, items) {
   );
   menu.hidden = false;
   const r = menu.getBoundingClientRect();
+  const openUp =
+    model.layout === "horizontal" && model.tabPos === "bottom";
+  const y = openUp ? e.clientY - r.height : e.clientY;
   menu.style.left =
     Math.max(4, Math.min(e.clientX, innerWidth - r.width - 4)) + "px";
   menu.style.top =
-    Math.max(4, Math.min(e.clientY, innerHeight - r.height - 4)) + "px";
+    Math.max(4, Math.min(y, innerHeight - r.height - 4)) + "px";
+  menu.style.bottom = "auto";
 }
 
 function openMenu(e, id) {
@@ -1598,6 +1784,7 @@ function openMenu(e, id) {
     [
       t.mobile ? i18n("use_desktop_site") : i18n("use_mobile_site"),
       () => setMobile(id, !t.mobile),
+      t.direct,
     ],
     [
       t.direct ? i18n("show_in_frame") : i18n("open_full_page"),
@@ -1696,12 +1883,20 @@ function openPanel(id, folderId) {
   form.elements.kind.value = t ? t.kind : pendingFolder ? "pinned" : "regular";
   mobileIn.checked = t ? t.mobile === true : false;
   directIn.checked = t ? t.direct === true : false;
+  syncTabModeInputs();
   $("save").textContent = t ? i18n("save") : i18n("add");
   form.hidden = false;
   const first = t ? nameIn : urlIn;
   first.focus();
   first.select();
 }
+
+function syncTabModeInputs() {
+  mobileIn.disabled = directIn.checked;
+  if (directIn.checked) mobileIn.checked = false;
+}
+
+directIn.addEventListener("change", syncTabModeInputs);
 
 function closePanel() {
   form.hidden = true;
@@ -1733,7 +1928,7 @@ form.onsubmit = async (e) => {
     name: nameIn.value.trim(),
     url: u.href,
     kind: form.elements.kind.value,
-    mobile: mobileIn.checked,
+    mobile: directIn.checked ? false : mobileIn.checked,
     direct: directIn.checked,
   };
   const tabs = model.tabs.slice();

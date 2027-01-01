@@ -152,6 +152,27 @@
   "right": {
     "message": "Phải"
   },
+  "tab_bar_position": {
+    "message": "V? tr? thanh tab (tab ngang)"
+  },
+  "address_bar_position": {
+    "message": "V? tr? thanh ??a ch?"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "Thanh tab c? th? ??t ? tr?n ho?c d??i trong ch? ?? Ngang. V?i tab D?c, h?y d?ng c?i ??t Tr?i/Ph?i ? tr?n."
+  },
+  "address_bar_position_hint": {
+    "message": "Thanh ??a ch? c? th? ??t ? tr?n ho?c d??i trong c? hai b? c?c, ??c l?p v?i thanh tab."
+  },
+  "top": {
+    "message": "Tr?n"
+  },
+  "bottom": {
+    "message": "D??i"
+  },
+  "tab_display_hint": {
+    "message": "Trong ch? ?? Ngang, c?i ??t n?y ch? ?p d?ng cho tab Th??ng. Tab ?? ghim v? Thi?t y?u ch? hi?n th? bi?u t??ng."
+  },
   "address_bar": {
     "message": "Thanh địa chỉ"
   },
@@ -159,7 +180,7 @@
     "message": "Hiện thanh địa chỉ"
   },
   "address_bar_hint": {
-    "message": "Bao gồm lùi, tiến, tải lại, sao chép liên kết, địa chỉ và trang đã truy cập trong thẻ hiện tại."
+    "message": "Bao g?m n?t Quay l?i, Ti?n, T?i l?i, n?t sao ch?p li?n k?t, ? ??a ch? v? danh s?ch trang ?? truy c?p trong tab hi?n t?i. ? c? hai b? c?c, ch?n v? tr? tr?n ho?c d??i ??c l?p v?i thanh tab. Khi t?t, c?c n?t Quay l?i, Ti?n v? T?i l?i v?n n?m ? ch?n thanh tab."
   },
   "tab_bar_behavior": {
     "message": "Hành vi thanh thẻ"
@@ -198,7 +219,7 @@
     "message": "Tự động ẩn thanh thẻ và thanh địa chỉ"
   },
   "auto_hide_both_hint": {
-    "message": "Với thẻ ngang, cả hai đều ở trên nên cùng ẩn và hiện lại."
+    "message": "C?c thanh ? c?ng m?t c?nh hi?n c?ng l?c; c?c thanh ? hai c?nh ??i di?n c? v?ng di chu?t ri?ng v? hi?n ??c l?p."
   },
   "hover_style": {
     "message": "Kiểu khi rê chuột"
@@ -216,7 +237,7 @@
     "message": "Nút thanh công cụ"
   },
   "toolbar_buttons_hint": {
-    "message": "Các nút nằm ở dưới thanh thẻ. Cài đặt và Tải lại luôn hiển thị."
+    "message": "C?c ?i?u khi?n n?y v?n n?m ? ch?n thanh tab (ph?a d??i trong ch? ?? D?c v? ? cu?i d?i Ngang). Khi t?t thanh ??a ch?, c?c n?t Quay l?i, Ti?n v? T?i l?i chuy?n ??n ??y."
   },
   "collapse_expand_button": {
     "message": "Nút thu gọn / mở rộng"

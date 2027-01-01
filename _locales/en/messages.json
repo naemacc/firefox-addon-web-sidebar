@@ -66,10 +66,20 @@
   },
   "left": { "message": "Left" },
   "right": { "message": "Right" },
+  "tab_bar_position": { "message": "Tab bar position (Horizontal tabs)" },
+  "address_bar_position": { "message": "Address bar position" },
+  "horizontal_bar_position_hint": {
+    "message": "The tab bar can be placed at the top or bottom in Horizontal mode. Vertical tabs use the Left/Right setting above."
+  },
+  "address_bar_position_hint": {
+    "message": "Place the address bar at the top or bottom in either layout, independently from the tab bar."
+  },
+  "top": { "message": "Top" },
+  "bottom": { "message": "Bottom" },
   "address_bar": { "message": "Address bar" },
   "show_address_bar": { "message": "Show address bar" },
   "address_bar_hint": {
-    "message": "Holds back, forward and reload, a copy-link button, an address field and a list of pages visited in the current tab. With vertical tabs it is a bar across the top; with horizontal tabs it sits below the tab strip. If off, back, forward and reload move to the bottom toolbar."
+    "message": "Holds back, forward and reload, a copy-link button, an address field and a list of pages visited in the current tab. In either layout, choose its top or bottom placement independently from the tab bar. If off, Back, Forward and Reload stay in the tab bar footer wherever the tab bar is placed."
   },
   "tab_bar_behavior": { "message": "Tab bar behavior" },
   "compact_mode": { "message": "Compact mode" },
@@ -90,7 +100,7 @@
   "address_bar_and_tab_bar": { "message": "Address bar and tab bar" },
   "auto_hide_both": { "message": "Auto-hide the tab strip and address bar" },
   "auto_hide_both_hint": {
-    "message": "With horizontal tabs both sit at the top, so they hide and reappear together when you hover the top edge."
+    "message": "Bars on the same edge reveal together; bars on opposite edges have separate hover zones and reveal independently."
   },
   "hover_style": { "message": "Hover style" },
   "hover_style_hint": {
@@ -100,7 +110,7 @@
   "push_page_aside": { "message": "Push the page aside" },
   "toolbar_buttons": { "message": "Toolbar buttons" },
   "toolbar_buttons_hint": {
-    "message": "These sit at the bottom of the tab bar (bottom to top when compact, left to right when expanded). Settings is always shown, and so is Reload."
+    "message": "These controls stay in the tab bar footer (at the bottom for Vertical tabs and at the end of the Horizontal strip). Back, Forward and Reload move here when the address bar is off."
   },
   "collapse_expand_button": { "message": "Collapse / expand button" },
   "back_button": { "message": "Back button" },
@@ -110,6 +120,9 @@
   },
   "tab_appearance": { "message": "Tab appearance" },
   "tab_display": { "message": "Tab display" },
+  "tab_display_hint": {
+    "message": "In Horizontal mode this applies to Regular tabs only. Pinned and Essential tabs stay icon-only."
+  },
   "favicon_and_name": { "message": "Favicon + name" },
   "favicon_only": { "message": "Favicon only" },
   "name_only": { "message": "Name only" },

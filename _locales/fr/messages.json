@@ -152,6 +152,27 @@
   "right": {
     "message": "Droite"
   },
+  "tab_bar_position": {
+    "message": "Position de la barre d?onglets (onglets horizontaux)"
+  },
+  "address_bar_position": {
+    "message": "Position de la barre d?adresse"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "La barre d?onglets peut ?tre plac?e en haut ou en bas en mode horizontal. Pour les onglets verticaux, utilisez le r?glage Gauche/Droite ci-dessus."
+  },
+  "address_bar_position_hint": {
+    "message": "La barre d?adresse peut ?tre plac?e en haut ou en bas dans les deux dispositions, ind?pendamment de la barre d?onglets."
+  },
+  "top": {
+    "message": "Haut"
+  },
+  "bottom": {
+    "message": "Bas"
+  },
+  "tab_display_hint": {
+    "message": "En mode horizontal, ce r?glage concerne uniquement les onglets normaux. Les onglets ?pingl?s et essentiels restent affich?s avec leur ic?ne seule."
+  },
   "address_bar": {
     "message": "Barre d’adresse"
   },
@@ -159,7 +180,7 @@
     "message": "Afficher la barre d’adresse"
   },
   "address_bar_hint": {
-    "message": "Contient retour, avance, rechargement, copie du lien, adresse et pages visitées dans l’onglet."
+    "message": "Contient les boutons Pr?c?dent, Suivant et Actualiser, un bouton de copie du lien, un champ d?adresse et les pages visit?es dans l?onglet actif. Dans les deux dispositions, choisissez s?par?ment sa position en haut ou en bas. Si elle est d?sactiv?e, Pr?c?dent, Suivant et Actualiser restent dans le pied de la barre d?onglets."
   },
   "tab_bar_behavior": {
     "message": "Comportement de la barre"
@@ -198,7 +219,7 @@
     "message": "Masquer automatiquement les onglets et l’adresse"
   },
   "auto_hide_both_hint": {
-    "message": "Avec les onglets horizontaux, les deux barres se masquent ensemble au survol du haut."
+    "message": "Les barres du m?me c?t? apparaissent ensemble ; celles de c?t?s oppos?s ont des zones de survol distinctes et apparaissent s?par?ment."
   },
   "hover_style": {
     "message": "Style au survol"
@@ -216,7 +237,7 @@
     "message": "Boutons de la barre"
   },
   "toolbar_buttons_hint": {
-    "message": "Ces boutons sont en bas de la barre d’onglets. Paramètres et Recharger sont toujours affichés."
+    "message": "Ces commandes restent dans le pied de la barre d?onglets (en bas en mode vertical, ? l?extr?mit? de la barre horizontale). Si la barre d?adresse est d?sactiv?e, Pr?c?dent, Suivant et Actualiser apparaissent ici."
   },
   "collapse_expand_button": {
     "message": "Bouton réduire / étendre"

@@ -152,6 +152,27 @@
   "right": {
     "message": "Destra"
   },
+  "tab_bar_position": {
+    "message": "Posizione della barra delle schede (schede orizzontali)"
+  },
+  "address_bar_position": {
+    "message": "Posizione della barra degli indirizzi"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "La barra delle schede pu? essere posizionata in alto o in basso in modalit? Orizzontale. Per le schede Verticali, usa l?impostazione Sinistra/Destra qui sopra."
+  },
+  "address_bar_position_hint": {
+    "message": "La barra degli indirizzi pu? essere posizionata in alto o in basso in entrambi i layout, indipendentemente dalla barra delle schede."
+  },
+  "top": {
+    "message": "In alto"
+  },
+  "bottom": {
+    "message": "In basso"
+  },
+  "tab_display_hint": {
+    "message": "In modalit? Orizzontale, questa opzione si applica solo alle schede normali. Le schede fissate e quelle essenziali restano solo icone."
+  },
   "address_bar": {
     "message": "Barra degli indirizzi"
   },
@@ -159,7 +180,7 @@
     "message": "Mostra barra degli indirizzi"
   },
   "address_bar_hint": {
-    "message": "Include indietro, avanti, ricarica, copia link, indirizzo e pagine visitate nella scheda."
+    "message": "Contiene i pulsanti Indietro, Avanti e Ricarica, il pulsante per copiare il link, il campo dell?indirizzo e le pagine visitate nella scheda attiva. In entrambi i layout, scegli la posizione in alto o in basso indipendentemente dalla barra delle schede. Se disattivata, Indietro, Avanti e Ricarica restano nel pi? di pagina della barra delle schede."
   },
   "tab_bar_behavior": {
     "message": "Comportamento barra schede"
@@ -198,7 +219,7 @@
     "message": "Nascondi automaticamente schede e indirizzo"
   },
   "auto_hide_both_hint": {
-    "message": "Con schede orizzontali entrambe stanno in alto e si nascondono insieme."
+    "message": "Le barre sullo stesso lato vengono mostrate insieme; quelle sui lati opposti hanno zone hover separate e vengono mostrate indipendentemente."
   },
   "hover_style": {
     "message": "Stile al passaggio"
@@ -216,7 +237,7 @@
     "message": "Pulsanti della barra"
   },
   "toolbar_buttons_hint": {
-    "message": "Questi pulsanti sono in fondo alla barra delle schede. Impostazioni e Ricarica sono sempre visibili."
+    "message": "Questi controlli restano nel pi? di pagina della barra delle schede (in basso in modalit? Verticale, alla fine della striscia Orizzontale). Se la barra degli indirizzi ? disattivata, Indietro, Avanti e Ricarica vengono spostati qui."
   },
   "collapse_expand_button": {
     "message": "Pulsante comprimi / espandi"

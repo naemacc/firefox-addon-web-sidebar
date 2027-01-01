@@ -152,6 +152,27 @@
   "right": {
     "message": "Rechts"
   },
+  "tab_bar_position": {
+    "message": "Positie van de tabbladbalk (horizontale tabbladen)"
+  },
+  "address_bar_position": {
+    "message": "Positie van de adresbalk"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "De tabbladbalk kan in de horizontale modus boven of onder staan. Gebruik bij verticale tabbladen de instelling Links/Rechts hierboven."
+  },
+  "address_bar_position_hint": {
+    "message": "De adresbalk kan in beide indelingen onafhankelijk van de tabbladbalk boven of onder worden geplaatst."
+  },
+  "top": {
+    "message": "Boven"
+  },
+  "bottom": {
+    "message": "Onder"
+  },
+  "tab_display_hint": {
+    "message": "In de horizontale modus geldt dit alleen voor gewone tabbladen. Vastgemaakte en essenti?le tabbladen tonen alleen hun pictogram."
+  },
   "address_bar": {
     "message": "Adresbalk"
   },
@@ -159,7 +180,7 @@
     "message": "Adresbalk tonen"
   },
   "address_bar_hint": {
-    "message": "Bevat terug, vooruit, vernieuwen, koppeling kopiëren, adres en bezochte pagina’s."
+    "message": "Bevat Vorige, Volgende en Opnieuw laden, een knop om de link te kopi?ren, het adresveld en de bezochte pagina?s in het huidige tabblad. Kies in beide indelingen onafhankelijk van de tabbladbalk voor boven of onder. Als de balk uitstaat, blijven Vorige, Volgende en Opnieuw laden in de voettekst van de tabbladbalk."
   },
   "tab_bar_behavior": {
     "message": "Gedrag tabbladbalk"
@@ -198,7 +219,7 @@
     "message": "Tabblad- en adresbalk automatisch verbergen"
   },
   "auto_hide_both_hint": {
-    "message": "Bij horizontale tabbladen staan beide bovenaan en verbergen samen."
+    "message": "Balken aan dezelfde kant verschijnen samen; balken aan tegenoverliggende kanten hebben aparte hoverzones en verschijnen onafhankelijk."
   },
   "hover_style": {
     "message": "Stijl bij aanwijzen"
@@ -216,7 +237,7 @@
     "message": "Werkbalkknoppen"
   },
   "toolbar_buttons_hint": {
-    "message": "Deze knoppen staan onderaan de tabbladbalk. Instellingen en Vernieuwen zijn altijd zichtbaar."
+    "message": "Deze bedieningselementen blijven in de voettekst van de tabbladbalk (onderaan bij verticale tabbladen, aan het uiteinde van de horizontale strook). Als de adresbalk uitstaat, komen Vorige, Volgende en Opnieuw laden hier."
   },
   "collapse_expand_button": {
     "message": "Knop inklappen / uitvouwen"

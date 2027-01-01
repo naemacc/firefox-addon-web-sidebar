@@ -1,7 +1,6 @@
 <!--
   TODO:
-  - Replace the placeholder screenshots in preview-pictures/ (file names below).
-  - Replace YOUR-USER/YOUR-REPO and the AMO link with this fork's real addresses.
+  - Replace the placeholder screenshots in docs/ (file names below, still too Lazy for this)
 -->
 
 <div align="center">
@@ -21,7 +20,7 @@
 </div>
 
 <p align="center">
-  <img src="preview-pictures/PLACEHOLDER-main.png" alt="Web Sidebar showing a website in Firefox (placeholder)" width="720">
+  <img src="docs/PLACEHOLDER-main.png" alt="Web Sidebar showing a website in Firefox (placeholder)" width="720">
 </p>
 
 ---
@@ -48,24 +47,25 @@ This project is a fork of my earlier Self-Hosted Sidebar. It keeps the tab bar a
 
 | Horizontal tabs                                                 | Vertical tabs                                               | Vertical, expanded on hover                                     |
 | --------------------------------------------------------------- | ----------------------------------------------------------- | --------------------------------------------------------------- |
-| ![Horizontal tabs](preview-pictures/PLACEHOLDER-horizontal.png) | ![Vertical tabs](preview-pictures/PLACEHOLDER-vertical.png) | ![Expanded on hover](preview-pictures/PLACEHOLDER-expanded.png) |
+| ![Horizontal tabs](docs/PLACEHOLDER-horizontal.png) | ![Vertical tabs](docs/PLACEHOLDER-vertical.png) | ![Expanded on hover](docs/PLACEHOLDER-expanded.png) |
 
 | Add or edit a tab, with the Mobile site switch                        |
 | --------------------------------------------------------------------- |
-| ![Mobile site switch](preview-pictures/PLACEHOLDER-mobile-toggle.png) |
+| ![Mobile site switch](docs/PLACEHOLDER-mobile-toggle.png) |
 
 ## Features
 
 **Tabs**
 
 - **Horizontal or vertical.** The classic horizontal strip is the default, and vertical tabs in the style of Firefox and Zen are one setting away.
+- **Independent bar placement.** Put the address bar at the top or bottom in either layout. In Horizontal mode, place the tab bar independently at either edge too, including same-edge and split-edge combinations.
 - **Essentials, Pinned and regular tabs.** Essentials are icon tiles outlined in the color of their favicon. Pinned and Essential tabs have no close button, so they cannot be closed by accident.
 - **Mobile site, per tab.** A switch in the add and edit form (and "Use mobile site" in the right-click menu) makes a tab identify as Firefox on Android. Sites then serve their phone layout, which suits a narrow sidebar. The first tab, DuckDuckGo, starts with it on.
 - **Full page, per tab.** For a site that still misbehaves inside a frame, a switch in the add and edit form (and "Open as full page" in the right-click menu) loads that site as the whole sidebar instead of inside a frame. The tab bar and address bar are not shown while it is open. A small edge tab on the left of the sidebar brings them back, and so does closing and reopening the sidebar. Full page tabs are not kept loaded, and the Mobile site switch does not apply to them.
 - **Named tabs.** Give each site a name, or leave it blank to show the host or port.
 - **Tabs stay loaded.** Switching keeps each page's state, scroll position and connections.
 - **Unloaded tabs are greyed out.** Only tabs you have opened hold a page; the rest are dimmed until you click them. Right-click a loaded tab and choose **Unload tab** to free its page. Unloading the tab you are on moves you to the next loaded tab.
-- **Folders.** Collapsible folders live in the Pinned area, like in Zen, and any tab you put into one is pinned automatically (Essentials cannot go in folders). A folder's icon holds up to two letters (taken from its name unless you type your own) or a preset icon. Drag tabs in and out, drag folders to reorder them, and right-click a folder to edit it, add a tab, unload its tabs, ungroup it or delete it. Tabs you take out of a folder stay pinned. A collapsed folder still shows the tab you are on.
+- **Folders.** Collapsible folders live in the Pinned area, like in Zen, and any tab you put into one is pinned automatically (Essentials cannot go in folders). A folder can have a name and an icon; an empty name leaves only the icon visible while **Folder** remains in its tooltip, accessible label and **Move to** menus. The icon holds up to two letters (taken from its name unless you type your own) or a preset icon. Drag tabs in and out, drag folders to reorder them, and right-click a folder to edit it, add a tab, unload its tabs, ungroup it or delete it. Tabs you take out of a folder stay pinned. A collapsed folder still shows the tab you are on.
 - **Any address.** Websites, `localhost`, `127.0.0.1`, LAN IPs, `.local` names or your own domain, over http or https.
 - **Easy editing.** Double-click a tab to edit it, right-click for a menu (edit, reload, unload, mobile or desktop site, open as full page, pin, add to Essentials, move to a folder, close), and drag to reorder within a group. Close a regular tab with the x that appears on hover, or with a middle-click.
 
@@ -75,13 +75,13 @@ This project is a fork of my earlier Self-Hosted Sidebar. It keeps the tab bar a
 - **Address field with a copy-link button.** Type an address and press Enter to go there. Anything that is not an address is searched with the engine you chose.
 - **Search engines.** DuckDuckGo, Google, Bing, Brave Search, Startpage or Ecosia.
 - **Page history for each tab.** A button on the right lists the pages you visited in that tab, so you can jump straight to one.
-- **Placement.** A bar across the top with vertical tabs, and below the tab strip with horizontal tabs. It can be turned off, and back, forward and reload then move to the bottom toolbar.
+- **Placement.** Put the address bar at the top or bottom in either layout. With Horizontal tabs, place the tab bar independently at either edge. If the address bar is off, back, forward and reload stay in the tab bar footer wherever that bar sits.
 
 **Layout and look**
 
 - **Compact mode.** Shrinks the vertical tab bar to a thin strip of icons. It can expand when hovered, floating over the page or pushing it aside.
-- **Auto-hide.** Hides the tab bar, the address bar, or both until you hover their edge. It works on its own or together with compact mode.
-- **Display modes.** Favicon and name, favicon only, or name only.
+- **Auto-hide.** Vertical bars can hide independently. In horizontal mode, same-edge bars reveal together, while bars on opposite edges have separate hover zones and reveal independently. Float overlays the page; Push moves it aside.
+- **Display modes.** Favicon and name, favicon only, or name only. In horizontal mode, the setting applies to Regular tabs; Pinned and Essential tabs stay icon-only.
 - **Three sizes.** Small, medium (matches Zen's own sidebar) and large.
 - **Essentials box.** Show a background box on every Essential, only on the selected one, or none.
 - **Toolbar buttons.** Show or hide the collapse button and the back and forward buttons.
@@ -108,18 +108,28 @@ To change the shortcut, open `about:addons`, click the gear icon and choose **Ma
 | Search engine   | DuckDuckGo, Google, Bing, Brave Search, Startpage or Ecosia. Used for anything typed in the address bar that is not an address.  |
 | Tab layout      | Horizontal (classic strip, the default), or vertical.                                                                            |
 | Tab bar side    | Left or right of the sidebar panel (vertical tabs only).                                                                         |
-| Address bar     | Show or hide it.                                                                                                                 |
-| Compact mode    | Thin icon strip (vertical tabs only), with an option to expand on hover.                                                         |
-| Auto-hide       | Vertical tabs: off, address bar only, tab bar only, or both. Horizontal tabs: one switch for the strip and address bar together. |
+| Tab bar position | Top or bottom in Horizontal mode; independent of address-bar placement.                                                         |
+| Address bar     | Show or hide it; position it at the top or bottom in either layout, independently from the tab bar.                               |
+| Compact mode    | Thin icon strip (vertical tabs only), with an option to expand on hover. Favicon-only vertical mode is already compact.            |
+| Auto-hide       | Vertical tabs: off, address bar only, tab bar only, or both. Horizontal tabs: one switch; same-side bars reveal together and opposite-side bars reveal independently. |
 | Hover style     | Float over the page, or push the page aside. Applies to compact expansion and to auto-hidden bars.                               |
-| Toolbar buttons | Collapse button, back and forward. Settings and reload are always shown.                                                         |
-| Tab display     | Favicon and name, favicon only, or name only.                                                                                    |
+| Toolbar buttons | Collapse button, back and forward. Settings and reload are always shown; back, forward and reload move here when the address bar is off. |
+| Tab display     | Favicon and name, favicon only, or name only. In Horizontal mode, applies to Regular tabs only.                                  |
 | Tab size        | Small, medium or large.                                                                                                          |
 | Essentials box  | On every Essential, only on the selected one, or off.                                                                            |
 
 The mobile site and full page switches are per tab, so they live in each tab's add and edit form rather than here.
 
 Settings that have no effect for your current combination are greyed out.
+
+## What's new in 1.9.0
+
+- Horizontal tab and address bars can be placed independently at the top or bottom. Same-edge auto-hide reveals the bars together; opposite-edge bars use independent hover zones. Float and Push work from either edge, and bottom-edge history menus, forms and tab context menus open upward.
+- Horizontal width allocation gives Regular tabs usable room for names and keeps Essentials spacing comfortable. Pinned and Essential tabs remain icon-only when changing the Regular tab display.
+- Vertical Favicon-only mode uses the compact strip and disables compact/expand/collapse controls that no longer apply.
+- Empty folder names leave only the folder icon visible while retaining **Folder** in the tooltip, accessible label and **Move to** menus.
+- Back and Forward state stays synchronized across regular, pinned and Essential tabs, including cross-origin navigation and single-page-app history.
+- Firefox's sidebar top document is recognized even when it omits `frameId`, so the Full-page exit edge tab works without closing and reopening the sidebar. Mobile site mode is disabled while Full-page mode is active.
 
 > Firefox decides which side of the window the sidebar is on. "Tab bar side" moves the tabs inside the panel. To move the whole sidebar, use Firefox's own sidebar settings.
 
@@ -183,24 +193,24 @@ The extension collects no data and sends nothing to the developer or any third p
 There is no build step.
 
 > [!NOTE]
-> These instructions use `bunx` for speed, but you can still use `npx` perfectly fine if you prefer (just replace `bunx` with `npx` in the commands below).
+> These instructions use `bun x` for speed, but you can still use `npx` perfectly fine if you prefer (just replace `bun x` with `npx` in the commands below).
 
 1. Check the extension
 
    ```bash
-   bunx web-ext lint
+   bun x web-ext lint
    ```
 
 2. Launch in a temporary Firefox profile
 
    ```bash
-   bunx web-ext run
+   bun x web-ext run
    ```
 
 3. Create the zip
 
    ```bash
-   bunx web-ext build
+   bun x web-ext build
    ```
 
 Files:

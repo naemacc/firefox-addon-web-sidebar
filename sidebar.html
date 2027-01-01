@@ -48,6 +48,7 @@
         flex-direction: column;
         height: 100%;
         position: relative;
+        background: var(--bg);
       }
       #app {
         display: flex;
@@ -60,6 +61,7 @@
       }
       #app[data-layout="horizontal"] {
         flex-direction: column;
+        min-width: 0;
       }
       #slot {
         position: relative;
@@ -111,21 +113,30 @@
       #app[data-layout="horizontal"] #rail.hiddenbar {
         clip-path: inset(-24px -24px 100% -24px);
       }
+      #app[data-layout="horizontal"][data-tabpos="bottom"] #rail {
+        top: auto;
+        bottom: 0;
+      }
+      #app[data-layout="horizontal"][data-tabpos="bottom"] #rail.hiddenbar {
+        clip-path: inset(100% -24px -24px -24px);
+      }
       #slot.floating #rail {
         box-shadow: 0 0 18px rgba(0, 0, 0, 0.55);
       }
       #main {
         flex: 1;
         min-width: 0;
+        min-height: 0;
         position: relative;
         padding: 4px;
+        background: var(--bg);
       }
       #frames {
         position: absolute;
         inset: 4px;
         border-radius: var(--radius);
         overflow: hidden;
-        background: #fff;
+        background: var(--bg);
       }
       #frames iframe {
         position: absolute;
@@ -133,7 +144,7 @@
         width: 100%;
         height: 100%;
         border: 0;
-        background: #fff;
+        background: var(--bg);
       }
       #frames iframe.hidden {
         display: none;
@@ -449,6 +460,9 @@
         opacity: 0.7;
         transition: transform 0.12s ease;
       }
+      .fhead .chev {
+        margin-left: auto;
+      }
       .chev svg {
         width: 12px;
         height: 12px;
@@ -593,24 +607,30 @@
         display: none;
       }
 
-      /* tab display modes */
-      #app[data-display="icon"] .label {
+      /* Vertical tab display modes */
+      #app[data-layout="vertical"][data-display="icon"] .label {
         display: none;
       }
-      #app[data-display="icon"][data-layout="horizontal"] #regular .tab {
+      #app[data-layout="horizontal"][data-display="icon"] #regular .label {
+        display: none;
+      }
+      #app[data-layout="horizontal"][data-display="icon"] #regular .tab {
         justify-content: center;
         padding: 0;
         min-width: var(--tab-h);
       }
-      #app[data-display="name"] .fav {
+      #app[data-layout="horizontal"][data-display="name"] #regular .icon {
+        display: none;
+      }
+      #app[data-layout="vertical"][data-display="name"] .fav {
         display: none !important;
       }
-      #app[data-display="name"] .ltr {
+      #app[data-layout="vertical"][data-display="name"] .ltr {
         display: grid !important;
       }
-      #app[data-display="name"]
+      #app[data-layout="vertical"][data-display="name"]
         #rail:not(.collapsed)
-        .tab:not(.essential)
+        .tab:not(.essential):not(.fhead)
         .icon {
         display: none;
       }
@@ -701,6 +721,10 @@
         top: 0;
         height: 12px;
       }
+      #app[data-layout="horizontal"][data-tabpos="bottom"] #hot {
+        top: auto;
+        bottom: 0;
+      }
 
       /* ---------- horizontal layout (classic tab strip) ---------- */
       #app[data-layout="horizontal"] #rail {
@@ -716,7 +740,7 @@
       }
       #app[data-layout="horizontal"] #essentials {
         display: flex;
-        gap: 2px;
+        gap: 5px;
       }
       #app[data-layout="horizontal"] #pinned {
         flex-direction: row;
@@ -726,8 +750,8 @@
          negative margin gives outlines room that overflow would otherwise clip. */
       #app[data-layout="horizontal"] #essentials,
       #app[data-layout="horizontal"] #pinned {
-        flex: 0 1 auto;
-        min-width: 0;
+        flex: 0 4 auto;
+        min-width: calc(var(--tab-h) + 6px);
         overflow-x: auto;
         overflow-y: hidden;
         scrollbar-width: none;
@@ -745,6 +769,16 @@
         overflow-x: auto;
         overflow-y: hidden;
         scrollbar-width: none;
+      }
+      #app[data-layout="horizontal"] #regular {
+        min-width: min(96px, 30%);
+      }
+      #app[data-layout="horizontal"] #regular:empty {
+        min-width: 0;
+      }
+      #app[data-layout="horizontal"]:not([data-display="icon"]) #regular .tab {
+        min-width: 96px;
+        max-width: 160px;
       }
       #app[data-layout="horizontal"] .sep {
         width: 1px;
@@ -759,7 +793,7 @@
       }
       #app[data-layout="horizontal"] .tab.essential {
         height: var(--tab-h);
-        width: var(--tab-h);
+        width: calc(var(--tab-h) + 6px);
       }
       #app[data-layout="horizontal"] .tab.pinned {
         justify-content: center;
@@ -768,12 +802,6 @@
       }
       #app[data-layout="horizontal"] .tab.pinned .label {
         display: none;
-      }
-      #app[data-display="name"][data-layout="horizontal"]
-        #rail
-        .tab.pinned
-        .icon {
-        display: grid !important;
       }
       #app[data-layout="horizontal"] .tab.drop-before,
       #app[data-layout="horizontal"] .tab.essential.drop-before {
@@ -861,11 +889,15 @@
           flex-basis 0.1s ease,
           height 0.1s ease;
       }
+      #shell[data-hover="push"] #slot,
+      #shell[data-hover="push"] #urlslot {
+        transition: none;
+      }
       #urlbar {
         position: absolute;
         left: 0;
         right: 0;
-        top: var(--url-top, 0px);
+        top: var(--url-offset, 0px);
         height: var(--url-size, 0px);
         display: flex;
         align-items: center;
@@ -881,6 +913,13 @@
       }
       #urlslot.floating #urlbar {
         box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+      }
+      #shell[data-urlpos="bottom"] #urlbar {
+        top: auto;
+        bottom: var(--url-offset, 0px);
+      }
+      #shell[data-urlpos="bottom"] #urlslot.floating #urlbar {
+        box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.5);
       }
       #navgrp,
       #rgrp {
@@ -921,11 +960,15 @@
       }
       #hotUrl {
         position: absolute;
-        z-index: 26;
+        z-index: 24;
         left: 0;
         right: 0;
         top: 0;
         height: 12px;
+      }
+      #shell[data-urlpos="bottom"] #hotUrl {
+        top: auto;
+        bottom: 0;
       }
       #field {
         flex: 1;
@@ -1068,6 +1111,22 @@
         background: var(--surface);
         box-shadow: 0 6px 24px rgba(0, 0, 0, 0.55);
       }
+      #app[data-layout="horizontal"][data-tabpos="bottom"] #form,
+      #app[data-layout="horizontal"][data-tabpos="bottom"] #folderForm,
+      #app[data-layout="horizontal"][data-urlpos="bottom"][data-urlbar="true"]
+        #form,
+      #app[data-layout="horizontal"][data-urlpos="bottom"][data-urlbar="true"]
+        #folderForm {
+        top: auto;
+        bottom: calc(var(--bottom-overlay, 0px) + 10px);
+      }
+      #app[data-layout="vertical"][data-urlpos="bottom"][data-urlbar="true"]
+        #form,
+      #app[data-layout="vertical"][data-urlpos="bottom"][data-urlbar="true"]
+        #folderForm {
+        top: auto;
+        bottom: calc(var(--bottom-overlay, 0px) + 10px);
+      }
       :is(#formTitle, #folderTitle) {
         font-weight: 600;
       }
@@ -1121,6 +1180,10 @@
         gap: 10px;
         cursor: pointer;
         user-select: none;
+      }
+      .switch:has(input:disabled) {
+        opacity: 0.45;
+        cursor: default;
       }
       .switch input {
         position: absolute;
@@ -1282,7 +1345,7 @@
         z-index: 40;
         left: 10px;
         right: 10px;
-        bottom: 10px;
+        bottom: calc(var(--bottom-overlay, 0px) + 10px);
         padding: 8px 10px;
         border-radius: 8px;
         background: var(--active);

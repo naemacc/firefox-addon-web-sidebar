@@ -152,6 +152,27 @@
   "right": {
     "message": "Direita"
   },
+  "tab_bar_position": {
+    "message": "Posi??o da barra de abas (abas horizontais)"
+  },
+  "address_bar_position": {
+    "message": "Posi??o da barra de endere?o"
+  },
+  "horizontal_bar_position_hint": {
+    "message": "A barra de abas pode ficar em cima ou embaixo no modo Horizontal. Para abas Verticais, use a configura??o Esquerda/Direita acima."
+  },
+  "address_bar_position_hint": {
+    "message": "A barra de endere?o pode ficar em cima ou embaixo em qualquer um dos layouts, independentemente da barra de abas."
+  },
+  "top": {
+    "message": "Em cima"
+  },
+  "bottom": {
+    "message": "Embaixo"
+  },
+  "tab_display_hint": {
+    "message": "No modo Horizontal, isto se aplica somente ?s abas comuns. Abas fixadas e Essenciais continuam exibindo apenas o ?cone."
+  },
   "address_bar": {
     "message": "Barra de endereço"
   },
@@ -159,7 +180,7 @@
     "message": "Mostrar barra de endereço"
   },
   "address_bar_hint": {
-    "message": "Contém voltar, avançar e recarregar, um botão para copiar o link, um campo de endereço e uma lista das páginas visitadas na aba atual. Com abas verticais, fica acima; com abas horizontais, fica abaixo da faixa de abas. Quando desativada, voltar, avançar e recarregar vão para a barra de ferramentas inferior."
+    "message": "Inclui voltar, avan?ar e recarregar, um bot?o para copiar o link, o campo de endere?o e as p?ginas visitadas na aba atual. Em qualquer layout, escolha a posi??o superior ou inferior independentemente da barra de abas. Se desativada, voltar, avan?ar e recarregar permanecem no rodap? da barra de abas."
   },
   "tab_bar_behavior": {
     "message": "Comportamento da barra de abas"
@@ -198,7 +219,7 @@
     "message": "Ocultar automaticamente a faixa de abas e a barra de endereço"
   },
   "auto_hide_both_hint": {
-    "message": "Com abas horizontais, ambas ficam no topo e se ocultam ou reaparecem juntas ao passar o cursor pela borda superior."
+    "message": "Barras no mesmo lado aparecem juntas; barras em lados opostos t?m zonas de foco separadas e aparecem independentemente."
   },
   "hover_style": {
     "message": "Estilo ao passar o mouse"
@@ -216,7 +237,7 @@
     "message": "Botões da barra"
   },
   "toolbar_buttons_hint": {
-    "message": "Estas ficam na parte inferior da barra de abas (de baixo para cima no modo compacto e da esquerda para a direita quando expandida). Configurações e Recarregar sempre são exibidos."
+    "message": "Estes controles ficam no rodap? da barra de abas (embaixo no modo Vertical e no fim da faixa Horizontal). Se a barra de endere?o for desativada, voltar, avan?ar e recarregar ficam aqui."
   },
   "collapse_expand_button": {
     "message": "Botão Recolher / expandir"
