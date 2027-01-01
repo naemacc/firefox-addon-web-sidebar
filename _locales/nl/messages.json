@@ -171,7 +171,7 @@
     "message": "Onder"
   },
   "tab_display_hint": {
-    "message": "In de horizontale modus geldt dit alleen voor gewone tabbladen. Vastgemaakte en essenti?le tabbladen tonen alleen hun pictogram."
+    "message": "In de horizontale modus geldt dit alleen voor gewone tabbladen. Vastgemaakte en essentiële tabbladen tonen alleen hun pictogram."
   },
   "address_bar": {
     "message": "Adresbalk"
@@ -180,7 +180,7 @@
     "message": "Adresbalk tonen"
   },
   "address_bar_hint": {
-    "message": "Bevat Vorige, Volgende en Opnieuw laden, een knop om de link te kopi?ren, het adresveld en de bezochte pagina?s in het huidige tabblad. Kies in beide indelingen onafhankelijk van de tabbladbalk voor boven of onder. Als de balk uitstaat, blijven Vorige, Volgende en Opnieuw laden in de voettekst van de tabbladbalk."
+    "message": "Bevat Vorige, Volgende en Opnieuw laden, een knop om de link te kopiëren, het adresveld en de bezochte pagina’s in het huidige tabblad. Kies in beide indelingen onafhankelijk van de tabbladbalk voor boven of onder. Als de balk uitstaat, blijven Vorige, Volgende en Opnieuw laden in de voettekst van de tabbladbalk."
   },
   "tab_bar_behavior": {
     "message": "Gedrag tabbladbalk"

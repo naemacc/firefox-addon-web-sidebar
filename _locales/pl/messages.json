@@ -153,25 +153,25 @@
     "message": "Prawo"
   },
   "tab_bar_position": {
-    "message": "Po?o?enie paska kart (karty poziome)"
+    "message": "Położenie paska kart (karty poziome)"
   },
   "address_bar_position": {
-    "message": "Po?o?enie paska adresu"
+    "message": "Położenie paska adresu"
   },
   "horizontal_bar_position_hint": {
-    "message": "W uk?adzie poziomym pasek kart mo?na umie?ci? u g?ry lub u do?u. W przypadku kart pionowych u?yj powy?szego ustawienia Lewo/Prawo."
+    "message": "W układzie poziomym pasek kart można umieścić u góry lub u dołu. W przypadku kart pionowych użyj powyższego ustawienia Lewo/Prawo."
   },
   "address_bar_position_hint": {
-    "message": "Pasek adresu mo?na umie?ci? u g?ry lub u do?u w obu uk?adach, niezale?nie od paska kart."
+    "message": "Pasek adresu można umieścić u góry lub u dołu w obu układach, niezależnie od paska kart."
   },
   "top": {
-    "message": "U g?ry"
+    "message": "U góry"
   },
   "bottom": {
-    "message": "U do?u"
+    "message": "U dołu"
   },
   "tab_display_hint": {
-    "message": "W uk?adzie poziomym dotyczy to tylko zwyk?ych kart. Przypi?te i wa?ne karty pozostaj? ikonami."
+    "message": "W układzie poziomym dotyczy to tylko zwykłych kart. Przypięte i kluczowe karty pozostają wyświetlane tylko jako ikony."
   },
   "address_bar": {
     "message": "Pasek adresu"
@@ -180,7 +180,7 @@
     "message": "Pokaż pasek adresu"
   },
   "address_bar_hint": {
-    "message": "Zawiera przyciski Wstecz, Dalej i Od?wie?, przycisk kopiowania linku, pole adresu oraz list? stron odwiedzonych w bie??cej karcie. W obu uk?adach wybierz g?r? lub d?? niezale?nie od paska kart. Po wy??czeniu Wstecz, Dalej i Od?wie? pozostaj? w stopce paska kart."
+    "message": "Zawiera przyciski Wstecz, Dalej i Odśwież, przycisk kopiowania linku, pole adresu oraz listę stron odwiedzonych w bieżącej karcie. W obu układach wybierz położenie u góry lub u dołu niezależnie od paska kart. Po wyłączeniu przyciski Wstecz, Dalej i Odśwież pozostają w stopce paska kart."
   },
   "tab_bar_behavior": {
     "message": "Zachowanie paska kart"
@@ -219,7 +219,7 @@
     "message": "Automatycznie ukrywaj pasek kart i pasek adresu"
   },
   "auto_hide_both_hint": {
-    "message": "Paski po tej samej stronie pojawiaj? si? razem; paski po przeciwnych stronach maj? osobne strefy najechania i pojawiaj? si? niezale?nie."
+    "message": "Paski po tej samej stronie pojawiają się razem; paski po przeciwnych stronach mają osobne strefy najechania i pojawiają się niezależnie."
   },
   "hover_style": {
     "message": "Styl rozwijania"
@@ -237,7 +237,7 @@
     "message": "Przyciski paska"
   },
   "toolbar_buttons_hint": {
-    "message": "Te elementy pozostaj? w stopce paska kart (na dole w uk?adzie pionowym, na ko?cu poziomego paska). Po wy??czeniu paska adresu Wstecz, Dalej i Od?wie? s? przenoszone tutaj."
+    "message": "Te elementy pozostają w stopce paska kart (na dole w układzie pionowym, na końcu poziomego paska). Po wyłączeniu paska adresu Wstecz, Dalej i Odśwież są przenoszone tutaj."
   },
   "collapse_expand_button": {
     "message": "Przycisk zwijania / rozwijania"

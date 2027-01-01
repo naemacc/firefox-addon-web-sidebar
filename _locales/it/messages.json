@@ -159,10 +159,10 @@
     "message": "Posizione della barra degli indirizzi"
   },
   "horizontal_bar_position_hint": {
-    "message": "La barra delle schede pu? essere posizionata in alto o in basso in modalit? Orizzontale. Per le schede Verticali, usa l?impostazione Sinistra/Destra qui sopra."
+    "message": "La barra delle schede può essere posizionata in alto o in basso in modalità Orizzontale. Per le schede Verticali, usa l’impostazione Sinistra/Destra qui sopra."
   },
   "address_bar_position_hint": {
-    "message": "La barra degli indirizzi pu? essere posizionata in alto o in basso in entrambi i layout, indipendentemente dalla barra delle schede."
+    "message": "La barra degli indirizzi può essere posizionata in alto o in basso in entrambi i layout, indipendentemente dalla barra delle schede."
   },
   "top": {
     "message": "In alto"
@@ -171,7 +171,7 @@
     "message": "In basso"
   },
   "tab_display_hint": {
-    "message": "In modalit? Orizzontale, questa opzione si applica solo alle schede normali. Le schede fissate e quelle essenziali restano solo icone."
+    "message": "In modalità Orizzontale, questa opzione si applica solo alle schede normali. Le schede fissate e quelle essenziali restano solo icone."
   },
   "address_bar": {
     "message": "Barra degli indirizzi"
@@ -180,7 +180,7 @@
     "message": "Mostra barra degli indirizzi"
   },
   "address_bar_hint": {
-    "message": "Contiene i pulsanti Indietro, Avanti e Ricarica, il pulsante per copiare il link, il campo dell?indirizzo e le pagine visitate nella scheda attiva. In entrambi i layout, scegli la posizione in alto o in basso indipendentemente dalla barra delle schede. Se disattivata, Indietro, Avanti e Ricarica restano nel pi? di pagina della barra delle schede."
+    "message": "Contiene i pulsanti Indietro, Avanti e Ricarica, il pulsante per copiare il link, il campo dell’indirizzo e le pagine visitate nella scheda attiva. In entrambi i layout, scegli la posizione in alto o in basso indipendentemente dalla barra delle schede. Se disattivata, Indietro, Avanti e Ricarica restano nel piè di pagina della barra delle schede."
   },
   "tab_bar_behavior": {
     "message": "Comportamento barra schede"
@@ -237,7 +237,7 @@
     "message": "Pulsanti della barra"
   },
   "toolbar_buttons_hint": {
-    "message": "Questi controlli restano nel pi? di pagina della barra delle schede (in basso in modalit? Verticale, alla fine della striscia Orizzontale). Se la barra degli indirizzi ? disattivata, Indietro, Avanti e Ricarica vengono spostati qui."
+    "message": "Questi controlli restano nel piè di pagina della barra delle schede (in basso in modalità Verticale, alla fine della striscia Orizzontale). Se la barra degli indirizzi è disattivata, Indietro, Avanti e Ricarica vengono spostati qui."
   },
   "collapse_expand_button": {
     "message": "Pulsante comprimi / espandi"

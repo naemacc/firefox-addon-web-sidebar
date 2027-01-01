@@ -162,7 +162,7 @@
     "message": "Die Tab-Leiste kann im horizontalen Modus oben oder unten platziert werden. Bei vertikalen Tabs gilt die Links-/Rechts-Einstellung oben."
   },
   "address_bar_position_hint": {
-    "message": "Die Adressleiste kann in beiden Layouts unabh?ngig von der Tab-Leiste oben oder unten platziert werden."
+    "message": "Die Adressleiste kann in beiden Layouts unabhängig von der Tab-Leiste oben oder unten platziert werden."
   },
   "top": {
     "message": "Oben"
@@ -171,7 +171,7 @@
     "message": "Unten"
   },
   "tab_display_hint": {
-    "message": "Im horizontalen Modus gilt dies nur f?r regul?re Tabs. Angeheftete Tabs und Essentials bleiben reine Symbole."
+    "message": "Im horizontalen Modus gilt dies nur für reguläre Tabs. Angeheftete Tabs und Essentials bleiben reine Symbole."
   },
   "address_bar": {
     "message": "Adressleiste"
@@ -180,7 +180,7 @@
     "message": "Adressleiste anzeigen"
   },
   "address_bar_hint": {
-    "message": "Enth?lt Zur?ck, Vorw?rts und Neu laden, einen Linkkopier-Button, das Adressfeld und die besuchten Seiten des aktuellen Tabs. In beiden Layouts kannst du die Adressleiste unabh?ngig von der Tab-Leiste oben oder unten platzieren. Ist sie aus, bleiben Zur?ck, Vorw?rts und Neu laden im Fu?bereich der Tab-Leiste."
+    "message": "Enthält Zurück, Vorwärts und Neu laden, einen Linkkopier-Button, das Adressfeld und die besuchten Seiten des aktuellen Tabs. In beiden Layouts kannst du die Adressleiste unabhängig von der Tab-Leiste oben oder unten platzieren. Ist sie aus, bleiben Zurück, Vorwärts und Neu laden im Fußbereich der Tab-Leiste."
   },
   "tab_bar_behavior": {
     "message": "Verhalten der Tab-Leiste"
@@ -219,7 +219,7 @@
     "message": "Tab-Streifen und Adressleiste automatisch ausblenden"
   },
   "auto_hide_both_hint": {
-    "message": "Leisten am selben Rand werden gemeinsam eingeblendet; Leisten an gegen?berliegenden R?ndern haben eigene Hover-Bereiche und werden unabh?ngig eingeblendet."
+    "message": "Leisten am selben Rand werden gemeinsam eingeblendet; Leisten an gegenüberliegenden Rändern haben eigene Hover-Bereiche und werden unabhängig eingeblendet."
   },
   "hover_style": {
     "message": "Hover-Stil"
@@ -237,7 +237,7 @@
     "message": "Symbolleisten-Schaltflächen"
   },
   "toolbar_buttons_hint": {
-    "message": "Diese Schaltfl?chen bleiben im Fu?bereich der Tab-Leiste (unten bei vertikalen Tabs, am Ende der horizontalen Leiste). Ist die Adressleiste aus, erscheinen Zur?ck, Vorw?rts und Neu laden hier."
+    "message": "Diese Schaltflächen bleiben im Fußbereich der Tab-Leiste (unten bei vertikalen Tabs, am Ende der horizontalen Leiste). Ist die Adressleiste aus, erscheinen Zurück, Vorwärts und Neu laden hier."
   },
   "collapse_expand_button": {
     "message": "Ausklappen-/Einklappen-Schaltfläche"

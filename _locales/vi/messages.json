@@ -153,25 +153,25 @@
     "message": "Phải"
   },
   "tab_bar_position": {
-    "message": "V? tr? thanh tab (tab ngang)"
+    "message": "Vị trí thanh tab (tab ngang)"
   },
   "address_bar_position": {
-    "message": "V? tr? thanh ??a ch?"
+    "message": "Vị trí thanh địa chỉ"
   },
   "horizontal_bar_position_hint": {
-    "message": "Thanh tab c? th? ??t ? tr?n ho?c d??i trong ch? ?? Ngang. V?i tab D?c, h?y d?ng c?i ??t Tr?i/Ph?i ? tr?n."
+    "message": "Ở chế độ Ngang, có thể đặt thanh tab ở trên cùng hoặc dưới cùng. Với tab Dọc, hãy dùng cài đặt Trái/Phải ở trên."
   },
   "address_bar_position_hint": {
-    "message": "Thanh ??a ch? c? th? ??t ? tr?n ho?c d??i trong c? hai b? c?c, ??c l?p v?i thanh tab."
+    "message": "Trong cả hai bố cục, có thể đặt thanh địa chỉ ở trên cùng hoặc dưới cùng, độc lập với thanh tab."
   },
   "top": {
-    "message": "Tr?n"
+    "message": "Trên"
   },
   "bottom": {
-    "message": "D??i"
+    "message": "Dưới"
   },
   "tab_display_hint": {
-    "message": "Trong ch? ?? Ngang, c?i ??t n?y ch? ?p d?ng cho tab Th??ng. Tab ?? ghim v? Thi?t y?u ch? hi?n th? bi?u t??ng."
+    "message": "Trong chế độ Ngang, cài đặt này chỉ áp dụng cho tab Thường. Tab Đã ghim và Thiết yếu chỉ hiển thị biểu tượng."
   },
   "address_bar": {
     "message": "Thanh địa chỉ"
@@ -180,7 +180,7 @@
     "message": "Hiện thanh địa chỉ"
   },
   "address_bar_hint": {
-    "message": "Bao g?m n?t Quay l?i, Ti?n, T?i l?i, n?t sao ch?p li?n k?t, ? ??a ch? v? danh s?ch trang ?? truy c?p trong tab hi?n t?i. ? c? hai b? c?c, ch?n v? tr? tr?n ho?c d??i ??c l?p v?i thanh tab. Khi t?t, c?c n?t Quay l?i, Ti?n v? T?i l?i v?n n?m ? ch?n thanh tab."
+    "message": "Bao gồm các nút Quay lại, Tiến tới và Tải lại, nút sao chép liên kết, ô địa chỉ và danh sách trang đã truy cập trong tab hiện tại. Ở cả hai bố cục, chọn vị trí trên cùng hoặc dưới cùng độc lập với thanh tab. Khi tắt, các nút Quay lại, Tiến tới và Tải lại vẫn nằm ở chân thanh tab."
   },
   "tab_bar_behavior": {
     "message": "Hành vi thanh thẻ"
@@ -219,7 +219,7 @@
     "message": "Tự động ẩn thanh thẻ và thanh địa chỉ"
   },
   "auto_hide_both_hint": {
-    "message": "C?c thanh ? c?ng m?t c?nh hi?n c?ng l?c; c?c thanh ? hai c?nh ??i di?n c? v?ng di chu?t ri?ng v? hi?n ??c l?p."
+    "message": "Các thanh ở cùng một cạnh hiển thị cùng lúc; các thanh ở hai cạnh đối diện có vùng di chuột riêng và hiển thị độc lập."
   },
   "hover_style": {
     "message": "Kiểu khi rê chuột"
@@ -237,7 +237,7 @@
     "message": "Nút thanh công cụ"
   },
   "toolbar_buttons_hint": {
-    "message": "C?c ?i?u khi?n n?y v?n n?m ? ch?n thanh tab (ph?a d??i trong ch? ?? D?c v? ? cu?i d?i Ngang). Khi t?t thanh ??a ch?, c?c n?t Quay l?i, Ti?n v? T?i l?i chuy?n ??n ??y."
+    "message": "Các điều khiển này vẫn nằm ở chân thanh tab (phía dưới trong chế độ Dọc và ở cuối dải Ngang). Khi tắt thanh địa chỉ, các nút Quay lại, Tiến tới và Tải lại chuyển đến đây."
   },
   "collapse_expand_button": {
     "message": "Nút thu gọn / mở rộng"

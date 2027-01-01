@@ -153,16 +153,16 @@
     "message": "Droite"
   },
   "tab_bar_position": {
-    "message": "Position de la barre d?onglets (onglets horizontaux)"
+    "message": "Position de la barre d'onglets (onglets horizontaux)"
   },
   "address_bar_position": {
-    "message": "Position de la barre d?adresse"
+    "message": "Position de la barre d'adresse"
   },
   "horizontal_bar_position_hint": {
-    "message": "La barre d?onglets peut ?tre plac?e en haut ou en bas en mode horizontal. Pour les onglets verticaux, utilisez le r?glage Gauche/Droite ci-dessus."
+    "message": "La barre d'onglets peut être placée en haut ou en bas en mode horizontal. Pour les onglets verticaux, utilisez le réglage Gauche/Droite ci-dessus."
   },
   "address_bar_position_hint": {
-    "message": "La barre d?adresse peut ?tre plac?e en haut ou en bas dans les deux dispositions, ind?pendamment de la barre d?onglets."
+    "message": "La barre d'adresse peut être placée en haut ou en bas dans les deux dispositions, indépendamment de la barre d'onglets."
   },
   "top": {
     "message": "Haut"
@@ -171,7 +171,7 @@
     "message": "Bas"
   },
   "tab_display_hint": {
-    "message": "En mode horizontal, ce r?glage concerne uniquement les onglets normaux. Les onglets ?pingl?s et essentiels restent affich?s avec leur ic?ne seule."
+    "message": "En mode horizontal, ce réglage concerne uniquement les onglets normaux. Les onglets épinglés et essentiels restent affichés avec leur icône seule."
   },
   "address_bar": {
     "message": "Barre d’adresse"
@@ -180,7 +180,7 @@
     "message": "Afficher la barre d’adresse"
   },
   "address_bar_hint": {
-    "message": "Contient les boutons Pr?c?dent, Suivant et Actualiser, un bouton de copie du lien, un champ d?adresse et les pages visit?es dans l?onglet actif. Dans les deux dispositions, choisissez s?par?ment sa position en haut ou en bas. Si elle est d?sactiv?e, Pr?c?dent, Suivant et Actualiser restent dans le pied de la barre d?onglets."
+    "message": "Contient les boutons Précédent, Suivant et Actualiser, un bouton de copie du lien, un champ d'adresse et les pages visitées dans l'onglet actif. Dans les deux dispositions, choisissez séparément sa position en haut ou en bas. Si elle est désactivée, Précédent, Suivant et Actualiser restent dans le pied de la barre d'onglets."
   },
   "tab_bar_behavior": {
     "message": "Comportement de la barre"
@@ -219,7 +219,7 @@
     "message": "Masquer automatiquement les onglets et l’adresse"
   },
   "auto_hide_both_hint": {
-    "message": "Les barres du m?me c?t? apparaissent ensemble ; celles de c?t?s oppos?s ont des zones de survol distinctes et apparaissent s?par?ment."
+    "message": "Les barres du même côté apparaissent ensemble ; celles de côtés opposés ont des zones de survol distinctes et apparaissent séparément."
   },
   "hover_style": {
     "message": "Style au survol"
@@ -237,7 +237,7 @@
     "message": "Boutons de la barre"
   },
   "toolbar_buttons_hint": {
-    "message": "Ces commandes restent dans le pied de la barre d?onglets (en bas en mode vertical, ? l?extr?mit? de la barre horizontale). Si la barre d?adresse est d?sactiv?e, Pr?c?dent, Suivant et Actualiser apparaissent ici."
+    "message": "Ces commandes restent dans le pied de la barre d'onglets (en bas en mode vertical, à l'extrémité de la barre horizontale). Si la barre d'adresse est désactivée, Précédent, Suivant et Actualiser apparaissent ici."
   },
   "collapse_expand_button": {
     "message": "Bouton réduire / étendre"

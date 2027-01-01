@@ -153,25 +153,25 @@
     "message": "Höger"
   },
   "tab_bar_position": {
-    "message": "Flikradens position (v?gr?ta flikar)"
+    "message": "Flikradens position (vågräta flikar)"
   },
   "address_bar_position": {
-    "message": "Adressf?ltets position"
+    "message": "Adressfältets position"
   },
   "horizontal_bar_position_hint": {
-    "message": "Flikraden kan placeras ?verst eller nederst i v?gr?tt l?ge. F?r lodr?ta flikar anv?nder du inst?llningen V?nster/H?ger ovan."
+    "message": "Flikraden kan placeras överst eller nederst i vågrätt läge. För lodräta flikar använder du inställningen Vänster/Höger ovan."
   },
   "address_bar_position_hint": {
-    "message": "Adressf?ltet kan placeras ?verst eller nederst i b?da layouterna, oberoende av flikraden."
+    "message": "Adressfältet kan placeras överst eller nederst i båda layouterna, oberoende av flikraden."
   },
   "top": {
-    "message": "?verst"
+    "message": "Överst"
   },
   "bottom": {
     "message": "Nederst"
   },
   "tab_display_hint": {
-    "message": "I v?gr?tt l?ge g?ller detta bara vanliga flikar. F?sta flikar och Essentials visas fortfarande bara som ikoner."
+    "message": "I vågrätt läge gäller detta bara vanliga flikar. Fästa flikar och Essentials visas fortfarande bara som ikoner."
   },
   "address_bar": {
     "message": "Adressfält"
@@ -180,7 +180,7 @@
     "message": "Visa adressfält"
   },
   "address_bar_hint": {
-    "message": "Inneh?ller bak?t, fram?t och uppdatera, en knapp f?r att kopiera l?nken, ett adressf?lt och sidor som bes?kts i den aktuella fliken. I b?da layouterna v?ljer du placering ?verst eller nederst oberoende av flikraden. Om det st?ngs av finns bak?t, fram?t och uppdatera kvar i flikradens sidfot."
+    "message": "Innehåller bakåt-, framåt- och uppdateringsknappar, en knapp för att kopiera länken, ett adressfält och sidor som besökts i den aktuella fliken. I båda layouterna väljer du placering överst eller nederst oberoende av flikraden. Om adressfältet är avstängt finns bakåt, framåt och uppdatera kvar i flikradens sidfot."
   },
   "tab_bar_behavior": {
     "message": "Flikfältets beteende"
@@ -219,7 +219,7 @@
     "message": "Dölj flikfältet och adressfältet automatiskt"
   },
   "auto_hide_both_hint": {
-    "message": "Rader p? samma sida visas tillsammans; rader p? motsatta sidor har separata hovringszoner och visas oberoende av varandra."
+    "message": "Rader på samma sida visas tillsammans; rader på motsatta sidor har separata hovringszoner och visas oberoende av varandra."
   },
   "hover_style": {
     "message": "Stil vid hovring"
@@ -237,7 +237,7 @@
     "message": "Verktygsfältsknappar"
   },
   "toolbar_buttons_hint": {
-    "message": "Kontrollerna finns kvar i flikradens sidfot (l?ngst ned i lodr?tt l?ge och i slutet av den v?gr?ta raden). N?r adressf?ltet ?r avst?ngt flyttas bak?t, fram?t och uppdatera hit."
+    "message": "Kontrollerna finns kvar i flikradens sidfot (längst ned i lodrätt läge och i slutet av den vågräta raden). När adressfältet är avstängt flyttas bakåt, framåt och uppdatera hit."
   },
   "collapse_expand_button": {
     "message": "Komprimera/expandera-knapp"
