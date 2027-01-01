@@ -478,6 +478,21 @@
   "add": {
     "message": "Tambah"
   },
+  "options_backup_restore": { "message": "Cadangkan dan pulihkan" },
+  "backup_restore_hint": {
+    "message": "Ekspor file JSON yang berisi tab, folder, pengaturan, dan riwayat halaman terbaru. Mengimpor file akan mengganti data tersimpan add-on saat ini. Simpan file di luar Firefox sebelum menghapus ekstensi."
+  },
+  "export_backup": { "message": "Ekspor cadangan" },
+  "import_backup": { "message": "Impor cadangan" },
+  "backup_import_confirm": {
+    "message": "Mengimpor cadangan ini akan mengganti semua tab, folder, pengaturan, dan riwayat halaman Web Sidebar saat ini. Lanjutkan?"
+  },
+  "backup_export_success": { "message": "Cadangan berhasil diunduh." },
+  "backup_import_success": { "message": "Cadangan berhasil dipulihkan." },
+  "backup_invalid_file": { "message": "File ini bukan cadangan Web Sidebar yang valid." },
+  "backup_operation_error": {
+    "message": "Operasi cadangan gagal. Lihat konsol browser untuk mengetahui detailnya."
+  },
   "back_to_sidebar": {
     "message": "Kembali ke tab Web Sidebar"
   }

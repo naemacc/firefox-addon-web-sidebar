@@ -478,6 +478,21 @@
   "add": {
     "message": "Aggiungi"
   },
+  "options_backup_restore": { "message": "Backup e ripristino" },
+  "backup_restore_hint": {
+    "message": "Esporta un file JSON con schede, cartelle, impostazioni e cronologia recente delle pagine. L'importazione sostituisce i dati attualmente salvati dall'estensione. Conserva il file al di fuori di Firefox prima di rimuovere l'estensione."
+  },
+  "export_backup": { "message": "Esporta backup" },
+  "import_backup": { "message": "Importa backup" },
+  "backup_import_confirm": {
+    "message": "L'importazione di questo backup sostituirà tutte le schede, le cartelle, le impostazioni e la cronologia attuali di Web Sidebar. Continuare?"
+  },
+  "backup_export_success": { "message": "Backup scaricato." },
+  "backup_import_success": { "message": "Backup ripristinato." },
+  "backup_invalid_file": { "message": "Questo file non è un backup valido di Web Sidebar." },
+  "backup_operation_error": {
+    "message": "Operazione di backup non riuscita. Consulta la console del browser per i dettagli."
+  },
   "back_to_sidebar": {
     "message": "Torna alle schede di Web Sidebar"
   }

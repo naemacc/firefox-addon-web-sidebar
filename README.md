@@ -103,6 +103,12 @@ This project is a fork of my earlier Self-Hosted Sidebar. It keeps the tab bar a
 
 To change the shortcut, open `about:addons`, click the gear icon and choose **Manage Extension Shortcuts**.
 
+## Backup and restore
+
+Choose **Export backup** in the popup or Options to download a JSON file containing your tabs, folders, settings and recent page history. Each file has a UTC timestamp in its name. Keep it somewhere safe outside Firefox; removing the extension deletes its locally stored data.
+
+To restore it later, install the extension and choose **Import backup** from the popup or Options. The popup opens the backup controls in Options so the file picker and confirmation stay available. Importing replaces the current Web Sidebar data.
+
 ## Settings
 
 | Setting         | Options                                                                                                                          |
@@ -215,6 +221,8 @@ Files:
 | `frame-nav.js`               | Helper script that reports back/forward state and address, aligns `navigator` for mobile, and adds the return edge tab on Full page tabs. |
 | `sidebar.html`, `sidebar.js` | The sidebar: tab bar, address bar, history menu, add and edit form.                                                                       |
 | `options.html`, `options.js` | The settings page.                                                                                                                        |
+| `popup.html`, `popup.js`     | The toolbar popup, with Options and backup controls.                                                                                      |
+| `backup.js`                  | Shared JSON backup validation, export and restore logic.                                                                                 |
 
 Issues and pull requests are welcome. Please ensure you fork the repository and submit all Pull Requests to the `dev` branch, as this project follows a `dev` -> `main` workflow.
 

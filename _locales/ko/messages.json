@@ -478,6 +478,21 @@
   "add": {
     "message": "추가"
   },
+  "options_backup_restore": { "message": "백업 및 복원" },
+  "backup_restore_hint": {
+    "message": "탭, 폴더, 설정 및 최근 페이지 기록이 포함된 JSON 파일을 내보냅니다. 파일을 가져오면 부가 기능에 현재 저장된 데이터가 대체됩니다. 확장 기능을 제거하기 전에 파일을 Firefox 외부에 보관하세요."
+  },
+  "export_backup": { "message": "백업 내보내기" },
+  "import_backup": { "message": "백업 가져오기" },
+  "backup_import_confirm": {
+    "message": "이 백업을 가져오면 현재 Web Sidebar 탭, 폴더, 설정 및 페이지 기록이 모두 대체됩니다. 계속하시겠습니까?"
+  },
+  "backup_export_success": { "message": "백업을 다운로드했습니다." },
+  "backup_import_success": { "message": "백업을 복원했습니다." },
+  "backup_invalid_file": { "message": "올바른 Web Sidebar 백업 파일이 아닙니다." },
+  "backup_operation_error": {
+    "message": "백업 작업에 실패했습니다. 자세한 내용은 브라우저 콘솔을 확인하세요."
+  },
   "back_to_sidebar": {
     "message": "Web Sidebar 탭으로 돌아가기"
   }

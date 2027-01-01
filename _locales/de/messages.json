@@ -478,6 +478,21 @@
   "add": {
     "message": "Hinzufügen"
   },
+  "options_backup_restore": { "message": "Sichern und wiederherstellen" },
+  "backup_restore_hint": {
+    "message": "Exportiere eine JSON-Datei mit deinen Tabs, Ordnern, Einstellungen und dem Verlauf der zuletzt besuchten Seiten. Beim Import werden die aktuell gespeicherten Daten des Add-ons ersetzt. Speichere die Datei außerhalb von Firefox, bevor du die Erweiterung entfernst."
+  },
+  "export_backup": { "message": "Backup exportieren" },
+  "import_backup": { "message": "Backup importieren" },
+  "backup_import_confirm": {
+    "message": "Beim Import werden alle aktuellen Web Sidebar-Tabs, Ordner, Einstellungen und der Seitenverlauf ersetzt. Fortfahren?"
+  },
+  "backup_export_success": { "message": "Backup heruntergeladen." },
+  "backup_import_success": { "message": "Backup wiederhergestellt." },
+  "backup_invalid_file": { "message": "Diese Datei ist kein gültiges Web Sidebar-Backup." },
+  "backup_operation_error": {
+    "message": "Der Backup-Vorgang ist fehlgeschlagen. Weitere Informationen findest du in der Browserkonsole."
+  },
   "back_to_sidebar": {
     "message": "Zurück zu den Tabs der Web Sidebar"
   }

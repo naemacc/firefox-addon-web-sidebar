@@ -478,6 +478,21 @@
   "add": {
     "message": "Adicionar"
   },
+  "options_backup_restore": { "message": "Backup e restauração" },
+  "backup_restore_hint": {
+    "message": "Exporte um arquivo JSON com suas abas, pastas, configurações e histórico recente de páginas. A importação substitui os dados salvos atuais da extensão. Guarde o arquivo fora do Firefox antes de remover a extensão."
+  },
+  "export_backup": { "message": "Exportar backup" },
+  "import_backup": { "message": "Importar backup" },
+  "backup_import_confirm": {
+    "message": "A importação deste backup substituirá todas as abas, pastas, configurações e o histórico de páginas atuais do Web Sidebar. Continuar?"
+  },
+  "backup_export_success": { "message": "Backup baixado." },
+  "backup_import_success": { "message": "Backup restaurado." },
+  "backup_invalid_file": { "message": "Este não é um arquivo de backup válido do Web Sidebar." },
+  "backup_operation_error": {
+    "message": "A operação de backup falhou. Consulte o console do navegador para mais detalhes."
+  },
   "back_to_sidebar": {
     "message": "Voltar às abas da Web Sidebar"
   }

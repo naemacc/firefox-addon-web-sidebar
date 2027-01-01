@@ -478,6 +478,21 @@
   "add": {
     "message": "追加"
   },
+  "options_backup_restore": { "message": "バックアップと復元" },
+  "backup_restore_hint": {
+    "message": "タブ、フォルダー、設定、最近のページ履歴を含む JSON ファイルをエクスポートします。インポートすると、アドオンに現在保存されているデータが置き換わります。拡張機能を削除する前に、ファイルを Firefox の外に保存してください。"
+  },
+  "export_backup": { "message": "バックアップをエクスポート" },
+  "import_backup": { "message": "バックアップをインポート" },
+  "backup_import_confirm": {
+    "message": "このバックアップをインポートすると、Web Sidebar の現在のタブ、フォルダー、設定、ページ履歴がすべて置き換わります。続行しますか？"
+  },
+  "backup_export_success": { "message": "バックアップをダウンロードしました。" },
+  "backup_import_success": { "message": "バックアップを復元しました。" },
+  "backup_invalid_file": { "message": "有効な Web Sidebar バックアップファイルではありません。" },
+  "backup_operation_error": {
+    "message": "バックアップ処理に失敗しました。詳細はブラウザーコンソールを確認してください。"
+  },
   "back_to_sidebar": {
     "message": "Web Sidebarタブに戻る"
   }

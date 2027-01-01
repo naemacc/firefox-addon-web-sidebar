@@ -478,6 +478,21 @@
   "add": {
     "message": "Lägg till"
   },
+  "options_backup_restore": { "message": "Säkerhetskopiera och återställ" },
+  "backup_restore_hint": {
+    "message": "Exportera en JSON-fil med dina flikar, mappar, inställningar och senaste sidhistorik. När du importerar en fil ersätts tilläggets aktuella sparade data. Spara filen utanför Firefox innan du tar bort tillägget."
+  },
+  "export_backup": { "message": "Exportera säkerhetskopia" },
+  "import_backup": { "message": "Importera säkerhetskopia" },
+  "backup_import_confirm": {
+    "message": "Om du importerar den här säkerhetskopian ersätts alla aktuella flikar, mappar, inställningar och sidhistorik i Web Sidebar. Fortsätta?"
+  },
+  "backup_export_success": { "message": "Säkerhetskopian har laddats ned." },
+  "backup_import_success": { "message": "Säkerhetskopian har återställts." },
+  "backup_invalid_file": { "message": "Filen är inte en giltig Web Sidebar-säkerhetskopia." },
+  "backup_operation_error": {
+    "message": "Säkerhetskopieringen misslyckades. Se webbläsarkonsolen för mer information."
+  },
   "back_to_sidebar": {
     "message": "Tillbaka till Web Sidebar-flikar"
   }

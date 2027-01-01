@@ -470,6 +470,21 @@
   "add": {
     "message": "新增"
   },
+  "options_backup_restore": { "message": "備份與還原" },
+  "backup_restore_hint": {
+    "message": "匯出包含分頁、資料夾、設定和最近瀏覽頁面記錄的 JSON 檔案。匯入檔案會取代擴充套件目前儲存的資料。移除擴充套件前，請將檔案保存在 Firefox 之外。"
+  },
+  "export_backup": { "message": "匯出備份" },
+  "import_backup": { "message": "匯入備份" },
+  "backup_import_confirm": {
+    "message": "匯入此備份將取代 Web Sidebar 目前的所有分頁、資料夾、設定和頁面記錄。要繼續嗎？"
+  },
+  "backup_export_success": { "message": "備份已下載。" },
+  "backup_import_success": { "message": "備份已還原。" },
+  "backup_invalid_file": { "message": "這不是有效的 Web Sidebar 備份檔案。" },
+  "backup_operation_error": {
+    "message": "備份作業失敗。請查看瀏覽器主控台以取得詳細資訊。"
+  },
   "back_to_sidebar": {
     "message": "返回 Web Sidebar 分頁"
   },

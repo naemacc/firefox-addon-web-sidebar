@@ -336,9 +336,17 @@ function scheduleRender() {
   });
 }
 browser.storage.onChanged.addListener((changes, area) => {
-  // the page history is saved often and needs no re-render
-  if (area === "local" && Object.keys(changes).some((k) => k !== "history"))
-    scheduleRender();
+  if (area !== "local") return;
+  if (changes.history) {
+    const history = changes.history.newValue;
+    hist =
+      history && typeof history === "object" && !Array.isArray(history)
+        ? history
+        : {};
+    if (!hmenu.hidden) openHistory();
+  }
+  // The page history is saved often and does not need a full sidebar render.
+  if (Object.keys(changes).some((key) => key !== "history")) scheduleRender();
 });
 
 /* ---------- layout: compact + hover ---------- */

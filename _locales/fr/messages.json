@@ -478,6 +478,21 @@
   "add": {
     "message": "Ajouter"
   },
+  "options_backup_restore": { "message": "Sauvegarde et restauration" },
+  "backup_restore_hint": {
+    "message": "Exportez un fichier JSON contenant vos onglets, dossiers, paramètres et l'historique récent des pages. L'importation remplace les données actuellement enregistrées par l'extension. Conservez ce fichier en dehors de Firefox avant de supprimer l'extension."
+  },
+  "export_backup": { "message": "Exporter la sauvegarde" },
+  "import_backup": { "message": "Importer une sauvegarde" },
+  "backup_import_confirm": {
+    "message": "L'importation de cette sauvegarde remplacera tous les onglets, dossiers, paramètres et l'historique actuels de Web Sidebar. Continuer ?"
+  },
+  "backup_export_success": { "message": "Sauvegarde téléchargée." },
+  "backup_import_success": { "message": "Sauvegarde restaurée." },
+  "backup_invalid_file": { "message": "Ce fichier n'est pas une sauvegarde Web Sidebar valide." },
+  "backup_operation_error": {
+    "message": "L'opération a échoué. Consultez la console du navigateur pour plus de détails."
+  },
   "back_to_sidebar": {
     "message": "Retour aux onglets de Web Sidebar"
   }

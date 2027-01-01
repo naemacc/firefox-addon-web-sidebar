@@ -21,6 +21,7 @@ document.documentElement.lang = browser.i18n.getUILanguage().replace("-", "_");
 for (const el of document.querySelectorAll("[data-i18n]")) {
   el.textContent = i18n(el.dataset.i18n);
 }
+
 const form = document.getElementById("f");
 const $ = (id) => document.getElementById(id);
 const radios = (name) => [...form.querySelectorAll(`input[name="${name}"]`)];
@@ -116,5 +117,48 @@ form.addEventListener("change", (e) => {
 browser.storage.onChanged.addListener((_c, area) => {
   if (area === "local") load();
 });
+
+const backupStatus = $("backupStatus");
+function showBackupStatus(message, isError = false) {
+  backupStatus.textContent = i18n(message);
+  backupStatus.setAttribute("role", isError ? "alert" : "status");
+  backupStatus.hidden = false;
+}
+
+$("exportBackup").addEventListener("click", async () => {
+  try {
+    await window.WebSidebarBackup.exportBackup();
+    showBackupStatus("backup_export_success");
+  } catch (error) {
+    console.error("Could not export Web Sidebar backup", error);
+    showBackupStatus("backup_operation_error", true);
+  }
+});
+
+const backupFile = $("backupFile");
+$("chooseBackup").addEventListener("click", () => backupFile.click());
+backupFile.addEventListener("change", async () => {
+  const file = backupFile.files[0];
+  if (!file) return;
+  try {
+    const restored = await window.WebSidebarBackup.importBackup(
+      file,
+      i18n("backup_import_confirm"),
+    );
+    if (restored) showBackupStatus("backup_import_success");
+  } catch (error) {
+    console.error("Could not import Web Sidebar backup", error);
+    showBackupStatus(
+      error instanceof window.WebSidebarBackup.InvalidBackupError
+        ? "backup_invalid_file"
+        : "backup_operation_error",
+      true,
+    );
+  } finally {
+    backupFile.value = "";
+  }
+});
+
+if (location.hash === "#backupHeading") $("chooseBackup").focus();
 
 load();

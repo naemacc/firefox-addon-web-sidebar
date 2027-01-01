@@ -478,6 +478,21 @@
   "add": {
     "message": "Thêm"
   },
+  "options_backup_restore": { "message": "Sao lưu và khôi phục" },
+  "backup_restore_hint": {
+    "message": "Xuất tệp JSON chứa các thẻ, thư mục, cài đặt và lịch sử trang gần đây của bạn. Nhập tệp sẽ thay thế dữ liệu hiện được lưu của tiện ích. Hãy lưu tệp bên ngoài Firefox trước khi gỡ tiện ích."
+  },
+  "export_backup": { "message": "Xuất bản sao lưu" },
+  "import_backup": { "message": "Nhập bản sao lưu" },
+  "backup_import_confirm": {
+    "message": "Nhập bản sao lưu này sẽ thay thế tất cả thẻ, thư mục, cài đặt và lịch sử trang hiện tại của Web Sidebar. Bạn có muốn tiếp tục không?"
+  },
+  "backup_export_success": { "message": "Đã tải bản sao lưu xuống." },
+  "backup_import_success": { "message": "Đã khôi phục bản sao lưu." },
+  "backup_invalid_file": { "message": "Đây không phải là tệp sao lưu Web Sidebar hợp lệ." },
+  "backup_operation_error": {
+    "message": "Thao tác sao lưu không thành công. Xem bảng điều khiển của trình duyệt để biết chi tiết."
+  },
   "back_to_sidebar": {
     "message": "Quay lại thẻ Web Sidebar"
   }

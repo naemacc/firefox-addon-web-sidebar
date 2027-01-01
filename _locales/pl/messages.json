@@ -478,6 +478,21 @@
   "add": {
     "message": "Dodaj"
   },
+  "options_backup_restore": { "message": "Kopia zapasowa i przywracanie" },
+  "backup_restore_hint": {
+    "message": "Wyeksportuj plik JSON zawierający karty, foldery, ustawienia i historię ostatnio odwiedzonych stron. Import pliku zastępuje aktualnie zapisane dane dodatku. Przed usunięciem rozszerzenia zachowaj plik poza Firefoksem."
+  },
+  "export_backup": { "message": "Eksportuj kopię zapasową" },
+  "import_backup": { "message": "Importuj kopię zapasową" },
+  "backup_import_confirm": {
+    "message": "Import tej kopii zastąpi wszystkie bieżące karty, foldery, ustawienia i historię stron Web Sidebar. Kontynuować?"
+  },
+  "backup_export_success": { "message": "Pobrano kopię zapasową." },
+  "backup_import_success": { "message": "Przywrócono kopię zapasową." },
+  "backup_invalid_file": { "message": "Ten plik nie jest prawidłową kopią zapasową Web Sidebar." },
+  "backup_operation_error": {
+    "message": "Operacja tworzenia kopii zapasowej nie powiodła się. Szczegóły znajdziesz w konsoli przeglądarki."
+  },
   "back_to_sidebar": {
     "message": "Wróć do kart Web Sidebar"
   }

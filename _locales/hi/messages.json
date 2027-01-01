@@ -478,6 +478,21 @@
   "add": {
     "message": "जोड़ें"
   },
+  "options_backup_restore": { "message": "बैकअप और पुनर्स्थापना" },
+  "backup_restore_hint": {
+    "message": "अपने टैब, फ़ोल्डर, सेटिंग और हाल ही में देखे गए पेजों के इतिहास वाली JSON फ़ाइल निर्यात करें। फ़ाइल आयात करने पर ऐड-ऑन का मौजूदा सहेजा गया डेटा बदल जाएगा। एक्सटेंशन हटाने से पहले फ़ाइल को Firefox के बाहर सुरक्षित रखें।"
+  },
+  "export_backup": { "message": "बैकअप निर्यात करें" },
+  "import_backup": { "message": "बैकअप आयात करें" },
+  "backup_import_confirm": {
+    "message": "यह बैकअप आयात करने पर Web Sidebar के सभी मौजूदा टैब, फ़ोल्डर, सेटिंग और पेज इतिहास बदल जाएंगे। जारी रखें?"
+  },
+  "backup_export_success": { "message": "बैकअप डाउनलोड हो गया।" },
+  "backup_import_success": { "message": "बैकअप पुनर्स्थापित हो गया।" },
+  "backup_invalid_file": { "message": "यह मान्य Web Sidebar बैकअप फ़ाइल नहीं है।" },
+  "backup_operation_error": {
+    "message": "बैकअप प्रक्रिया विफल हुई। अधिक जानकारी के लिए ब्राउज़र कंसोल देखें।"
+  },
   "back_to_sidebar": {
     "message": "Web Sidebar टैब पर वापस जाएँ"
   }

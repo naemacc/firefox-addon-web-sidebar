@@ -222,5 +222,20 @@
   "delete_folder_close_tabs": { "message": "Delete folder and close tabs" },
   "edit_tab": { "message": "Edit tab" },
   "add": { "message": "Add" },
+  "options_backup_restore": { "message": "Backup and restore" },
+  "backup_restore_hint": {
+    "message": "Export a JSON file containing your tabs, folders, settings, and recent page history. Importing a file replaces the add-on's current saved data. Keep the file somewhere outside Firefox before removing the extension."
+  },
+  "export_backup": { "message": "Export backup" },
+  "import_backup": { "message": "Import backup" },
+  "backup_import_confirm": {
+    "message": "Importing this backup will replace all current Web Sidebar tabs, folders, settings, and page history. Continue?"
+  },
+  "backup_export_success": { "message": "Backup downloaded." },
+  "backup_import_success": { "message": "Backup restored." },
+  "backup_invalid_file": { "message": "This is not a valid Web Sidebar backup file." },
+  "backup_operation_error": {
+    "message": "The backup operation failed. See the browser console for details."
+  },
   "back_to_sidebar": { "message": "Back to Web Sidebar tabs" }
 }

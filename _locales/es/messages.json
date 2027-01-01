@@ -478,6 +478,21 @@
   "add": {
     "message": "Añadir"
   },
+  "options_backup_restore": { "message": "Copia de seguridad y restauración" },
+  "backup_restore_hint": {
+    "message": "Exporta un archivo JSON con tus pestañas, carpetas, ajustes e historial reciente de páginas. Al importar un archivo se reemplazan los datos guardados actuales del complemento. Guarda el archivo fuera de Firefox antes de eliminar la extensión."
+  },
+  "export_backup": { "message": "Exportar copia de seguridad" },
+  "import_backup": { "message": "Importar copia de seguridad" },
+  "backup_import_confirm": {
+    "message": "Al importar esta copia se reemplazarán todas las pestañas, carpetas, ajustes e historial de Web Sidebar actuales. ¿Continuar?"
+  },
+  "backup_export_success": { "message": "Copia de seguridad descargada." },
+  "backup_import_success": { "message": "Copia de seguridad restaurada." },
+  "backup_invalid_file": { "message": "Este archivo no es una copia de seguridad válida de Web Sidebar." },
+  "backup_operation_error": {
+    "message": "No se pudo completar la operación. Consulta la consola del navegador para obtener más información."
+  },
   "back_to_sidebar": {
     "message": "Volver a las pestañas de Web Sidebar"
   }

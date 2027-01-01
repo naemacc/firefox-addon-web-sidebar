@@ -478,6 +478,21 @@
   "add": {
     "message": "Ekle"
   },
+  "options_backup_restore": { "message": "Yedekle ve geri yükle" },
+  "backup_restore_hint": {
+    "message": "Sekmelerinizi, klasörlerinizi, ayarlarınızı ve son sayfa geçmişinizi içeren bir JSON dosyasını dışa aktarın. Bir dosyayı içe aktarmak eklentinin mevcut kayıtlı verilerini değiştirir. Eklentiyi kaldırmadan önce dosyayı Firefox dışında saklayın."
+  },
+  "export_backup": { "message": "Yedeği dışa aktar" },
+  "import_backup": { "message": "Yedeği içe aktar" },
+  "backup_import_confirm": {
+    "message": "Bu yedeği içe aktarmak mevcut tüm Web Sidebar sekmelerini, klasörlerini, ayarlarını ve sayfa geçmişini değiştirir. Devam edilsin mi?"
+  },
+  "backup_export_success": { "message": "Yedek indirildi." },
+  "backup_import_success": { "message": "Yedek geri yüklendi." },
+  "backup_invalid_file": { "message": "Bu geçerli bir Web Sidebar yedek dosyası değil." },
+  "backup_operation_error": {
+    "message": "Yedekleme işlemi başarısız oldu. Ayrıntılar için tarayıcı konsoluna bakın."
+  },
   "back_to_sidebar": {
     "message": "Web Sidebar sekmelerine dön"
   }

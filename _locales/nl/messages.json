@@ -478,6 +478,21 @@
   "add": {
     "message": "Toevoegen"
   },
+  "options_backup_restore": { "message": "Back-up en herstel" },
+  "backup_restore_hint": {
+    "message": "Exporteer een JSON-bestand met je tabbladen, mappen, instellingen en recente paginageschiedenis. Bij het importeren worden de huidige opgeslagen gegevens van de add-on vervangen. Bewaar het bestand buiten Firefox voordat je de extensie verwijdert."
+  },
+  "export_backup": { "message": "Back-up exporteren" },
+  "import_backup": { "message": "Back-up importeren" },
+  "backup_import_confirm": {
+    "message": "Als je deze back-up importeert, worden alle huidige Web Sidebar-tabbladen, mappen, instellingen en paginageschiedenis vervangen. Doorgaan?"
+  },
+  "backup_export_success": { "message": "Back-up gedownload." },
+  "backup_import_success": { "message": "Back-up hersteld." },
+  "backup_invalid_file": { "message": "Dit is geen geldig Web Sidebar-back-upbestand." },
+  "backup_operation_error": {
+    "message": "De back-up is mislukt. Bekijk de browserconsole voor meer informatie."
+  },
   "back_to_sidebar": {
     "message": "Terug naar de tabbladen van Web Sidebar"
   }

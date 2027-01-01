@@ -59,6 +59,18 @@
       input {
         accent-color: #6c8cff;
       }
+      .backup-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .backup-actions button {
+        padding: 6px 10px;
+        font: inherit;
+      }
+      #backupStatus {
+        margin: 8px 0 0;
+      }
       [hidden] {
         display: none !important;
       }
@@ -336,6 +348,33 @@
       </fieldset>
     </form>
 
+    <section aria-labelledby="backupHeading">
+      <h2 id="backupHeading" data-i18n="options_backup_restore">
+        Backup and restore
+      </h2>
+      <p class="hint" data-i18n="backup_restore_hint">
+        Export a JSON file containing your tabs, folders, settings, and recent
+        page history. Importing a file replaces the add-on's current saved data.
+        Keep the file somewhere outside Firefox before removing the extension.
+      </p>
+      <div class="backup-actions">
+        <button id="exportBackup" type="button" data-i18n="export_backup">
+          Export backup
+        </button>
+        <button id="chooseBackup" type="button" data-i18n="import_backup">
+          Import backup
+        </button>
+        <input
+          id="backupFile"
+          type="file"
+          accept="application/json,.json"
+          hidden
+        />
+      </div>
+      <p id="backupStatus" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <script src="backup.js"></script>
     <script src="options.js"></script>
   </body>
 </html>
