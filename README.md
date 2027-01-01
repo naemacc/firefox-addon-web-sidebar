@@ -124,15 +124,6 @@ The mobile site and full page switches are per tab, so they live in each tab's a
 
 Settings that have no effect for your current combination are greyed out.
 
-## What's new in 1.9.0
-
-- Horizontal tab and address bars can be placed independently at the top or bottom. Same-edge auto-hide reveals the bars together; opposite-edge bars use independent hover zones. Float and Push work from either edge, and bottom-edge history menus, forms and tab context menus open upward.
-- Horizontal width allocation gives Regular tabs usable room for names and keeps Essentials spacing comfortable. Pinned and Essential tabs remain icon-only when changing the Regular tab display.
-- Vertical Favicon-only mode uses the compact strip and disables compact/expand/collapse controls that no longer apply.
-- Empty folder names leave only the folder icon visible while retaining **Folder** in the tooltip, accessible label and **Move to** menus.
-- Back and Forward state stays synchronized across regular, pinned and Essential tabs, including cross-origin navigation and single-page-app history.
-- Firefox's sidebar top document is recognized even when it omits `frameId`, so the Full-page exit edge tab works without closing and reopening the sidebar. Mobile site mode is disabled while Full-page mode is active.
-
 > Firefox decides which side of the window the sidebar is on. "Tab bar side" moves the tabs inside the panel. To move the whole sidebar, use Firefox's own sidebar settings.
 
 ## Translations
