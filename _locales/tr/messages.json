@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Bu sekme çerçeve içinde değil, tam sayfa olarak açılır."
   },
+  "frame_load_failed": { "message": "Bu sayfa yüklenemedi" },
+  "frame_error_code": { "message": "Hata kodu" },
+  "frame_retrying": { "message": "Yeniden deneniyor…" },
   "open_full_page": {
     "message": "Tam sayfa aç"
   },

@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Ta karta otwiera się jako pełna strona, a nie wewnątrz ramki."
   },
+  "frame_load_failed": { "message": "Nie można wczytać tej strony" },
+  "frame_error_code": { "message": "Kod błędu" },
+  "frame_retrying": { "message": "Ponawianie próby…" },
   "open_full_page": {
     "message": "Otwórz pełną stronę"
   },

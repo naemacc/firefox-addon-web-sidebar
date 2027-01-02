@@ -59,6 +59,9 @@
   "direct_prompt": {
     "message": "此分頁會以整頁方式開啟，而不是在框架中開啟。"
   },
+  "frame_load_failed": { "message": "無法載入此頁面" },
+  "frame_error_code": { "message": "錯誤碼" },
+  "frame_retrying": { "message": "正在重試…" },
   "open_full_page": {
     "message": "開啟整頁"
   },

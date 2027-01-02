@@ -120,6 +120,12 @@ const app = $("app");
 const slot = $("slot");
 const rail = $("rail");
 const frames = $("frames");
+const frameError = $("frame-error");
+const frameErrorUrl = $("frame-error-url");
+const frameErrorCodeLine = $("frame-error-code-line");
+const frameErrorCode = $("frame-error-code");
+const frameErrorState = $("frame-error-state");
+const frameErrorRetry = $("frame-error-retry");
 const emptyEl = $("empty");
 const form = $("form");
 const formTitle = $("formTitle");
@@ -148,6 +154,8 @@ const fPreview = $("fPreview");
 
 const made = new Map(); // tab id -> iframe, kept alive between switches. No entry = unloaded tab
 const navInfo = new Map(); // tab id -> history info reported by frame-nav.js
+const frameErrors = new Map(); // tab id -> failed request
+const navigationSeq = new Map(); // tab id -> latest pending frame navigation
 const iconCache = new Map(); // page url -> icon url
 
 let model = { tabs: [], folders: [], activeId: null, ...DEFAULTS };
@@ -584,16 +592,23 @@ $("settings").onclick = () => browser.runtime.openOptionsPage();
 // the frame's first URL beforehand, see background.js) and that frame-nav.js recognises by name.
 const MOBILE_NAME = "ssb-mobile";
 
-function startFrame(f, url, mobile) {
-  // Tell the background script which frame is about to load, then load it. If the message
-  // cannot be delivered the page still loads, just without the mobile identity.
-  Promise.resolve(browser.runtime.sendMessage({ ssb: "expect", url, mobile }))
+function expectFrame(id, url, mobile) {
+  // Register the upcoming request so the background script can track its frame and mobile mode.
+  return Promise.resolve(
+    browser.runtime.sendMessage({ ssb: "expect", id, url, mobile }),
+  )
     .catch((err) => {
       console.debug("Could not register frame navigation", url, err);
-    })
-    .then(() => {
-      if (f.isConnected && f.dataset.url === url) f.src = url;
     });
+}
+
+function startFrame(id, f, url, mobile) {
+  const seq = (navigationSeq.get(id) || 0) + 1;
+  navigationSeq.set(id, seq);
+  expectFrame(id, url, mobile).then(() => {
+    if (f.isConnected && made.get(id) === f && navigationSeq.get(id) === seq)
+      f.src = url;
+  });
 }
 
 // Full-page mode does not support Mobile site mode, so clear any old marker before navigating.
@@ -602,10 +617,24 @@ function goDirect(url) {
   location.replace(url);
 }
 
+function updateFrameError(id) {
+  if (id !== model.activeId) return;
+  const error = frameErrors.get(id);
+  const f = made.get(id);
+  if (f) f.classList.toggle("hidden", !!error);
+  frameError.hidden = !error;
+  frameErrorUrl.textContent = error?.url || "";
+  frameErrorCode.textContent = error?.error || "";
+  frameErrorCodeLine.hidden = !error?.error;
+  frameErrorState.hidden = !error?.retrying;
+  frameErrorRetry.disabled = error?.retrying === true;
+}
+
 function show(tab) {
   directPrompt.hidden = tab.direct !== true;
   if (tab.direct) {
     for (const fr of made.values()) fr.classList.add("hidden");
+    frameError.hidden = true;
     return;
   }
   let f = made.get(tab.id);
@@ -614,6 +643,7 @@ function show(tab) {
     f.remove();
     made.delete(tab.id);
     navInfo.delete(tab.id);
+    frameErrors.delete(tab.id);
     f = null;
   }
   if (!f) {
@@ -644,13 +674,18 @@ function show(tab) {
     frames.appendChild(f);
     made.set(tab.id, f);
     navInfo.set(tab.id, newInfo());
-    startFrame(f, tab.url, tab.mobile === true);
+    startFrame(tab.id, f, tab.url, tab.mobile === true);
   } else if (f.dataset.url !== tab.url) {
     f.dataset.url = tab.url;
     navInfo.set(tab.id, newInfo());
-    f.src = tab.url;
+    goFrame(tab.id, f, tab.url, false);
   }
-  for (const [id, fr] of made) fr.classList.toggle("hidden", id !== tab.id);
+  for (const [id, fr] of made)
+    fr.classList.toggle(
+      "hidden",
+      id !== tab.id || (id === tab.id && frameErrors.has(id)),
+    );
+  updateFrameError(tab.id);
 }
 
 /* ---------- Back / Forward / Reload ---------- */
@@ -772,6 +807,7 @@ window.addEventListener("message", (e) => {
   }
   const url = String(m.url || "");
   if (info.expect !== null && url === info.url && url !== info.expect) return;
+  const hadError = frameErrors.delete(m.id);
   const prevUrl = info.url;
   const prevIndex = info.index;
   info.url = url;
@@ -786,6 +822,35 @@ window.addEventListener("message", (e) => {
   }
   if (info.url) track(info, info.url, prevUrl, prevIndex);
   if (m.id === model.activeId) {
+    if (hadError) {
+      updateFrameError(m.id);
+    }
+    updateNav();
+    updateAddr();
+  }
+});
+
+browser.runtime.onMessage.addListener((m) => {
+  if (
+    !m ||
+    m.ssb !== "frameError" ||
+    typeof m.id !== "string" ||
+    !made.has(m.id) ||
+    !model.tabs.some((t) => t.id === m.id)
+  )
+    return;
+  frameErrors.set(m.id, {
+    url: String(m.url || ""),
+    error: String(m.error || ""),
+    retrying: false,
+  });
+  const info = navInfo.get(m.id);
+  if (info) {
+    info.url = String(m.url || "");
+    info.live = false;
+  }
+  if (m.id === model.activeId) {
+    updateFrameError(m.id);
     updateNav();
     updateAddr();
   }
@@ -821,19 +886,37 @@ function step(dir) {
   info.index = -1;
   info.length = 0;
   info.base = -1;
-  goFrame(f, info.expect, true);
+  goFrame(id, f, info.expect, true);
   updateNav();
 }
 
 // Navigate a tab's frame. "replace" swaps the current history entry instead of adding one, which
 // is what reload and the Back/Forward fallback need (a plain src change would add a phantom entry).
-function goFrame(f, url, replace) {
-  try {
-    if (replace) f.contentWindow.location.replace(url);
-    else f.contentWindow.location.href = url;
-  } catch {
-    f.src = url;
+function goFrame(id, f, url, replace) {
+  const error = frameErrors.get(id);
+  if (error) {
+    frameErrors.set(id, {
+      ...error,
+      url,
+      error: error.url === url ? error.error : "",
+      retrying: true,
+    });
+    updateFrameError(id);
+  } else if (id === model.activeId) {
+    updateFrameError(id);
   }
+  const seq = (navigationSeq.get(id) || 0) + 1;
+  navigationSeq.set(id, seq);
+  const mobile = model.tabs.find((t) => t.id === id)?.mobile === true;
+  expectFrame(id, url, mobile).then(() => {
+    if (made.get(id) !== f || navigationSeq.get(id) !== seq) return;
+    try {
+      if (replace) f.contentWindow.location.replace(url);
+      else f.contentWindow.location.href = url;
+    } catch {
+      f.src = url;
+    }
+  });
 }
 
 // hard = like Ctrl+F5: the page and the files it loaded are fetched again, ignoring the cache.
@@ -842,9 +925,11 @@ function reloadTab(id, hard) {
   const t = model.tabs.find((x) => x.id === id);
   if (!f || !t) return select(id);
   const info = navInfo.get(id);
-  if (info?.live)
+  const error = frameErrors.get(id);
+  if (error) goFrame(id, f, error.url, true);
+  else if (info?.live)
     f.contentWindow.postMessage({ ssb: "reload", hard: hard === true }, "*"); // no new entry
-  else goFrame(f, info?.url || t.url, true);
+  else goFrame(id, f, info?.url || t.url, true);
   if (hard) toast(i18n("hard_reload_clearing"));
 }
 
@@ -902,6 +987,8 @@ async function clearSiteData(id) {
     f.remove();
     made.delete(id);
     navInfo.delete(id);
+    frameErrors.delete(id);
+    navigationSeq.delete(id);
   }
   await new Promise((r) => setTimeout(r, 400));
   scheduleRender();
@@ -909,6 +996,7 @@ async function clearSiteData(id) {
 
 $("back").onclick = () => step("back");
 $("forward").onclick = () => step("forward");
+$("frame-error-retry").onclick = () => reloadTab(model.activeId);
 // Shift+click or right-click on Reload for hard reload or clearing site data.
 $("reload").onclick = (e) => reloadTab(model.activeId, e.shiftKey);
 $("reload").oncontextmenu = (e) => {
@@ -947,6 +1035,8 @@ async function render() {
       f.remove();
       made.delete(id);
       navInfo.delete(id);
+      frameErrors.delete(id);
+      navigationSeq.delete(id);
     }
   }
 
@@ -1452,6 +1542,19 @@ function unloadNeighbour(id) {
   );
 }
 
+function closeNeighbour(id) {
+  const list = orderedTabs();
+  const i = list.findIndex((t) => t.id === id);
+  if (i < 0) return null;
+  for (let distance = 1; distance < list.length; distance++) {
+    const next = list[i + distance];
+    const previous = list[i - distance];
+    if (next && made.has(next.id)) return next;
+    if (previous && made.has(previous.id)) return previous;
+  }
+  return list[i + 1] || list[i - 1] || null;
+}
+
 async function unloadTab(id) {
   const f = made.get(id);
   if (!f) return;
@@ -1470,7 +1573,7 @@ async function closeTab(id) {
   if (i < 0 || model.tabs[i].kind !== "regular") return;
   const tabs = model.tabs.filter((t) => t.id !== id);
   let active = model.activeId;
-  if (id === active) active = (tabs[i] || tabs[i - 1])?.id ?? null;
+  if (id === active) active = closeNeighbour(id)?.id ?? null;
   closePanel();
   await browser.storage.local.set({ tabs, active });
 }
@@ -1555,7 +1658,7 @@ async function navigateTo(raw) {
   if (!f) return goDirect(u.href); // full-page tab
   const granted = await hasHostAccess(u);
   if (model.activeId !== active.id || made.get(active.id) !== f) return;
-  goFrame(f, u.href, false);
+  goFrame(active.id, f, u.href, false);
   if (!granted) toast(i18n("host_access_denied", [u.hostname]));
 }
 
@@ -1578,8 +1681,9 @@ async function hasHostAccess(u) {
 }
 
 function goTo(url) {
-  const f = made.get(model.activeId);
-  if (f) goFrame(f, url, false);
+  const id = model.activeId;
+  const f = made.get(id);
+  if (f) goFrame(id, f, url, false);
 }
 
 addr.addEventListener("focus", () => {

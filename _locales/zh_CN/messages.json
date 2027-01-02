@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "此标签页以整页方式打开，而不是在框架中打开。"
   },
+  "frame_load_failed": { "message": "无法加载此页面" },
+  "frame_error_code": { "message": "错误代码" },
+  "frame_retrying": { "message": "正在重试…" },
   "open_full_page": {
     "message": "打开整页"
   },

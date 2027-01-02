@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Tab ini dibuka sebagai halaman penuh, bukan di dalam bingkai."
   },
+  "frame_load_failed": { "message": "Halaman ini tidak dapat dimuat" },
+  "frame_error_code": { "message": "Kode kesalahan" },
+  "frame_retrying": { "message": "Mencoba lagi…" },
   "open_full_page": {
     "message": "Buka halaman penuh"
   },

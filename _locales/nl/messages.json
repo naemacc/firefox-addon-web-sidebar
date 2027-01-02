@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Dit tabblad wordt als volledige pagina geopend, niet in een frame."
   },
+  "frame_load_failed": { "message": "Deze pagina kan niet worden geladen" },
+  "frame_error_code": { "message": "Foutcode" },
+  "frame_retrying": { "message": "Opnieuw proberen…" },
   "open_full_page": {
     "message": "Volledige pagina openen"
   },

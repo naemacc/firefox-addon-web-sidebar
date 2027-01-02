@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Dieser Tab öffnet sich als vollständige Seite, nicht in einem Rahmen."
   },
+  "frame_load_failed": { "message": "Diese Seite konnte nicht geladen werden" },
+  "frame_error_code": { "message": "Fehlercode" },
+  "frame_retrying": { "message": "Wird erneut versucht…" },
   "open_full_page": {
     "message": "Vollständige Seite öffnen"
   },

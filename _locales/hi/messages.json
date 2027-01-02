@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "यह टैब फ़्रेम के अंदर नहीं, पूरे पृष्ठ के रूप में खुलता है।"
   },
+  "frame_load_failed": { "message": "यह पृष्ठ लोड नहीं हो सका" },
+  "frame_error_code": { "message": "त्रुटि कोड" },
+  "frame_retrying": { "message": "फिर से कोशिश की जा रही है…" },
   "open_full_page": {
     "message": "पूरा पृष्ठ खोलें"
   },

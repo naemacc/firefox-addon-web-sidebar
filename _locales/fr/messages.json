@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Cet onglet s’ouvre comme une page complète, pas dans une fenêtre intégrée."
   },
+  "frame_load_failed": { "message": "Impossible de charger cette page" },
+  "frame_error_code": { "message": "Code d’erreur" },
+  "frame_retrying": { "message": "Nouvelle tentative…" },
   "open_full_page": {
     "message": "Ouvrir la page complète"
   },

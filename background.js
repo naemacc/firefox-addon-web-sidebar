@@ -43,12 +43,12 @@ function allowEmbedding(details) {
 
 // ---------- mobile site ----------
 // A tab set to "Mobile site" has its frame sent with a Firefox-on-Android User-Agent.
-// Before loading a frame, the sidebar says which URL it is about to load and whether it should be
-// mobile ("expect"). The first request that matches, coming from a direct child frame of the
-// sidebar page, claims that note, and from then on the frame (and any frames inside it) is
-// treated as mobile or not, whatever it navigates to.
+// Before loading a frame, the sidebar says which URL and tab it belongs to, and whether it should
+// be mobile ("expect"). The first request that matches, coming from a direct child frame of the
+// sidebar page, claims that note. The frame id then identifies failed navigations for that tab.
 const frameMobile = new Map(); // frameId -> boolean
-let pending = []; // [{ url, mobile, t }]
+const frameTabs = new Map(); // frameId -> sidebar tab id
+let pending = []; // [{ url, mobile, id, t }]
 const PENDING_MS = 15000;
 const FF_VERSION = /Firefox\/(\d+)/.exec(navigator.userAgent)?.[1] || "142";
 const MOBILE_UA = `Mozilla/5.0 (Android 14; Mobile; rv:${FF_VERSION}.0) Gecko/${FF_VERSION}.0 Firefox/${FF_VERSION}.0`;
@@ -72,22 +72,6 @@ function inSidebar(details) {
 
 function applyMobile(details) {
   let on = frameMobile.get(details.frameId);
-  if (
-    on === undefined &&
-    details.type === "sub_frame" &&
-    details.parentFrameId === 0 &&
-    inSidebar(details)
-  ) {
-    const now = Date.now();
-    pending = pending.filter((p) => now - p.t < PENDING_MS);
-    const i = pending.findIndex((p) => p.url === normUrl(details.url));
-    if (i >= 0) {
-      on = pending[i].mobile;
-      pending.splice(i, 1);
-      if (frameMobile.size > 500) frameMobile.clear();
-      frameMobile.set(details.frameId, on);
-    }
-  }
   if (!on && details.frameAncestors)
     on = details.frameAncestors.some(
       (a) => frameMobile.get(a.frameId) === true,
@@ -98,6 +82,37 @@ function applyMobile(details) {
       h.name.toLowerCase() === "user-agent" ? { ...h, value: MOBILE_UA } : h,
     ),
   };
+}
+
+function identifyFrame(details) {
+  if (
+    details.type !== "sub_frame" ||
+    details.parentFrameId !== 0 ||
+    !inSidebar(details)
+  )
+    return;
+  const now = Date.now();
+  pending = pending.filter((p) => now - p.t < PENDING_MS);
+  const i = pending.findIndex((p) => p.url === normUrl(details.url));
+  if (i < 0) return;
+  const [request] = pending.splice(i, 1);
+  if (frameMobile.size > 500) frameMobile.clear();
+  if (frameTabs.size > 500) frameTabs.clear();
+  frameMobile.set(details.frameId, request.mobile);
+  frameTabs.set(details.frameId, request.id);
+}
+
+function reportFrameError(details) {
+  const id = frameTabs.get(details.frameId);
+  if (!id) return;
+  browser.runtime
+    .sendMessage({
+      ssb: "frameError",
+      id,
+      url: details.url,
+      error: details.error,
+    })
+    .catch((err) => console.debug("Could not report frame load error", err));
 }
 
 // ---------- framing-check patches ----------
@@ -135,6 +150,8 @@ const PATCHES = [
 const PATCH_DEBUG = false; // true: log every patched script in this background page's console
 const PATCH_QUICK = /window\s*\.\s*(top|parent)/; // cheap test before running the patterns
 let patchListener = null;
+let frameNavigationListener = null;
+let frameErrorListener = null;
 
 function patchScript(details) {
   if (!inSidebar(details)) return {};
@@ -204,15 +221,18 @@ browser.runtime.onMessage.addListener((m, sender) => {
     return;
   if (m.ssb === "reset") {
     frameMobile.clear();
+    frameTabs.clear();
     pending = [];
     return Promise.resolve();
   }
   if (m.ssb === "expect" && typeof m.url === "string") {
+    if (typeof m.id !== "string") return;
     // wait for any permission change to finish registering, so the first load is covered too
     return queue.then(() => {
       pending.push({
         url: normUrl(m.url),
         mobile: m.mobile === true,
+        id: m.id,
         t: Date.now(),
       });
     });
@@ -235,6 +255,14 @@ async function register() {
     browser.webRequest.onBeforeRequest.removeListener(patchListener);
     patchListener = null;
   }
+  if (frameNavigationListener) {
+    browser.webRequest.onBeforeRequest.removeListener(frameNavigationListener);
+    frameNavigationListener = null;
+  }
+  if (frameErrorListener) {
+    browser.webRequest.onErrorOccurred.removeListener(frameErrorListener);
+    frameErrorListener = null;
+  }
   if (navScript) {
     try {
       await navScript.unregister();
@@ -242,6 +270,17 @@ async function register() {
     navScript = null;
   }
   if (!urls.length) return;
+
+  frameNavigationListener = identifyFrame;
+  browser.webRequest.onBeforeRequest.addListener(
+    frameNavigationListener,
+    { urls, types: ["sub_frame"], tabId: -1 },
+  );
+  frameErrorListener = reportFrameError;
+  browser.webRequest.onErrorOccurred.addListener(
+    frameErrorListener,
+    { urls, types: ["sub_frame"], tabId: -1 },
+  );
 
   current = allowEmbedding;
   browser.webRequest.onHeadersReceived.addListener(

@@ -1,5 +1,6 @@
 const BACKUP_FORMAT = "web-sidebar-backup";
 const BACKUP_VERSION = 1;
+const DOWNLOAD_URL_REVOKE_DELAY_MS = 60_000;
 const BACKUP_KEYS = [
   "tabs",
   "folders",
@@ -170,11 +171,14 @@ async function exportBackup() {
   document.body.append(link);
   link.click();
   link.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  setTimeout(
+    () => URL.revokeObjectURL(url),
+    DOWNLOAD_URL_REVOKE_DELAY_MS,
+  );
 }
 
 async function importBackup(file, confirmation) {
-  const text = await file.text();
+  const text = (await file.text()).replace(/^\uFEFF/, "");
   let backup;
   try {
     backup = JSON.parse(text);

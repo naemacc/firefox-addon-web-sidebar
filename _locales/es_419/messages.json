@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Esta pestaña se abre como página completa, no dentro de un marco."
   },
+  "frame_load_failed": { "message": "No se pudo cargar esta página" },
+  "frame_error_code": { "message": "Código de error" },
+  "frame_retrying": { "message": "Reintentando…" },
   "open_full_page": {
     "message": "Abrir página completa"
   },

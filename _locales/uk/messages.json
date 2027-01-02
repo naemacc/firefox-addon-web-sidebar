@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Ця вкладка відкривається як повна сторінка, а не у фреймі."
   },
+  "frame_load_failed": { "message": "Не вдалося завантажити цю сторінку" },
+  "frame_error_code": { "message": "Код помилки" },
+  "frame_retrying": { "message": "Повторна спроба…" },
   "open_full_page": {
     "message": "Відкрити повну сторінку"
   },

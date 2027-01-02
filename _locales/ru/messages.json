@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Эта вкладка открывается как полноценная страница, а не во фрейме."
   },
+  "frame_load_failed": { "message": "Не удалось загрузить эту страницу" },
+  "frame_error_code": { "message": "Код ошибки" },
+  "frame_retrying": { "message": "Повторная попытка…" },
   "open_full_page": {
     "message": "Открыть на всю страницу"
   },

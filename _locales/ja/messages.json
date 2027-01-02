@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "このタブはフレーム内ではなく、全ページとして開きます。"
   },
+  "frame_load_failed": { "message": "このページを読み込めませんでした" },
+  "frame_error_code": { "message": "エラーコード" },
+  "frame_retrying": { "message": "再試行中…" },
   "open_full_page": {
     "message": "全ページで開く"
   },

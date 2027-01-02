@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Den här fliken öppnas som en hel sida, inte i en ram."
   },
+  "frame_load_failed": { "message": "Den här sidan kunde inte läsas in" },
+  "frame_error_code": { "message": "Felkod" },
+  "frame_retrying": { "message": "Försöker igen…" },
   "open_full_page": {
     "message": "Öppna helsida"
   },

@@ -33,6 +33,9 @@
   "direct_prompt": {
     "message": "This tab opens as a full page, not inside a frame."
   },
+  "frame_load_failed": { "message": "This page couldn't be loaded" },
+  "frame_error_code": { "message": "Error code" },
+  "frame_retrying": { "message": "Retrying…" },
   "open_full_page": { "message": "Open full page" },
   "name_optional": { "message": "Name (optional)" },
   "website_or_search": { "message": "Website or search (e.g. wikipedia.org)" },

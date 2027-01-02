@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Thẻ này mở dưới dạng trang đầy đủ, không nằm trong khung."
   },
+  "frame_load_failed": { "message": "Không thể tải trang này" },
+  "frame_error_code": { "message": "Mã lỗi" },
+  "frame_retrying": { "message": "Đang thử lại…" },
   "open_full_page": {
     "message": "Mở trang đầy đủ"
   },

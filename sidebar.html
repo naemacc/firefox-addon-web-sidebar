@@ -149,6 +149,45 @@
       #frames iframe.hidden {
         display: none;
       }
+      #frame-error {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 12px;
+        padding: 20px;
+        overflow-wrap: anywhere;
+        text-align: center;
+        background: var(--bg);
+        color: var(--muted);
+      }
+      #frame-error-url {
+        margin: 0;
+        color: var(--text);
+        font-weight: 600;
+      }
+      #frame-error h2 {
+        margin: 0;
+        color: var(--text);
+        font-size: 1.25em;
+      }
+      #frame-error-code-line,
+      #frame-error-state {
+        margin: 0;
+      }
+      #frame-error-code {
+        color: var(--text);
+        font-family: ui-monospace, monospace;
+      }
+      #frame-error-retry {
+        width: auto;
+        height: auto;
+        padding: 6px 14px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
       #empty {
         position: absolute;
         inset: 0;
@@ -1521,6 +1560,27 @@
 
         <main id="main">
           <div id="frames">
+            <div id="frame-error" role="status" hidden>
+              <h2 data-i18n="frame_load_failed">
+                This page couldn't be loaded
+              </h2>
+              <p id="frame-error-url"></p>
+              <p id="frame-error-code-line">
+                <span data-i18n="frame_error_code">Error code</span>:
+                <code id="frame-error-code"></code>
+              </p>
+              <p id="frame-error-state" data-i18n="frame_retrying" hidden>
+                Retrying…
+              </p>
+              <button
+                class="btn"
+                id="frame-error-retry"
+                type="button"
+                data-i18n="reload"
+              >
+                Reload
+              </button>
+            </div>
             <div id="empty" hidden>
               <span data-i18n="empty_tabs"
                 >No tabs yet. Press “New tab” and type a website or a

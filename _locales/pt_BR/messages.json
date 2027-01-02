@@ -67,6 +67,9 @@
   "direct_prompt": {
     "message": "Esta aba abre como página completa, não dentro de um quadro."
   },
+  "frame_load_failed": { "message": "Não foi possível carregar esta página" },
+  "frame_error_code": { "message": "Código do erro" },
+  "frame_retrying": { "message": "Tentando novamente…" },
   "open_full_page": {
     "message": "Abrir página completa"
   },
