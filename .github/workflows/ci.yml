@@ -22,10 +22,10 @@ jobs:
           bun-version: latest
 
       - name: Lint extension
-        run: bunx web-ext lint
+        run: bun x web-ext lint
 
       - name: Build extension zip
-        run: bunx web-ext build
+        run: bun x web-ext build
 
       - name: Upload zip
         uses: actions/upload-artifact@v6
