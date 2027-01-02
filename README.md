@@ -1,8 +1,3 @@
-<!--
-  TODO:
-  - Replace the placeholder screenshots in docs/ (file names below, still too Lazy for this)
--->
-
 <div align="center">
 
 <img src="icons/icon-128.png" alt="Web Sidebar icon" width="96" height="96">
