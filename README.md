@@ -22,7 +22,7 @@
 </div>
 
 <p align="center">
-  <img src="docs/PLACEHOLDER-main.png" alt="Web Sidebar showing a website in Firefox (placeholder)" width="720">
+  <img src="docs/screenshot-1.png" alt="Web Sidebar showing a website in Firefox (placeholder)" width="720">
 </p>
 
 ---
@@ -47,13 +47,9 @@ This project is a fork of my earlier Self-Hosted Sidebar. It keeps the tab bar a
 
 > Placeholders for now. Replace these files with real screenshots.
 
-| Horizontal tabs                                                 | Vertical tabs                                               | Vertical, expanded on hover                                     |
-| --------------------------------------------------------------- | ----------------------------------------------------------- | --------------------------------------------------------------- |
-| ![Horizontal tabs](docs/PLACEHOLDER-horizontal.png) | ![Vertical tabs](docs/PLACEHOLDER-vertical.png) | ![Expanded on hover](docs/PLACEHOLDER-expanded.png) |
-
-| Add or edit a tab, with the Mobile site switch                        |
-| --------------------------------------------------------------------- |
-| ![Mobile site switch](docs/PLACEHOLDER-mobile-toggle.png) |
+| Horizontal tabs                           | Vertical tabs                           | Vertical, expanded on hover                 |
+| ----------------------------------------- | --------------------------------------- | ------------------------------------------- |
+| ![Horizontal tabs](docs/screenshot-2.png) | ![Vertical tabs](docs/screenshot-3.png) | ![Expanded on hover](docs/screenshot-4.png) |
 
 ## Features
 
@@ -111,20 +107,20 @@ To restore it later, install the extension and choose **Import backup** from the
 
 ## Settings
 
-| Setting         | Options                                                                                                                          |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Search engine   | DuckDuckGo, Google, Bing, Brave Search, Startpage or Ecosia. Used for anything typed in the address bar that is not an address.  |
-| Tab layout      | Horizontal (classic strip, the default), or vertical.                                                                            |
-| Tab bar side    | Left or right of the sidebar panel (vertical tabs only).                                                                         |
-| Tab bar position | Top or bottom in Horizontal mode; independent of address-bar placement.                                                         |
-| Address bar     | Show or hide it; position it at the top or bottom in either layout, independently from the tab bar.                               |
-| Compact mode    | Thin icon strip (vertical tabs only), with an option to expand on hover. Favicon-only vertical mode is already compact.            |
-| Auto-hide       | Vertical tabs: off, address bar only, tab bar only, or both. Horizontal tabs: one switch; same-side bars reveal together and opposite-side bars reveal independently. |
-| Hover style     | Float over the page, or push the page aside. Applies to compact expansion and to auto-hidden bars.                               |
-| Toolbar buttons | Collapse button, back and forward. Settings and reload are always shown; back, forward and reload move here when the address bar is off. |
-| Tab display     | Favicon and name, favicon only, or name only. In Horizontal mode, applies to Regular tabs only.                                  |
-| Tab size        | Small, medium or large.                                                                                                          |
-| Essentials box  | On every Essential, only on the selected one, or off.                                                                            |
+| Setting          | Options                                                                                                                                                               |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Search engine    | DuckDuckGo, Google, Bing, Brave Search, Startpage or Ecosia. Used for anything typed in the address bar that is not an address.                                       |
+| Tab layout       | Horizontal (classic strip, the default), or vertical.                                                                                                                 |
+| Tab bar side     | Left or right of the sidebar panel (vertical tabs only).                                                                                                              |
+| Tab bar position | Top or bottom in Horizontal mode; independent of address-bar placement.                                                                                               |
+| Address bar      | Show or hide it; position it at the top or bottom in either layout, independently from the tab bar.                                                                   |
+| Compact mode     | Thin icon strip (vertical tabs only), with an option to expand on hover. Favicon-only vertical mode is already compact.                                               |
+| Auto-hide        | Vertical tabs: off, address bar only, tab bar only, or both. Horizontal tabs: one switch; same-side bars reveal together and opposite-side bars reveal independently. |
+| Hover style      | Float over the page, or push the page aside. Applies to compact expansion and to auto-hidden bars.                                                                    |
+| Toolbar buttons  | Collapse button, back and forward. Settings and reload are always shown; back, forward and reload move here when the address bar is off.                              |
+| Tab display      | Favicon and name, favicon only, or name only. In Horizontal mode, applies to Regular tabs only.                                                                       |
+| Tab size         | Small, medium or large.                                                                                                                                               |
+| Essentials box   | On every Essential, only on the selected one, or off.                                                                                                                 |
 
 The mobile site and full page switches are per tab, so they live in each tab's add and edit form rather than here.
 
@@ -136,27 +132,27 @@ Settings that have no effect for your current combination are greyed out.
 
 The extension includes 19 non-English locales. All locale files have the same keys and placeholders as English, and untranslated matches are limited to brand names and language-neutral or universal terms.
 
-| Locale | Completion |
-| --- | --- |
-| German (`de`) | ![95.6%](https://img.shields.io/badge/95.6%25-complete-4c1?style=flat-square) |
-| Spanish (`es`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Locale                            | Completion                                                                    |
+| --------------------------------- | ----------------------------------------------------------------------------- |
+| German (`de`)                     | ![95.6%](https://img.shields.io/badge/95.6%25-complete-4c1?style=flat-square) |
+| Spanish (`es`)                    | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
 | Spanish, Latin America (`es_419`) | ![97.8%](https://img.shields.io/badge/97.8%25-complete-4c1?style=flat-square) |
-| French (`fr`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Hindi (`hi`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Indonesian (`id`) | ![97.8%](https://img.shields.io/badge/97.8%25-complete-4c1?style=flat-square) |
-| Italian (`it`) | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
-| Japanese (`ja`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Korean (`ko`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Dutch (`nl`) | ![97.1%](https://img.shields.io/badge/97.1%25-complete-4c1?style=flat-square) |
-| Polish (`pl`) | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
-| Brazilian Portuguese (`pt_BR`) | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
-| Russian (`ru`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Swedish (`sv_SE`) | ![97.1%](https://img.shields.io/badge/97.1%25-complete-4c1?style=flat-square) |
-| Turkish (`tr`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Ukrainian (`uk`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Vietnamese (`vi`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Simplified Chinese (`zh_CN`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
-| Traditional Chinese (`zh_TW`) | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| French (`fr`)                     | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Hindi (`hi`)                      | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Indonesian (`id`)                 | ![97.8%](https://img.shields.io/badge/97.8%25-complete-4c1?style=flat-square) |
+| Italian (`it`)                    | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
+| Japanese (`ja`)                   | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Korean (`ko`)                     | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Dutch (`nl`)                      | ![97.1%](https://img.shields.io/badge/97.1%25-complete-4c1?style=flat-square) |
+| Polish (`pl`)                     | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
+| Brazilian Portuguese (`pt_BR`)    | ![98.5%](https://img.shields.io/badge/98.5%25-complete-4c1?style=flat-square) |
+| Russian (`ru`)                    | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Swedish (`sv_SE`)                 | ![97.1%](https://img.shields.io/badge/97.1%25-complete-4c1?style=flat-square) |
+| Turkish (`tr`)                    | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Ukrainian (`uk`)                  | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Vietnamese (`vi`)                 | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Simplified Chinese (`zh_CN`)      | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
+| Traditional Chinese (`zh_TW`)     | ![99.3%](https://img.shields.io/badge/99.3%25-complete-4c1?style=flat-square) |
 
 > [!NOTE]
 > Completion is based on exact matches against the English source. The remaining matches are intentional brand names or universal terms such as `Web Sidebar`, `Tab`, `Folder`, `Layout`, and `Essentials`.
@@ -222,7 +218,7 @@ Files:
 | `sidebar.html`, `sidebar.js` | The sidebar: tab bar, address bar, history menu, add and edit form.                                                                       |
 | `options.html`, `options.js` | The settings page.                                                                                                                        |
 | `popup.html`, `popup.js`     | The toolbar popup, with Options and backup controls.                                                                                      |
-| `backup.js`                  | Shared JSON backup validation, export and restore logic.                                                                                 |
+| `backup.js`                  | Shared JSON backup validation, export and restore logic.                                                                                  |
 
 Issues and pull requests are welcome. Please ensure you fork the repository and submit all Pull Requests to the `dev` branch, as this project follows a `dev` -> `main` workflow.
 
