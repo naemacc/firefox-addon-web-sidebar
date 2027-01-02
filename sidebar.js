@@ -571,19 +571,22 @@ for (const [el, target] of [
   });
   el.addEventListener("mouseleave", () => setHover(target, false, 160));
 }
+function tabBarTogglePatch() {
+  if (model.layout === "horizontal")
+    return {
+      autohide:
+        hides().tabs || hides().url
+          ? "none"
+          : model.urlbar
+            ? "both"
+            : "tabs",
+    };
+  return model.compact
+    ? { compact: false, expand: false }
+    : { compact: true };
+}
 $("toggle").onclick = () =>
-  browser.storage.local.set(
-    model.layout === "horizontal"
-      ? {
-          autohide:
-            hides().tabs || hides().url
-              ? "none"
-              : model.urlbar
-                ? "both"
-                : "tabs",
-        }
-      : { compact: !model.compact },
-  );
+  browser.storage.local.set(tabBarTogglePatch());
 $("settings").onclick = () => browser.runtime.openOptionsPage();
 
 /* ---------- iframes ---------- */

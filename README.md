@@ -81,7 +81,7 @@ This project is a fork of my earlier Self-Hosted Sidebar. It keeps the tab bar a
 
 **Layout and look**
 
-- **Compact mode.** Shrinks the vertical tab bar to a thin strip of icons. It can expand when hovered, floating over the page or pushing it aside.
+- **Compact mode.** Shrinks the vertical tab bar to a thin strip of icons. It can expand when hovered, floating over the page or pushing it aside. Clicking **Expand tab bar** turns compact mode and **Expand on hover** off. Clicking **Collapse to compact strip** enables compact mode without restoring hover expansion.
 - **Auto-hide.** Vertical bars can hide independently. In horizontal mode, same-edge bars reveal together, while bars on opposite edges have separate hover zones and reveal independently. Float overlays the page; Push moves it aside.
 - **Display modes.** Favicon and name, favicon only, or name only. In horizontal mode, the setting applies to Regular tabs; Pinned and Essential tabs stay icon-only.
 - **Three sizes.** Small, medium (matches Zen's own sidebar) and large.
